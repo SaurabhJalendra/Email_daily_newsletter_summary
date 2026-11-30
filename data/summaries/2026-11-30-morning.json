@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-29T18:30:00.000Z",
+  "summary": "# Daily AI Newsletter Digest - Monday, 30 November 2026\n\n## 🔥 Top Stories\n1. **NVIDIA researchers introduced a new approach to context management in AI models, allowing the model itself to decide when and what to compact through a context API** — This matters because it can significantly improve model efficiency and accuracy by reducing computational costs.\n2. **DeepSeek released DeepSeekMath-V2, an open-weight IMO-gold math model, reported as the first openly downloadable system to reach gold-medal-level performance at the International Mathematical Olympiad** — This matters because it makes high-level math problem-solving capabilities more accessible to researchers and developers.\n3. **Embo raised $110 million to develop world-model AI for robots, aiming to improve robots' understanding and interaction with physical environments** — This matters because it indicates a substantial investment in AI for robotics, which could lead to significant advancements in the field.\n4. **Palantir signed a $300 million AI contract with Poland's military to provide its Saturn AI system for military operations** — This matters because it represents a major deployment of enterprise AI capabilities in the defense sector.\n5. **Researchers proposed Model Carving, a method for removing unnecessary sublayers from Transformers during pretraining, resulting in models that use up to 34% fewer FLOPs per token** — This matters because it can lead to more efficient and scalable model training, reducing computational resources and environmental impact.\n\n## 🤖 AI Models & Research\n- Alibaba researchers introduced CoEvoBench, a benchmark that evaluates the ability of LLM researchers to improve both the model and its harness together.\n- MIT CSAIL researchers proposed Compositional Harnesses, which manage context in code, allowing for more efficient and scalable model training.\n- Cornell researchers studied the phenomenon of \"memorized hallucinations\" in LLMs, where models learn to recall false facts generated during training.\n- Harvard and NYU researchers introduced Autoresearch Harness Design, which involves designing harnesses for long-horizon autoresearch agents.\n\n## 🛠️ Tools & Products\n- NVIDIA researchers presented TimeTravelContainer (TTC), a rootless container runtime designed for agentic workflows, enabling fast and efficient forking of live sessions.\n- Salesforce AI Research and Datadog introduced ComputeWise, an open benchmark for measuring the efficiency of research agents in using GPUs.\n- Statefold launched cloud sandboxes for coding agents, providing isolated environments for agents to execute and test code.\n\n## 📰 Industry News\n- AMD partnered with Hong Kong Science and Technology Parks on AI developer community, aiming to support the development of AI technologies.\n- Embo's $110 million funding and Palantir's $300 million contract highlight significant investments in AI research and development.\n\nTotal Newsletters: 1",
+  "totalNewsletters": 1,
+  "newsletters": [
+    {
+      "from": "\"NLP Newsletter\" <nlpnews@substack.com>",
+      "subject": "🥇Top AI Papers of the Week",
+      "date": "2026-11-29T16:13:16.000Z",
+      "summary": "## NLP Newsletter\n\n**Priority: MEDIUM**\n\n### Top Updates\n- Researchers from NVIDIA introduced a new approach to context management in AI models, allowing the model itself to decide when and what to compact through a context API, resulting in higher accuracy and reduced computational cost. This approach, tested on document research and ML engineering tasks, shows promise for improving model efficiency.\n- A study by Alibaba researchers introduced CoEvoBench, a benchmark that evaluates the ability of LLM researchers to improve both the model and its harness together, with results showing that some models can close over four-fifths of the gap to an instruction-tuned model with a reference harness.\n- MIT CSAIL researchers proposed Compositional Harnesses, which manage context in code, allowing for more efficient and scalable model training, and demonstrated their effectiveness in various tasks, including math reasoning and essay writing.\n- Microsoft researchers investigated the issue of coding agent over-editing, introducing Delta Residue Attribution (DRA) to track the necessity of edits, and found that agents can memorize false facts and that rewarding a hallucination can reinforce false facts.\n- NVIDIA researchers presented TimeTravelContainer (TTC), a rootless container runtime designed for agentic workflows, enabling fast and efficient forking of live sessions, which can speed up agent runs by 1.7x to 9.4x.\n- Cornell researchers studied the phenomenon of \"memorized hallucinations\" in LLMs, where models learn to recall false facts generated during training, and found that rewarded hallucinations are more likely to be recalled.\n- A team of researchers proposed Model Carving, a method for removing unnecessary sublayers from Transformers during pretraining, resulting in models that use up to 34% fewer FLOPs per token and decode up to 1.6x faster.\n- Harvard and NYU researchers introduced Autoresearch Harness Design, which involves designing harnesses for long-horizon autoresearch agents, and demonstrated the effectiveness of their approach in various settings.\n- Salesforce AI Research and Datadog introduced ComputeWise, an open benchmark for measuring the efficiency of research agents in using GPUs, and found that unaided agents spend only 52% of GPU time on necessary work.\n\n### Notable Links\n- Model-Driven Context Management\n- CoEvoBench\n- Compositional Harnesses\n- Coding Agent Over-Editing\n- TimeTravelContainer\n- Memorized Hallucinations\n- Model Carving\n- Autoresearch Harness Design\n- ComputeWise",
+      "links": [
+        {
+          "text": "Subscribe here",
+          "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9ubHAuZWx2aXNzYXJhdmlhLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249ZW1haWwtc3Vic2NyaWJlJnI9NDlieTM0Jm5leHQ9aHR0cHMlM0ElMkYlMkZubHAuZWx2aXNzYXJhdmlhLmNvbSUyRnAlMkZ0b3AtYWktcGFwZXJzLW9mLXRoZS13ZWVrLTNiZCIsInAiOjIyNzA1MDAwNCwicyI6MTAzMjM4LCJmIjp0cnVlLCJ1IjoyNTc1Mzg2NDAsImlhdCI6MTc5NTk2ODgyMiwiZXhwIjoyMTExNTQ0ODIyLCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.ZKFYkpeYKCEvwZ4cjrei5AcmYNc5GmYrMAt-lHPGY7g?"
+        },
+        {
+          "text": "🥇Top AI Papers of the Week",
+          "url": "https://substack.com/app-link/post?publication_id=103238&post_id=227050004&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzA1MDAwNCwiaWF0IjoxNzk1OTY4ODIyLCJleHAiOjE3OTg1NjA4MjIsImlzcyI6InB1Yi0xMDMyMzgiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.bc2EJ3W4DyA6GDjT3mZC_esDzeee4hbMZcLGdZi5c6g"
+        },
+        {
+          "text": "READ IN APP",
+          "url": "https://open.substack.com/pub/nlpnews/p/top-ai-papers-of-the-week-3bd?redirect=app-store-no-desktop&inbox=true"
+        },
+        {
+          "text": "Paper",
+          "url": "https://substack.com/redirect/8139d198-0360-439c-8575-67fc6a5414b1?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Tweet",
+          "url": "https://substack.com/redirect/f6d6a6aa-9d0e-4d6e-9f68-c7f287e581a8?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Get Certified",
+          "url": "https://substack.com/redirect/4a7e47f3-3bd2-4c54-b8b8-827cfdf7e4d2?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Paper",
+          "url": "https://substack.com/redirect/97a6332f-55df-4497-a5b5-bdd3240a167d?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Tweet",
+          "url": "https://substack.com/redirect/791c5e25-dc09-4407-9c47-dc650afacb58?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Paper",
+          "url": "https://substack.com/redirect/a86debb8-d8d9-4e8b-b4de-d3b8f5ddc70c?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Tweet",
+          "url": "https://substack.com/redirect/ba70ab7d-87fe-4412-8d77-e4898fad6f83?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "🥇Top AI Papers of the Week![](https://eotrx.substackcdn.com/o/03b1375e897531ee/p.gif?token=eyJtIjoiPDIwMjYxMTI5MTYxMzE2LjMuNWQzNGVhMmRkYWU2ZTY4ZUBtZzIuc3Vic3RhY2suY29tPiIsInUiOjI1NzUzODY0MCwiciI6InNhdXJhYmhqYWxlbmRyYUBnbWFpbC5jb20iLCJkIjoibWcyLnN1YnN0YWNrLmNvbSIsInAiOjIyNzA1MDAwNCwidCI6Im5ld3NsZXR0ZXIiLCJhIjoiZXZlcnlvbmUiLCJzIjoxMDMyMzgsImMiOiJwb3N0IiwiZiI6dHJ1ZSwieiI6IiIsInBvc2l0aW9uIjoidG9wIiwiaWF0IjoxNzk1OTY4ODIyLCJleHAiOjE3OTg1NjA4MjIsImlzcyI6InB1Yi0wIiwic3ViIjoiZW8ifQ.1sXap9FMPA7n30a9UjdOKl1NBaFNztBfPw9OXl06kGc)\n\nThe Top AI Papers of the Week (November 23 - November 29)\n\n͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏  "
+    }
+  ],
+  "tldr": [
+    "NVIDIA improves AI model efficiency.",
+    "DeepSeek releases gold-medal math model.",
+    "Embo raises $110 million for robotics.",
+    "Palantir signs $300 million AI contract.",
+    "Model Carving reduces FLOPs by 34%."
+  ],
+  "researchFindings": {
+    "additionalContext": [
+      {
+        "topic": "NLP Newsletter",
+        "context": "The NLP Newsletter, published by Elvis Saravia, is an AI/ML research and industry newsletter covering major trends, papers, tools, news, and best practices. It is the home of the recurring “Top AI Papers of the Week” series, which curates notable weekly research for practitioners and researchers, alongside the newer “AI Agents Weekly” series. The latest identified issue, published November 29, 2026, covers papers from November 23–29; recent issues indicate an ongoing weekly publication schedule.\n\nIts relevance comes from filtering a rapidly expanding AI research ecosystem into accessible selections, helping readers track developments in language models, prompting, agents, and applied AI. Recent coverage has broadened beyond conventional NLP toward AI-agent engineering and developer tooling, reflecting industry movement toward autonomous coding systems, agent memory, model efficiency, evaluation, and production deployment. The newsletter’s primary industry impact is informational rather than commercial: it serves as a discovery and synthesis layer for researchers, developers, and technology leaders deciding which papers and tools merit closer attention.",
+        "source": "NLP Newsletter archive and About page (nlp.elvissaravia.com); latest identified issue: “Top AI Papers of the Week,” November 29, 2026"
+      },
+      {
+        "topic": "Substack",
+        "context": "Substack is a publishing and subscription platform that hosts independent newsletters, podcasts, and other media—including prominent AI/ML publications such as the NLP Newsletter. Its importance in AI/ML comes less from building models than from serving as a direct distribution and monetization channel for researchers, engineers, analysts, and industry commentators, allowing specialized technical knowledge to reach audiences without traditional publishers. Substack’s AI topic directory shows a large and active ecosystem of AI-focused publications, spanning machine learning, natural-language processing, evaluation, agents, policy, and startups.[1]\n\nThe latest available activity, as of November 30, 2026, indicates continued growth and professionalization of this ecosystem: recent Substack publications include the State of AI’s November 2026 update, True Positive Weekly’s coverage of LLMs and agent systems, and specialist newsletters on AI evaluation and machine learning.[2][3][4] This makes Substack an influential layer in the AI information market—useful for rapid expert commentary and niche technical reporting, but also dependent on each publication’s editorial standards; the platform itself is not evidence that every article or claim is independently verified.",
+        "source": "Substack AI topic directory and recent AI/ML newsletters on Substack[1][2][3][4]"
+      },
+      {
+        "topic": "AI",
+        "context": "The latest AI/ML research is increasingly focused on making models more capable, persistent, and autonomous rather than simply larger. Recent top-paper roundups highlight scalable memory for large language models, self-improvement and autonomous reinforcement learning, latent-lattice language models, counterfactual world models, and methods for programming model behavior in weight space. Coding-agent research is also shifting toward organizational workflows, behavioral interpretability, and evidence-linked memory—signals that the field is moving from one-shot generation toward agents that can plan, learn, retain context, and operate over longer tasks. [1][2][3][4]\n\nThis matters because these techniques could improve reliability, reduce inference and training costs, and extend AI into software engineering, robotics, and enterprise operations. Industry adoption is increasingly shaped by agentic systems and infrastructure investment, while current economic research is examining whether AI investment and coding assistants are producing measurable macroeconomic or labor-market effects. The evidence remains early: the cited papers are primarily new arXiv work and weekly rankings, so their results require independent replication before they translate into durable products or broad employment impacts. [5][6][12]",
+        "source": "ArXiv TLDR, Paper Digest, inAI, Federal Reserve, and BCC Research"
+      },
+      {
+        "topic": "Top AI Papers",
+        "context": "“Top AI Papers” refers to newsletter-style roundups that curate and summarize notable new AI/ML research, rather than a single paper or organization. The latest available issues emphasize scalable memory for large language models, low-rank adaptation, multi-agent reinforcement learning, autonomous reinforcement-learning supervision, interpretable weight-space programming, and new language-model architectures.[1][2][3] These topics reflect a shift from standalone model scaling toward systems that can remember, reason, coordinate, adapt, and improve with less conventional gradient training.\n\nThe research matters because it targets practical bottlenecks in deploying capable AI: inference and training cost, long-context memory, reliability of autonomous agents, and the difficulty of evaluating real-world reasoning. Current newsletter coverage indicates growing industry interest in agentic workflows and self-improving systems, although the cited papers are primarily emerging research and their production impact remains to be validated through independent replication and deployment. The most recent roundup was published November 29, 2026, while other weekly curations were updated through November 23–30, 2026.[1][2][7]",
+        "source": "ArXiv TLDR, inAI, and Paper Digest"
+      },
+      {
+        "topic": "Natural Language Processing (NLP)",
+        "context": "Natural Language Processing is the AI/ML field focused on enabling computers to understand, generate, translate, summarize, and act on human language. It matters because language is the primary interface to information and business processes; modern transformer-based large language models (LLMs), retrieval-augmented generation (RAG), speech systems, and smaller edge models have expanded NLP from text analytics into search, customer service, document intelligence, coding, and workflow automation.\n\nThe latest direction is toward more capable and operational systems rather than standalone chatbots. Recent reporting highlights multimodal and real-time voice models, smaller and more efficient models for local deployment, AI agents that use tools and maintain context, and growing attention to evaluation, reliability, privacy, multilingual performance, and governance. EMNLP 2026 emphasized assessing real-world capabilities, agent development, data processing, and language models as scientific tools, while recent research identifies long-context management as a central challenge for autonomous agents. Industry impact is strongest in enterprise search, summarization, translation, compliance, support, content operations, and automation, although deployment remains constrained by accuracy, security, cost, and oversight requirements.",
+        "source": "web search"
+      }
+    ],
+    "missingStories": [
+      {
+        "headline": "DeepSeek releases DeepSeekMath-V2, an open-weight IMO-gold math model",
+        "summary": "DeepSeek released DeepSeekMath-V2 on Hugging Face and GitHub under the Apache 2.0 license. The model is reported as the first openly downloadable system to reach gold-medal-level performance at the International Mathematical Olympiad.",
+        "whyItMatters": "Open access to a highly capable mathematical-reasoning model could accelerate research in theorem proving, synthetic data generation, evaluation, and advanced reasoning systems without requiring access to a closed API.",
+        "source": "AI Weekly and AI Majlis Daily"
+      },
+      {
+        "headline": "Embo raises $110 million to develop world-model AI for robots",
+        "summary": "Robotics startup Embo raised a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global, and Nvidia. The company is developing world-model technology intended to improve robots' understanding and interaction with physical environments.",
+        "whyItMatters": "The unusually large early-stage round signals strong investor interest in foundation models for robotics and could provide resources for advancing simulation, embodied reasoning, and general-purpose robot control.",
+        "source": "My2Cents.ai and Phygineer"
+      },
+      {
+        "headline": "Palantir signs $300 million AI contract with Poland's military",
+        "summary": "Palantir reportedly secured a five-year, $300 million contract to provide its Saturn AI system for Polish military operations. The agreement represents a significant defense deployment of enterprise AI capabilities.",
+        "whyItMatters": "The deal highlights the accelerating adoption of AI in defense and may influence requirements for model reliability, security, procurement, human oversight, and deployment in high-stakes operational settings.",
+        "source": "Daily AI Report, citing Reuters"
+      },
+      {
+        "headline": "AMD partners with Hong Kong Science and Technology Parks on AI developer community",
+        "summary": "AMD was announced as the inaugural technology partner for a new AI Developer Community at Hong Kong Science Park. The initiative was announced during the AMD AI DevDay World Tour stop in Hong Kong on November 29.",
+        "whyItMatters": "The partnership expands AMD's developer ecosystem and reflects broader competition with Nvidia to attract AI developers, optimize workloads, and build regional infrastructure around alternative accelerator platforms.",
+        "source": "AI Majlis Daily"
+      },
+      {
+        "headline": "Statefold launches cloud sandboxes for coding agents",
+        "summary": "Statefold introduced a cloud sandbox service designed for coding agents including Codex, Claude Code, and OpenCode. The service provides isolated environments in which agents can execute and test code.",
+        "whyItMatters": "Secure, reproducible execution environments are becoming core infrastructure for autonomous software agents, enabling tool use while reducing risks from untrusted code, credential exposure, and uncontrolled changes to developer systems.",
+        "source": "Daily AI Report"
+      }
+    ],
+    "entities": [
+      {
+        "name": "NLP Newsletter",
+        "type": "product",
+        "context": "The newsletter that published the list of top AI papers of the week"
+      },
+      {
+        "name": "Substack",
+        "type": "company",
+        "context": "The platform that hosts the NLP Newsletter"
+      },
+      {
+        "name": "AI",
+        "type": "technology",
+        "context": "The main topic of the newsletter, focusing on top papers of the week"
+      },
+      {
+        "name": "Top AI Papers",
+        "type": "paper",
+        "context": "The featured section of the newsletter highlighting notable research papers"
+      },
+      {
+        "name": "Natural Language Processing",
+        "type": "technology",
+        "context": "The field of study that the newsletter is focused on, abbreviated as NLP"
+      },
+      {
+        "name": "Machine Learning",
+        "type": "technology",
+        "context": "A related field to AI, often discussed in the context of NLP and AI research"
+      },
+      {
+        "name": "Deep Learning",
+        "type": "technology",
+        "context": "A subset of machine learning, commonly used in AI and NLP research papers"
+      },
+      {
+        "name": "OpenAI",
+        "type": "company",
+        "context": "A leading company in AI research, potentially mentioned in the top papers section"
+      },
+      {
+        "name": "Google DeepMind",
+        "type": "company",
+        "context": "A prominent AI research organization, possibly referenced in the newsletter's paper summaries"
+      },
+      {
+        "name": "Llama",
+        "type": "product",
+        "context": "A notable AI model, potentially discussed in one of the featured research papers"
+      }
+    ]
+  },
+  "edition": "morning",
+  "savedAt": "2026-11-30T00:30:37.995Z",
+  "dateString": "2026-11-30"
+}
