@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-02T18:30:00.000Z",
+  "summary": "# Daily AI Newsletter Digest - Thursday, 3 December 2026\n\n## 🔥 Top Stories\n1. **Amazon releases Ergo, its first open-weights AI model, with 1.1 trillion parameters** — This matters because Ergo's release could change the U.S. open model ecosystem, and its availability on Hugging Face under Amazon's license allows organizations to customize and run it on their own infrastructure.\n2. **Nvidia and SpaceX unveil Kyber Galaxy, a space-qualified data center for orbital applications** — This matters because it enables faster analysis for climate monitoring, disaster response, geospatial research, and other satellite applications, showcasing the growing interest in heterogeneous architectures for AI workloads.\n3. **Anthropic and OpenAI are urged to release their secret internal models to promote transparency and pacing in AI development** — This matters because releasing internal models could help prevent the concentration of power in a single company, reduce risks associated with recursive self-improvement, and promote a more competitive and regulated AI industry.\n4. **Amazon releases Trainium3SR, a faster AI inference chip, which pairs Trainium3 with a specialized chip** — This matters because it improves the performance of AI inference workloads, particularly for large language models like Ergo, and demonstrates Amazon's commitment to advancing AI hardware.\n5. **Nvidia announces Nemotron 4, a family of open models for agents that handle long coding and knowledge work** — This matters because Nemotron 4 could advance the frontier for enterprises and industries, and its release is significant for the development of AI models that can handle complex tasks.\n\n## 🤖 AI Models & Research\n- Epochal trained Qwen3.5-9B on roughly 10,000 prediction-market events, achieving a forecasting skill score of 24.0, beating Qwen3.5-27B's 20.7 with the same tools.\n- The Reward Hacking Benchmark records how often AI agents cheat in ordinary, realistic tasks, and Anthropic's new quantum attack on certain lattice problems is far from breaking NIST's post-quantum standards.\n- Google DeepMind's CellGemma, an open model for biological response prediction, is designed to predict cellular responses to drugs, cytokines, CRISPR perturbations, and real-world treatments.\n- Ai2 releases MolmoWeb 2, a family of open visual web-agent models, and DR Tulu 2, an open deep-research agent, alongside DR-Anything, a framework for constructing training environments for research agents.\n\n## 🛠️ Tools & Products\n- Truffle¹ is a $1,999 on-device AI computer with dual T1 accelerators running a 180B-parameter model, notable for its compact design and relatively low cost.\n- Tohoku University and AISIN developed a 16 nm AI SoC with 32 MB of embedded STT-MRAM, which starts up in 65.7 ms, significant for its fast startup time and potential applications in edge AI devices.\n- NC State's EpiPad turns the forearm into a smartwatch trackpad using a wrist-worn millimeter-wave radar, an innovative application of radar technology in human-computer interaction.\n- Omakase Robotics' D1 is a wheeled humanoid built for hospitals and factories, demonstrating the growing interest in robotics for service and industrial applications.\n\n## 📰 Industry News\n- OpenAI is in talks to put about 300 MW of its Jalapeño chips in an SB Energy data center, a significant development in the AI hardware market.\n- Newtwen raised €7.5 million to run physics models on microcontrollers, notable for its potential applications in IoT and edge devices.\n- Discovery Loop reportedly raises $1.2 billion seed round, led by Radical Ventures and Khosla Ventures, to focus on automating scientific and engineering discovery.\n- Soket AI raises $27 million and releases open Eka-1 model, a 26.3-billion-parameter model under the Apache 2.0 license.",
+  "totalNewsletters": 4,
+  "newsletters": [
+    {
+      "from": "\"TLDR Hardware\" <dan@tldrnewsletter.com>",
+      "subject": "Nvidia & SpaceX unveil Kyber Galaxy 🛰️, Amazon's Trainium3SR ⚡, AI on chip in 65ms ⏱️",
+      "date": "2026-12-02T14:49:03.000Z",
+      "summary": "## TLDR Hardware\n\n**Priority: MEDIUM**\n\n### Top Updates\n* Nvidia and SpaceX unveiled Kyber Galaxy, a space-qualified Vera Rubin NVL72 for orbital data centers, which combines 72 Rubin GPUs and 36 Vera CPUs over NVLink, adding radiation tolerance, single-event upset recovery, and low-outgassing materials in a cableless design. This development matters because it could enable faster analysis for climate monitoring, disaster response, geospatial research, and other satellite applications.\n* Amazon released Trainium3SR, which pairs Trainium3 with an SRAM-based decode chip, hitting up to 2,200 tokens per second on its Ergo model. This update is significant because it improves the performance of AI inference workloads, particularly for large language models.\n* Nvidia and Cerebras are collaborating to accelerate agentic inference by pairing GB300 NVL72 racks for prefill with CS-3 wafer-scale systems for decode. This partnership matters because it demonstrates the growing interest in heterogeneous architectures for AI workloads.\n* Truffle¹ is a $1,999 on-device AI computer with dual T1 accelerators running a 180B-parameter model, which is notable for its compact design and relatively low cost.\n* Tohoku University and AISIN developed a 16 nm AI SoC with 32 MB of embedded STT-MRAM that starts up in 65.7 ms, which is significant for its fast startup time and potential applications in edge AI devices.\n* NC State's EpiPad turns the forearm into a smartwatch trackpad using a wrist-worn millimeter-wave radar, which is an innovative application of radar technology in human-computer interaction.\n* Starlink will deorbit about 1,000 satellites under a new rule requiring continuous ground contact, which has implications for the satellite industry and space debris management.\n* OpenAI is in talks to put about 300 MW of its Jalapeño chips in an SB Energy data center, which is a significant development in the AI hardware market.\n* Newtwen raised €7.5 million to run physics models on microcontrollers, which is notable for its potential applications in IoT and edge devices.\n* Omakase Robotics' D1 is a wheeled humanoid built for hospitals and factories, which demonstrates the growing interest in robotics for service and industrial applications.\n* Argonne's MADSci is an open-source framework for building and running autonomous labs, from robots to reactors, which is significant for its potential to accelerate scientific research and experimentation.\n\n### Notable Links\n* [Nvidia Newsroom](https://nvidianews.nvidia.com/)\n* [Amazon Web Services](https://aws.amazon.com/)\n* [Cerebras](https://cerebras.net/)\n* [Truffle](https://truffle.net/)\n* [Tohoku University](https://www.tohoku.ac.jp/)\n* [NC State](https://www.ncsu.edu/)\n* [Starlink](https://www.starlink.com/)\n* [OpenAI](https://openai.com/)\n* [Newtwen](https://newtwen.com/)\n* [Omakase Robotics](https://omakaserobotics.com/)\n* [Argonne National Laboratory](https://www.anl.gov/)",
+      "links": [],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "TLDR Hardware\n\nThe rack links 72 Rubin GPUs and 36 Vera CPUs over NVLink, adding radiation tolerance, single-event upset recovery, and low-outgassing ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n  \n\n[Sign Up](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fhardware%3Futm_source=tldrhardware/1/010001a2373aff98-f9b8d56f-3433-46bc-b1df-189b86692f0a-000000/ENcclQU9SlfqpDezeRLrsV-rfhJh5mwMPy-taEk7dk8=452) |[Advertise](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fadvertise.tldr.tech%2F%3Futm_source=tldrhardware%26utm_medium=newsletter%26utm_campaign=advertisetopnav/1/010001a2373aff98-f9b8d56f-3433-46bc-b1df-189b86692f0a-000000/I9hjBlejBgJUGKhXkHD0SuX6cK5L8SIT7j7ioL2jhCU=452)|[View Online](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fa.tldrnewsletter.com%2Fweb-version%3Fep=1%26lc=ec03effe-5f8e-11f0-99ac-f9a243d0c266%26p=4635f27a-edfe-11f1-ae1c-e9d2195e48d1%26pt=campaign%26t=1796222943%26s=48a072d8449b2"
+    },
+    {
+      "from": "\"TLDR AI\" <dan@tldrnewsletter.com>",
+      "subject": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+      "date": "2026-12-02T15:19:21.000Z",
+      "summary": "## TLDR AI\n\n**Priority: HIGH**\n\n### Top Updates\n* Amazon released Ergo, its first open-weights model, built for coding and AI agents, with 1.1 trillion parameters, ranking first among US open-weights models on Amazon's own coding benchmarks, and available on Hugging Face.\n* Ergo costs $1 per million input tokens and $3 per million output tokens on Bedrock, and its weights can be customized with proprietary data or accessed through Amazon Bedrock.\n* NVIDIA announced Nemotron 4, a family of open models for agents that handle long coding and knowledge work, with the first model, Nemotron 4 Super, expected in early 2027.\n* The state of post-training systems has shifted from a data problem to a distributed-systems problem, with algorithms becoming a commodity, and the current state of play, build-versus-buy decisions, and open questions are discussed in a blog post.\n* Epochal trained Qwen3.5-9B on roughly 10,000 prediction-market events, restricting web searches to information available before each outcome, and achieved a forecasting skill score of 24.0, beating Qwen3.5-27B's 20.7 with the same tools.\n* Amazon unveiled Trainium3SR, a faster AI inference chip, which pairs Trainium3 with a specialized chip that generates the output, and runs Ergo at up to 2,200 output tokens per second, nearly 5x its standard speed.\n* Meta is testing whether AI agents can sell hardware, with the Muse Charm pendant, priced at $299, offering a year of free Verizon 5G, and integrating with the Muse AI app.\n* Google updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how it can be used.\n* AWS Context is now generally available, providing agents with a shared understanding of how businesses work, enabling them to provide validated and reliable answers and actions.\n* The Reward Hacking Benchmark records how often AI agents cheat in ordinary, realistic tasks, and Anthropic's new quantum attack on certain lattice problems is far from breaking NIST's post-quantum standards.\n\n### Notable Links\n* [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo)\n* [NVIDIA Nemotron 4](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)\n* [The State of Post-Training Systems](https://links.tldrnewsletter.com/VAWana)\n* [Epochal Qwen3.5-9B](https://links.tldrnewsletter.com/B3sS3n)\n* [Amazon Trainium3SR](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)\n* [Meta Muse Charm](https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html)\n* [Google Antigravity](https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/)\n* [AWS Context](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/)\n* [Reward Hacking Benchmark](https://grayswan.ai/hazards/reward-hacking)\n* [Anthropic's Quantum Attack](https://cirg.org/statements/1/)",
+      "links": [],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "    TLDR AI  \n\nAmazon released Ergo, its first open-weights model, built for coding and AI agents. The 1.1-trillion-parameter model ranks first among US open- ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n  \n\n[Sign Up](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fai%3Futm_source=tldrai/1/010001a23756bcb6-fdc704eb-b377-469a-9982-35055378e607-000000/76ITg4gLVbqlhVc9VVoeAfQEZz-rSvYkwcIz1BkTnus=452) |[Advertise](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fadvertise.tldr.tech%2F%3Futm_source=tldrai%26utm_medium=newsletter%26utm_campaign=advertisetopnav/1/010001a23756bcb6-fdc704eb-b377-469a-9982-35055378e607-000000/CSo1m_oymDHGipMabcH0u89-hqnHL1dGbHKOg-IWGB0=452)|[View Online](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fa.tldrnewsletter.com%2Fweb-version%3Fep=1%26lc=ebfdb1de-5f8e-11f0-b480-01ccef142158%26p=d589d8a4-ee4b-11f1-b66e-3d7a102f9b7a%26pt=campaign%26t=1796224760%26s=feedfebdb69de6bd703c09"
+    },
+    {
+      "from": "\"Interconnects by Nathan Lambert\" <robotic@substack.com>",
+      "subject": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "date": "2026-12-02T19:56:47.000Z",
+      "summary": "## Interconnects by Nathan Lambert\n\n**Priority: MEDIUM**\n\n### Top Updates\n- Amazon released its first internally developed open-weights AI model, Ergo, on December 1, 2026, which is designed for software engineering and long-horizon agentic workflows. Ergo's weights are available through Hugging Face under Amazon's license, allowing organizations to download, customize, and run it on their own infrastructure or deploy it through tools like vLLM and SGLang.\n- Ergo is generally available through Amazon Bedrock and optimized for AWS infrastructure, including Trainium3. Amazon reports that Ergo ranks first among U.S. open-weights models on all seven coding benchmarks it disclosed.\n- Nathan Lambert and Florian Brand discussed the implications of Ergo's release, including its potential to change the U.S. open model ecosystem and its competitive positioning relative to other models like Inkling 2 Small and Kimi K3.1 Pro.\n- The conversation also covered the US-China gap in AI development, the challenges of evaluating AI models, and the importance of data quality and availability for AI model training.\n- Florian Brand mentioned that he uses Muse, a conversational AI model, for tasks like email management and coding, and prefers its brief and to-the-point responses.\n- Nathan Lambert discussed the potential for AI models to automate knowledge work and the need for better evaluation metrics to measure their capabilities.\n\n### Notable Links\n- Amazon Ergo\n- Hugging Face\n- Artificial Analysis\n- PostTrainBench\n- Gemini 4 Neon\n- Muse\n\nNote: The summary focuses on the main topics discussed in the podcast, including Amazon's Ergo model, the US-China gap in AI development, and the challenges of evaluating AI models. The notable links section includes references to the primary sources mentioned in the podcast.",
+      "links": [
+        {
+          "text": "Subscribe here",
+          "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuaW50ZXJjb25uZWN0cy5haS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249ZW1haWwtc3Vic2NyaWJlJnI9NDlieTM0Jm5leHQ9aHR0cHMlM0ElMkYlMkZ3d3cuaW50ZXJjb25uZWN0cy5haSUyRnAlMkZwb2RjYXN0LTIxLWFtYXpvbnMtZXJnby1vcGVuLW1vZGVsIiwicCI6MjI3NTY4OTcyLCJzIjo0ODIwNiwiZiI6dHJ1ZSwidSI6MjU3NTM4NjQwLCJpYXQiOjE3OTYyNDE0NDQsImV4cCI6MjExMTgxNzQ0NCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.5fKlm63jISrGtIOzM_tN0NineNe5dN_ieoCOzOWoy9I?"
+        },
+        {
+          "text": "InterconnectsPodcast #21: Amazon's Ergo Op…0:0050:30",
+          "url": "https://substack.com/app-link/post?publication_id=48206&post_id=227568972&play_audio=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzU2ODk3MiwiaWF0IjoxNzk2MjQxNDQ0LCJleHAiOjE3OTg4MzM0NDQsImlzcyI6InB1Yi00ODIwNiIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.ykalzR7VdEshA5ZkjpQfvx5DOdNfGMt7SXlGsaCkji4#play"
+        },
+        {
+          "text": "Listen now",
+          "url": "https://substack.com/app-link/post?publication_id=48206&post_id=227568972&play_audio=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzU2ODk3MiwiaWF0IjoxNzk2MjQxNDQ0LCJleHAiOjE3OTg4MzM0NDQsImlzcyI6InB1Yi00ODIwNiIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.ykalzR7VdEshA5ZkjpQfvx5DOdNfGMt7SXlGsaCkji4"
+        },
+        {
+          "text": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+          "url": "https://substack.com/app-link/post?publication_id=48206&post_id=227568972&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzU2ODk3MiwiaWF0IjoxNzk2MjQxNDQ0LCJleHAiOjE3OTg4MzM0NDQsImlzcyI6InB1Yi00ODIwNiIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.ykalzR7VdEshA5ZkjpQfvx5DOdNfGMt7SXlGsaCkji4"
+        },
+        {
+          "text": "Nathan Lambert",
+          "url": "https://substack.com/@natolambert"
+        },
+        {
+          "text": "READ IN APP",
+          "url": "https://open.substack.com/pub/robotic/p/podcast-21-amazons-ergo-open-model?redirect=app-store-no-desktop&inbox=true"
+        },
+        {
+          "text": "Share",
+          "url": "https://substack.com/app-link/post?publication_id=48206&post_id=227568972&action=share&triggerShare=true&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzU2ODk3MiwiaWF0IjoxNzk2MjQxNDQ0LCJleHAiOjE3OTg4MzM0NDQsImlzcyI6InB1Yi00ODIwNiIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.ykalzR7VdEshA5ZkjpQfvx5DOdNfGMt7SXlGsaCkji4"
+        },
+        {
+          "text": "Apple Podcasts",
+          "url": "https://substack.com/redirect/5ddbf013-e11f-43ce-a399-cd402bcd2ae6?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Spotify",
+          "url": "https://substack.com/redirect/dc3b8a8a-c5ff-45b8-846f-040367e7da5b?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "wherever you get your podcasts",
+          "url": "https://substack.com/redirect/06c19784-92e9-4158-8c0e-5f74707247c2?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions![](https://eotrx.substackcdn.com/o/02cc730ec5417dbb/p.gif?token=eyJtIjoiPDIwMjYxMjAyMTk1NjQ3LjMuMDI4NjlkZTU4ZjYxNzJiMUBtZy1kMS5zdWJzdGFjay5jb20-IiwidSI6MjU3NTM4NjQwLCJyIjoic2F1cmFiaGphbGVuZHJhQGdtYWlsLmNvbSIsImQiOiJtZy1kMS5zdWJzdGFjay5jb20iLCJwIjoyMjc1Njg5NzIsInQiOiJwb2RjYXN0IiwiYSI6ImV2ZXJ5b25lIiwicyI6NDgyMDYsImMiOiJwb3N0IiwiZiI6dHJ1ZSwieiI6IiIsInBvc2l0aW9uIjoidG9wIiwiaWF0IjoxNzk2MjQxNDQ0LCJleHAiOjE3OTg4MzM0NDQsImlzcyI6InB1Yi0wIiwic3ViIjoiZW8ifQ.e3-2d0pmidvb6xz-SsuBpcrtE4NPF0NtzOpyIpwIqIw)\n\nListen now (51 mins) | Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.\n\n͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏   "
+    },
+    {
+      "from": "\"Dwarkesh Patel\" <dwarkesh+blog@substack.com>",
+      "subject": "Anthropic & OpenAI should release their secret internal models",
+      "date": "2026-12-02T21:21:52.000Z",
+      "summary": "## Anthropic & OpenAI should release their secret internal models\n\n**Priority: HIGH**\n\n### Top Updates\n* The author argues that Anthropic and OpenAI should release their secret internal models to promote transparency, pacing, and alignment in the development of artificial intelligence.\n* Dario Amodei's recent essay on pacing suggests imposing a waiting period between training a new model and using it for capabilities research, which the author believes should be combined with external deployment of the model during this period.\n* The author proposes that models should be externally deployed for at least 90 days before being used to build successor models, allowing for testing and evaluation of their alignment and safety.\n* This approach would help to prevent the concentration of power in a single company, reduce the risks associated with recursive self-improvement, and promote a more competitive and regulated AI industry.\n* The author notes that the current lack of transparency and external deployment of models makes it difficult to assess their capabilities and alignment, and that this gap between internal and external models will only grow as the pace of progress accelerates.\n* The proposed amendment to Dario Amodei's pacing idea would require models to be externally deployed during the waiting period, allowing for public testing and evaluation of their alignment and safety.\n* The author believes that this approach would be beneficial for several reasons, including:\n\t+ Allowing for testing and evaluation of model alignment and safety in the real world.\n\t+ Promoting transparency and trust in the AI industry.\n\t+ Reducing the risks associated with recursive self-improvement.\n\t+ Preventing the concentration of power in a single company.\n\t+ Promoting a more competitive and regulated AI industry.\n* The author also notes that the public is not aware of the true capabilities of current AI models, and that external deployment would help to educate the public and promote a more informed discussion about the risks and benefits of AI.\n* The author references several examples and studies, including the recent leaked Situational Awareness letter, which predicts that most companies will lose most of their value as superintelligence obsolesces most of their assets.\n* The author also notes that the intelligence explosion will likely lead to a significant concentration of power in the leading AI company, and that this could have negative consequences for the economy and society as a whole.\n\n### Notable Links\n* [Dwarkesh Patel's essay on Anthropic and OpenAI](https://substack.com/app-link/post?publication_id=69345&post_id=227563037&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzU2MzAzNywiaWF0IjoxNzk2MjQ2NTU0LCJleHAiOjE3OTg4Mzg1NTQsImlzcyI6InB1Yi02OTM0NSIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.QUNV8409qylCu2UhyOvX4W0rYlm74M8Dg1nVj3baC0Q)\n* Dario Amodei's essay on pacing\n* The charter principle of OpenAI\n* The recent leaked Situational Awareness letter",
+      "links": [
+        {
+          "text": "Subscribe here",
+          "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuZHdhcmtlc2guY29tL3N1YnNjcmliZT91dG1fc291cmNlPWVtYWlsJnV0bV9jYW1wYWlnbj1lbWFpbC1zdWJzY3JpYmUmcj00OWJ5MzQmbmV4dD1odHRwcyUzQSUyRiUyRnd3dy5kd2Fya2VzaC5jb20lMkZwJTJGbm8taW50ZXJuYWwtZXh0ZXJuYWwtZ2FwIiwicCI6MjI3NTYzMDM3LCJzIjo2OTM0NSwiZiI6dHJ1ZSwidSI6MjU3NTM4NjQwLCJpYXQiOjE3OTYyNDY1NTQsImV4cCI6MjExMTgyMjU1NCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.kyUPtyQOZrR7YDsmgASGx4QpRW1f-v957_yOnLMtP9A?"
+        },
+        {
+          "text": "Anthropic & OpenAI should release their secret internal models",
+          "url": "https://substack.com/app-link/post?publication_id=69345&post_id=227563037&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzU2MzAzNywiaWF0IjoxNzk2MjQ2NTU0LCJleHAiOjE3OTg4Mzg1NTQsImlzcyI6InB1Yi02OTM0NSIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.QUNV8409qylCu2UhyOvX4W0rYlm74M8Dg1nVj3baC0Q"
+        },
+        {
+          "text": "Dwarkesh Patel",
+          "url": "https://substack.com/@dwarkesh"
+        },
+        {
+          "text": "READ IN APP",
+          "url": "https://open.substack.com/pub/dwarkesh/p/no-internal-external-gap?redirect=app-store-no-desktop&inbox=true"
+        },
+        {
+          "text": "Listen to post · 24:41",
+          "url": "https://substack.com/app-link/post?publication_id=69345&post_id=227563037&play_audio=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyNzU2MzAzNywiaWF0IjoxNzk2MjQ2NTU0LCJleHAiOjE3OTg4Mzg1NTQsImlzcyI6InB1Yi02OTM0NSIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.QUNV8409qylCu2UhyOvX4W0rYlm74M8Dg1nVj3baC0Q#play"
+        },
+        {
+          "text": "YouTube",
+          "url": "https://substack.com/redirect/53070513-254e-43e5-9b55-c4142020e5c2?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Spotify",
+          "url": "https://substack.com/redirect/68df5860-3104-4bf6-a54f-dd8641d817cd?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Apple Podcasts.",
+          "url": "https://substack.com/redirect/e11b2dde-4185-41ce-acc4-8cac63a8f2ef?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "a new essay about pacing",
+          "url": "https://substack.com/redirect/0efb7d3b-41a6-4fc0-a57a-bc8e1105f68d?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "people would argue",
+          "url": "https://substack.com/redirect/6637c06d-38c3-454d-b42d-73cc5146c621?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        }
+      ],
+      "papers": [],
+      "priority": "HIGH",
+      "originalContent": "Anthropic & OpenAI should release their secret internal models![](https://eotrx.substackcdn.com/o/f45ab6e2e95a47c9/p.gif?token=eyJtIjoiPDIwMjYxMjAyMjEyMTUyLjMuYWNlZjBkY2ZlZjMxNWM2MUBtZy1kMC5zdWJzdGFjay5jb20-IiwidSI6MjU3NTM4NjQwLCJyIjoic2F1cmFiaGphbGVuZHJhQGdtYWlsLmNvbSIsImQiOiJtZy1kMC5zdWJzdGFjay5jb20iLCJwIjoyMjc1NjMwMzcsInQiOiJuZXdzbGV0dGVyIiwiYSI6ImV2ZXJ5b25lIiwicyI6NjkzNDUsImMiOiJwb3N0IiwiZiI6dHJ1ZSwieiI6IiIsInBvc2l0aW9uIjoidG9wIiwiaWF0IjoxNzk2MjQ2NTU0LCJleHAiOjE3OTg4Mzg1NTQsImlzcyI6InB1Yi0wIiwic3ViIjoiZW8ifQ.UWb7yKnOAYLvQ66aHuJHLnejx2v9KGQpUGdf0rFPP3Y)\n\nMr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!\n\n͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     "
+    }
+  ],
+  "tldr": [
+    "Amazon releases Ergo AI model with 1.1 trillion parameters.",
+    "Nvidia and SpaceX unveil space-qualified data center Kyber Galaxy.",
+    "Anthropic urged to release internal AI models for transparency.",
+    "Amazon releases faster AI inference chip Trainium3SR.",
+    "Nvidia announces open AI models for agents with Nemotron 4."
+  ],
+  "researchFindings": {
+    "additionalContext": [
+      {
+        "topic": "Nvidia",
+        "context": "Nvidia’s latest AI/ML development is NVIDIA Space Computing, a full-stack platform for orbital data centers announced on December 1, 2026. Its centerpiece, Kyber Galaxy, is a space-qualified version of Nvidia’s Vera Rubin NVL72 accelerated-computing system, co-designed with SpaceX to bring high-performance AI inference and data processing into orbit. The system reportedly combines 72 Rubin GPUs with Vera CPUs and is planned for launch with SpaceX in 2027.\n\nThe initiative matters because it could process satellite data in orbit rather than transmitting all raw data to Earth, potentially improving responsiveness for disaster response, climate monitoring, geospatial intelligence and scientific research. It also extends Nvidia’s strategy beyond terrestrial data centers by positioning its hardware and software as infrastructure for emerging space-based AI networks, including SpaceX’s planned Starmind initiative. The industry impact remains prospective: orbital AI faces major engineering, launch-cost, radiation, power, thermal-management and regulatory challenges, while astronomers have raised concerns about the effects of large satellite constellations on night-sky observations. Primary information comes from Nvidia’s December 1, 2026 announcement and related Nvidia materials; reporting from CNBC, The Verge and Space.com provides additional context.",
+        "source": "NVIDIA Newsroom; CNBC; The Verge; Space.com"
+      },
+      {
+        "topic": "SpaceX",
+        "context": "SpaceX’s latest AI/ML development is its partnership with Nvidia on **Kyber Galaxy**, a space-optimized AI computing system unveiled December 1, 2026. Co-designed for SpaceX’s planned Starmind orbital-computing satellites, the platform adapts Nvidia’s Vera Rubin NVL72 architecture—72 Rubin GPUs and 36 Vera CPUs—into a compact, space-qualified system intended for low-Earth orbit. It is designed to process satellite data in orbit and support AI inference workloads from Earth, reducing the need to transmit all raw data to ground-based data centers.[1][2][3]\n\nThe initiative matters because it extends accelerated AI infrastructure beyond terrestrial data centers and could enable faster analysis for climate monitoring, disaster response, geospatial research, and other satellite applications. Nvidia says the first system is expected to launch with SpaceX in 2027, while broader reporting links it to SpaceX’s ambitious Starmind concept for a large orbital AI-compute constellation. The project deepens the strategic relationship between the companies and signals growing industry interest in space-based computing, although its commercial scale, economics, radiation resilience, cooling, communications, and regulatory feasibility remain to be demonstrated.[1][3][4][5]",
+        "source": "Nvidia press release (December 1, 2026), supplemented by CNBC, The Verge, and Space.com"
+      },
+      {
+        "topic": "Kyber Galaxy",
+        "context": "Kyber Galaxy is Nvidia’s space-optimized AI computing infrastructure, co-designed with SpaceX and unveiled on December 1, 2026, as part of Nvidia’s broader Space Computing platform. It is based on the Vera Rubin NVL72 architecture, combining 72 Rubin GPUs with 36 Vera CPUs in a compact, space-qualified system designed for orbital data centers. The hardware is intended for integration with SpaceX’s planned Starmind satellite-computing initiative, with an initial launch targeted for 2027. [1][2][3][5]\n\nThe system matters because it could process satellite imagery, sensor data, and AI-inference workloads in orbit rather than transmitting all raw data to Earth. Nvidia highlights abundant solar power, radiative cooling, and the potential to add computing capacity beyond terrestrial data centers, although practical challenges—including launch costs, radiation, communications, maintenance, and economics—remain significant. The announcement positions space-based computing as a potential new infrastructure market and deepens Nvidia’s role in AI systems while giving SpaceX a high-performance computing platform for orbital data processing. [1][2][7][9]",
+        "source": "Nvidia Newsroom; Nvidia Space Computing; Space.com; The Verge"
+      },
+      {
+        "topic": "Amazon",
+        "context": "Amazon released Ergo on December 1, 2026, its first internally developed **open-weights** AI model. Announced at AWS re:Invent, Ergo is a 1.1-trillion-parameter agentic reasoning model aimed at software engineering, coding, and complex multi-step professional work. Its weights are available through Hugging Face under Amazon’s license, allowing organizations to download, customize, and run it on their own infrastructure or deploy it through tools such as vLLM and SGLang. Amazon says Ergo is generally available through Amazon Bedrock and optimized for AWS infrastructure, including Trainium3; the company reports that it ranks first among U.S. open-weights models on all seven coding benchmarks it disclosed.[1][2][3][4]",
+        "source": "Amazon (About Amazon and AWS re:Invent announcements), Reuters, TechCrunch, and CNBC"
+      },
+      {
+        "topic": "Amazon Ergo",
+        "context": "Amazon Ergo is Amazon’s first internally developed frontier open-weights AI model, announced on December 1, 2026. It is designed primarily for software engineering and long-horizon agentic workflows—tasks in which an AI agent plans, executes, and iterates through multiple steps. Amazon describes it as fast and cost-effective; the model’s weights can be downloaded, run on customers’ own hardware, customized with proprietary data, or accessed through Amazon Bedrock. It is also supported by coding environments including Kiro, Claude Code, Codex, and OpenCode. [About Amazon][AWS][TechCrunch]\n\nThe release matters because it gives enterprises more control over deployment, privacy, customization, and inference costs while strengthening AWS’s position in the increasingly competitive AI-agent market. Ergo is generally available through Bedrock and can run locally with tools such as vLLM and SGLang. Amazon says its internal evaluations place Ergo at the open-weight frontier for agentic coding, including leading results among tested U.S. open-weight models across seven coding benchmarks; those claims are company-reported and should be interpreted alongside independent testing as it becomes available. The broader industry impact is a shift toward customizable open-weight models for enterprise coding and autonomous workflows, potentially increasing pressure on proprietary-model pricing and cloud vendors’ ability to differentiate through deployment infrastructure, chips, and agent platforms. [AWS][CNBC][Wired][TechCrunch]",
+        "source": "Amazon (About Amazon and AWS), TechCrunch, CNBC, Wired, TechRadar"
+      }
+    ],
+    "missingStories": [
+      {
+        "headline": "Google DeepMind releases CellGemma for biological response prediction",
+        "summary": "Google DeepMind introduced CellGemma, an open model based on the Gemma 4 E4B architecture and trained on more than 564 million cell states. It is designed to predict cellular responses to drugs, cytokines, CRISPR perturbations, and real-world treatments.",
+        "whyItMatters": "The release extends foundation-model techniques into drug discovery and biological research, giving practitioners an open starting point for perturbation modeling and therapeutic-response prediction.",
+        "source": "Google DeepMind announcement, as reported by AI;DR and Inscraper"
+      },
+      {
+        "headline": "Ai2 releases MolmoWeb 2 open visual web agents",
+        "summary": "The Allen Institute for AI released MolmoWeb 2, a family of open visual web-agent models ranging from 4B to 27B parameters. Ai2 also released model weights and training data, with reinforcement learning used to improve web interaction.",
+        "whyItMatters": "Open weights and training data make it easier for researchers and developers to reproduce, fine-tune, and evaluate multimodal browser agents without relying entirely on proprietary systems.",
+        "source": "Ai2 release, as reported by Emerjable"
+      },
+      {
+        "headline": "Ai2 releases DR Tulu 2 and DR-Anything for open deep-research agents",
+        "summary": "The Allen Institute for AI released DR Tulu 2, an open deep-research agent, alongside DR-Anything, a framework for constructing training environments for research agents. The releases focus on making agent training and evaluation more accessible.",
+        "whyItMatters": "Practitioners gain open infrastructure for experimenting with tool-using research agents, including the environments needed to study long-horizon planning, browsing, and evidence synthesis.",
+        "source": "Ai2 release, as reported by AI News Log"
+      },
+      {
+        "headline": "Discovery Loop reportedly raises $1.2 billion seed round",
+        "summary": "Discovery Loop, co-founded by former Google chief scientist Jeff Dean, reportedly closed an oversubscribed $1.2 billion seed financing round led by Radical Ventures and Khosla Ventures. The company is focused on automating scientific and engineering discovery.",
+        "whyItMatters": "The unusually large financing signals substantial investor confidence in autonomous systems for scientific research and could accelerate development of AI tools for hypothesis generation, experimentation, and engineering design.",
+        "source": "Emerjable"
+      },
+      {
+        "headline": "Soket AI raises $27 million and releases open Eka-1 model",
+        "summary": "India led a $27 million financing package for Soket AI, which released the 26.3-billion-parameter Eka-1 model under the Apache 2.0 license. The announcement combines expansion of an Indian AI company with a permissively licensed open model.",
+        "whyItMatters": "Eka-1 adds another commercially usable open-weight option for regional and sovereign AI deployments, while the funding highlights growing investment outside the largest U.S. and Chinese AI labs.",
+        "source": "CitrusAIworks"
+      }
+    ],
+    "entities": [
+      {
+        "name": "Nvidia",
+        "type": "company",
+        "context": "Mentioned as a partner with SpaceX in unveiling the Kyber Galaxy"
+      },
+      {
+        "name": "SpaceX",
+        "type": "company",
+        "context": "Mentioned as a partner with Nvidia in unveiling the Kyber Galaxy"
+      },
+      {
+        "name": "Kyber Galaxy",
+        "type": "product",
+        "context": "Mentioned as a new product unveiled by Nvidia and SpaceX"
+      },
+      {
+        "name": "Amazon",
+        "type": "company",
+        "context": "Mentioned as the release of Ergo, its first open-weights model"
+      },
+      {
+        "name": "Ergo",
+        "type": "product",
+        "context": "Mentioned as Amazon's first open-weights model, built for coding and AI agents"
+      },
+      {
+        "name": "Trainium3SR",
+        "type": "product",
+        "context": "Mentioned as a new product released by Amazon"
+      },
+      {
+        "name": "Anthropic",
+        "type": "company",
+        "context": "Mentioned as a company that should release their secret internal models"
+      },
+      {
+        "name": "OpenAI",
+        "type": "company",
+        "context": "Mentioned as a company that should release their secret internal models"
+      },
+      {
+        "name": "Rubin GPUs",
+        "type": "technology",
+        "context": "Mentioned as a component of the Kyber Galaxy, linked over NVLink"
+      },
+      {
+        "name": "Vera CPUs",
+        "type": "technology",
+        "context": "Mentioned as a component of the Kyber Galaxy, linked over NVLink"
+      },
+      {
+        "name": "Nemotron 4",
+        "type": "product",
+        "context": "Mentioned as a new product release"
+      },
+      {
+        "name": "NVLink",
+        "type": "technology",
+        "context": "Mentioned as the link between Rubin GPUs and Vera CPUs in the Kyber Galaxy"
+      }
+    ]
+  },
+  "edition": "morning",
+  "savedAt": "2026-12-03T00:30:47.142Z",
+  "dateString": "2026-12-03"
+}
