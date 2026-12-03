@@ -47,6 +47,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[conviction]] — Sarah Guo's AI-focused VC firm (~$1B AUM); bets on the AI application/inference layer above foundation models; six portfolio companies past $10B including [[baseten]] and Harvey (Aug 2026)
 - [[cohere]] — Toronto enterprise LLM vendor; open-source Transcribe ASR tops HuggingFace leaderboard across 14 languages *(stale)*
 - [[crusoe]] — US AI-infrastructure company; $3.9B raise (Sep 2026) to build massive DCs plus truck-transportable modular "Spark" AI factories that connect to power almost anywhere
+- [[crux-ai]] — AI-compute company backed by Blackstone + Alphabet; nearing tens-of-billions-of-dollars AI-chip rental deal with [[meta]] (Dec 2026)
 - [[decart]] — Israeli AI startup reportedly near acquisition by Amazon in Nov 2026 for more than $7 billion (potentially approaching $7.5 billion); one of the largest AI-startup consolidation deals of late 2026
 - [[deepseek]] — Chinese frontier lab; ships DeepSeek-OCR, DeepSeekMath-V2 IMO gold, V3.2/Speciale *(stale)*
 - [[disney]] — entertainment giant; $1B Sora/ChatGPT character deal w/ OpenAI + Google IP lawsuit Dec 2025 *(stale)*
@@ -56,6 +57,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[elevenlabs]] — voice-AI company; Iconic Voice Marketplace + Eleven v4 + Eleven v4 Turbo (90+ languages) + Cue forced-alignment model (Oct 2026)
 - [[engram]] — Neo Lab building a persistent, learned memory layer for AI to improve efficiency and reduce inference costs (Jun 2026)
 - [[epoch-ai]] — AI research org quantifying frontier-AI compute, cost, and capabilities; Oct 2026 Epoch Brief: ~2B AI agents on 2027-shipped chips, cost of AI performance falling ~47%/quarter (~13×/year), OpenAI median-researcher daily agent spend <$1 Jan → ~$600 Aug
+- [[ergo]] — Amazon's 1.1T-total / ~55B-active parameter open-weight MoE foundation model for agentic coding + long-running tasks + enterprise workloads; announced at AWS re:Invent (Dec 2026)
 - [[etched]] — AI inference chip startup; exits stealth Jul 2026 at $5B valuation ($800M raised, $1B+ in contracts, first inference racks shipping summer 2026)
 - [[extropic]] — TSU thermodynamic-sampling chip; ~10,000× energy-efficiency claim *(stale)*
 - [[fauna-robotics]] — Home-robotics startup acquired by Amazon Nov 2026 as part of a new home-robot project targeting dynamic-home-environment navigation (successor to Astro)
@@ -105,6 +107,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[metr]] — Model Evaluation & Threat Research; independent AI safety + evaluation org studying frontier-model capabilities + autonomous AI systems + AI R&D acceleration + loss-of-control risks; Nov 2026 publishes high-access assessment of Anthropic (Aug 12–Oct 29) + ~$71M in six-month new commitments
 - [[meta]] — Muse Spark + open-weights pivot; $21B CoreWeave; SAM 3/3D; WorldGen
 - [[microsoft]] — Copilot ecosystem; Mico personality; Copilot App Builder; renewed OpenAI ~27% stake
+- [[midea]] — Chinese appliance + HVAC manufacturer; PortaSplit AI-driven 15% compressor-airflow improvement, 200K+ units shipped by mid-2026; Meiyan multimodal platform + "Home Brain" / "Factory Brain" strategies; INSEAD Blue-Ocean case study (Dec 2026)
 - [[midjourney]] — bootstrapped frontier AI lab; text-to-image core + V1 video + Midjourney Medical Scanner (full-body ultrasonic CT); CEO David Holz (Jun 2026)
 - [[minimax]] — Chinese frontier-model lab; M2.1 coding model
 - [[mirendil-ai]] — New AI lab founded by ex-Anthropic/OpenAI/Google/xAI employees; $200M seed; building self-improving science research AI (Jun 2026)
@@ -572,6 +575,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[mistral-ocr-4]] — Mistral's OCR successor — bounding boxes + confidence scores + 170 languages + single-container deployment; built specifically for RAG pipelines (Jun 2026)
 - [[mistral-studio]] — Mistral's production-AI platform *(stale)*
 - [[modsmith]] — Anthropic's distribution platform for sharing and installing Claude Mods — the companion registry to the Claude Code mod ecosystem (Oct 2026)
+- [[molmoweb-2]] — Ai2's Dec 2026 open family of visual web-agent models at 4B/9B/27B parameters, reportedly built on Qwen3.5; interprets webpages + performs web-based tasks; open alternative to proprietary browser-use agents
 - [[muse-ember]] — Meta Superintelligence Labs' Nov 9 2026 smallest + most cost-efficient Muse-family model; `muse-ember-1.0` on Model API + Muse Code; matches Claude Haiku 5.5 reasoning score at ~1/3 cost; $0.10/$0.50 per M input/output
 - [[muse-glimmer]] — Meta's open-source 30B model optimized for "always-on" agents; fourth Muse-family product-line (Aug 2026)
 - [[muse-image]] — Meta's first proprietary AI image-generation model; Muse family replaces Llama era; Muse Spark agentic integration; #2 Image Arena at launch (Jul 2026)
@@ -722,6 +726,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[wispr-flow]] — voice-dictation + AI-editing product letting devs prompt agents in [[cursor]] / VS Code / JetBrains ~4× faster than typing; Bloomberg-reported $260M @ ~$2B Menlo Ventures lead (Jun 2026)
 - [[world-action-models]] — NVIDIA's model family for robot manipulation with generalization beyond training scenes; part of NVIDIA physical-AI stack alongside [[isaac-groot]] + [[alpamayo]] (Aug 2026)
 - [[worldparticle]] — MIT + University of British Columbia unified AI model for physical simulation (Nov 2026); replaces specialized simulators with a shared architecture; demonstrates on granular materials and protein folding
+- [[xbox]] — Microsoft's game-development + distribution platform; Dec 2026 developer-platform updates ship AI-ready Partner Center CLI + retail-to-devkit conversion + free PlayFab Foundation Mode + AMD FSR 4.1.2 INT8 ML upscalers via Oct 2026 Game Development Kit
 - [[xcode-27]] — Apple's Sep 2026 Xcode release with model-agnostic coding agents + workflow customization + Device Hub for unified device management
 - [[zcode]] — [[zhipu-ai]]'s cross-platform (macOS/Windows/Linux) agentic-coding IDE; ships with [[glm-5-2]] tuned specifically for ZCode's plan → code → review → deploy loop (Jul 2026)
 - [[zero-language]] — Vercel Labs' Jul 2026 experimental language storing programs as a graph database (not text); agents patch nodes not text; <10 KiB native binaries; borrow-checker; structured JSON compiler errors with stable codes; version-pinned `zero skills` command
