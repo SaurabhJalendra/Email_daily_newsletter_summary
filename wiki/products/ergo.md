@@ -8,9 +8,10 @@ type: product
 
 > **Type**: product (foundation model)
 > **First mentioned**: 2026-12-03-evening
-> **Last updated**: 2026-12-03-evening
+> **Last updated**: 2026-12-04-morning (**TLDR AI HIGH daily-digest AI Models & Research cycle-N+1 restatement — *"AWS released the 1.1-trillion-parameter open-weight Ergo model, designed for agentic coding and long-running software tasks, marking a significant advancement in open-weight models"*. Pairs cycle-structurally with same-cycle [[nemotron-4]] NEW GTC-Washington unveiling as *canonical early-Dec-2026 twin-vendor open-weight-frontier-agentic-coding canonical anchor pair* — Amazon-hyperscaler-tier (1.1T open-weight MoE) + NVIDIA-chipmaker-tier (Nemotron 4 Super frontier-level agentic coding). See [[nemotron-4]] this cycle — *source: data/summaries/2026-12-04-morning.json (TLDR AI HIGH; daily-digest AI Models & Research; attribution AWS re:Invent + AI Daily + The World of AI)*)
+> **Previously updated**: 2026-12-03-evening
 > **Status**: active
-> **Related**: [[amazon]], [[open-source-models]], [[agent-frameworks]]
+> **Related**: [[amazon]], [[nemotron-4]], [[open-source-models]], [[agent-frameworks]]
 
 ## Summary
 

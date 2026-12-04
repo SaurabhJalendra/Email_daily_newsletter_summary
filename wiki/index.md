@@ -50,6 +50,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[crux-ai]] — AI-compute company backed by Blackstone + Alphabet; nearing tens-of-billions-of-dollars AI-chip rental deal with [[meta]] (Dec 2026)
 - [[decart]] — Israeli AI startup reportedly near acquisition by Amazon in Nov 2026 for more than $7 billion (potentially approaching $7.5 billion); one of the largest AI-startup consolidation deals of late 2026
 - [[deepseek]] — Chinese frontier lab; ships DeepSeek-OCR, DeepSeekMath-V2 IMO gold, V3.2/Speciale *(stale)*
+- [[discovery-loop]] — Public Benefit Corporation co-founded Aug 2026 by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals, Quoc Le after departing Google; $1.2B seed round announced Dec 2 2026 led by Radical Ventures + Khosla Ventures (Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet participate); mission is to automate ML + science + engineering
 - [[disney]] — entertainment giant; $1B Sora/ChatGPT character deal w/ OpenAI + Google IP lawsuit Dec 2025 *(stale)*
 - [[doordash]] — US local-commerce + food/grocery delivery platform; Ask DoorDash + Text DoorDash + Model Context Protocol enterprise ordering AI agents; agrees Oct 29 2026 to acquire [[instacart]] for ~$17B ($65/share, late-2027-to-H1-2028 close, 50,000+ additional-stores combined-merchant-coverage)
 - [[dyna-robotics]] — robotics startup building World-Action Models + semi-humanoid physical agents for hour-long real-world workflows; [[dyna-2]] WAM pretrained on 1M+ hours of egocentric human video + [[dyna-2-1]] semi-humanoid system; Best Western + Din Tai Fung named deploy customers (Oct 2026)
@@ -236,6 +237,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[canva-ai-2]] — Canva's Apr 2026 AI-native creative environment; fully editable generated designs *(stale)*
 - [[career-ops]] — Open-source AI system by Santiago Fernández de Valderrama that automates end-to-end job search (~50K+ GitHub stars at launch, Jun 2026)
 - [[canva-design-model]] — Canva's in-house multimodal foundation model *(stale)*
+- [[cellgemma]] — Google DeepMind's Dec 2026 open-weights cell-biology foundation model (Gemma 4 E4B base) predicting human cell response to drugs, immune signals, and CRISPR gene edits
 - [[chatgpt]] — OpenAI's assistant; Atlas browser, Company Knowledge, group chats, shopping, voice+text
 - [[chatgpt-atlas]] — OpenAI's Chromium-based AI browser; hidden-text hijack vulnerability *(stale)*
 - [[chatgpt-company-knowledge]] — workplace-RAG ChatGPT over Slack/Drive/SharePoint/GitHub/Gmail *(stale)*
@@ -377,6 +379,8 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[gemini-4-argon]] — Google's Sep 30 2026 flagship Gemini 4 frontier model; 1M output tokens, $2/$10 intro pricing (→ $4/$20), DeepSWE v1.1 77.9% + Vals Index leader + 68% CWE-bench v1 tie; leads 13/18 benchmarks; Fairwind-Program-gated; Google uses internally to free 300 TiB DC memory + migrate 800K lines C/C++→Rust (Oct 2026); preparing broader public release (Antigravity selector references, Oct 13 2026)
 - [[gemini-4-carbon]] — Google's Oct 29 2026 cybersecurity + complex-software-engineering frontier Gemini-4 SKU; initial access via [[fairwind-program]] cyber-defender gating; reported SEC-bench Pro 88.2% / ExploitGym 54.8% / CWE-bench 71.0%; framed as retaking the world's no. 1 spot on updated harder benchmarks
 - [[gemini-4-hydrogen]] — Google's Nov 2026 lower-cost agentic Gemini-4-family variant for fast execution across agentic workflows; 1M-token context; available via Gemini API + AI Studio + Google Search + Gemini app
+- [[gemini-4-live]] — Google's Dec 2 2026 real-time multimodal voice model; 0.39s time-to-first-audio (>3× faster than Gemini 3.8 Live); 2,000+ expressive voices; rolling out across Gemini app + Search Live + AI Studio + Live API + Antigravity + Android XR
+- [[gemini-4-live-translate]] — Google's Dec 2 2026 real-time speech-to-speech translation model (companion to Gemini 4 Live); 70+ languages; ~2s turn-taking (down from 3s+); preserves speaker tone and rhythm; Gemini Live API + Google Translate + Google Meet (Dec 3 upgrade)
 - [[gemini-4-neon]] — Google's Nov 2026 mid-tier Gemini 4 model for software engineering + knowledge work + scientific tasks; 1M-token context; $3/$15 pricing with $0.15 cached input; reported #1 on Artificial Analysis Coding Agent Index at launch
 - [[gemini-4-pro]] — Google DeepMind's next flagship Gemini (codename "argon"); internal-checkpoint leaked Sep 2026 (2M-token context, 2.4-min high-thinking-effort first output, October target)
 - [[gemini-notebook]] — Google's rebrand of NotebookLM under the Gemini umbrella; grounded summarization + citation + multi-source synthesis with deeper Gemini-app + Google-Search integration (Jul 2026)
@@ -517,6 +521,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[mai-transcribe-2]] — Microsoft's Sep 2026 speech-recognition model at $0.10/hour across 60 languages; positioned as fastest + most accurate + cheapest in market
 - [[marble]] — World Labs' commercial world model; persistent 3D environments from text/images/video *(stale)*
 - [[matraix]] — Harvard-MIT digital world simulating Earth's population with 8.3B agents mirroring real humans; large-scale multi-agent social simulation substrate (Aug 2026)
+- [[mcpfs]] — OpenAI's Dec 2026 open-source tool mounting MCP servers as a read-only Linux filesystem (resources→files, skills→directories, tools→shell scripts); github.com/openai/mcpfs
 - [[medgemma]] — Google open medical-imaging model family (Jan 2026) *(stale)*
 - [[melius]] — node-based creative canvas for AI-generated digital assets; bulk team generation via top image + video models; positions against chat-tier AI creative-tool excessive-prompting + inconsistency (Jul 2026)
 - [[mercury-3]] — Inception's Oct 2026 diffusion-based LLM; >1,000 tokens/sec on NVIDIA GPUs + up to 1M-token context; claims performance comparable to or better than GPT-6 Luna + Claude Haiku 5.5 (awaits independent benchmarking)
@@ -778,6 +783,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[industrial-robotics]] — factory-and-manufacturing-floor robotics substrate — programmable robots + computer vision + sensors + AI models under strict cycle-time, uptime, safety, and quality constraints; distinct from humanoid-general-autonomy by its emphasis on short-horizon tasks, reliable execution, and economic payback ([[standard-bots]] + [[nvidia-cosmos]] + Isaac GR00T + Gemini Robotics 2 anchor cohort, Oct 2026)
 - [[intelligent-ui]] — OpenAI's Oct 2026 ChatGPT UX paradigm shifting from text-only chat to responses that dynamically compose text + visuals + diagrams + charts + forms + tappable buttons + calculators + bill-splitters + games; ships with GPT-6 to 1.2B+ ChatGPT users; Astra excluded from Intelligent UI in ChatGPT
 - [[j-space]] — Anthropic interpretability finding — emergent internal workspace inside Claude for silent reasoning + planning + multi-step reasoning; J-lens open-source tool + Content Seal watermarking pairing; "A Global Workspace in Language Models" paper (Jul 2026)
+- [[jeff-dean]] — Former Google chief scientist; co-founder of [[discovery-loop]] (Aug 2026); $1.2B seed round announced Dec 2 2026 led by Radical Ventures and Khosla Ventures
 - [[jensen-huang]] — NVIDIA co-founder + longtime CEO; reportedly resigned Nov 12 2026 after personal-conduct and alleged-foreign-intelligence-contact reports; CFO Colette Kress interim CEO; "Stand with Jensen" reinstatement petition surpasses 160K signatures by Nov 16 2026 with Elon Musk among signatories
 - [[john-jumper]] — Google DeepMind VP and 2024 Nobel Chemistry laureate (AlphaFold co-creator); departs for Anthropic in June 2026
 - [[jonathan-ross]] — Groq founder + Google TPU inventor; now NVIDIA Chief Software Architect after Dec 2025 $20B Groq-NVIDIA deal — 3-week phone call into NVIDIA's largest deal ever (Jul 2026)
