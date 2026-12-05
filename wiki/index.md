@@ -48,6 +48,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[cohere]] — Toronto enterprise LLM vendor; open-source Transcribe ASR tops HuggingFace leaderboard across 14 languages *(stale)*
 - [[crusoe]] — US AI-infrastructure company; $3.9B raise (Sep 2026) to build massive DCs plus truck-transportable modular "Spark" AI factories that connect to power almost anywhere
 - [[crux-ai]] — AI-compute company backed by Blackstone + Alphabet; nearing tens-of-billions-of-dollars AI-chip rental deal with [[meta]] (Dec 2026)
+- [[decagon]] — AI customer-experience vendor; ships [[arcus]] frontier model for customer conversations with reported procedure-adherence parity vs GPT-6.2 Sol + Claude Opus 5.5 on AdherenceBench (Dec 2026)
 - [[decart]] — Israeli AI startup reportedly near acquisition by Amazon in Nov 2026 for more than $7 billion (potentially approaching $7.5 billion); one of the largest AI-startup consolidation deals of late 2026
 - [[deepseek]] — Chinese frontier lab; ships DeepSeek-OCR, DeepSeekMath-V2 IMO gold, V3.2/Speciale *(stale)*
 - [[discovery-loop]] — Public Benefit Corporation co-founded Aug 2026 by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals, Quoc Le after departing Google; $1.2B seed round announced Dec 2 2026 led by Radical Ventures + Khosla Ventures (Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet participate); mission is to automate ML + science + engineering
@@ -223,6 +224,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[anthropic-public-benefit-fund]] — Anthropic's Oct 2026 wholly-owned LLC vehicle for AI-safety + public-interest funding; 5% of shares (subject to stockholder approval) + 2%-per-50%-valuation-growth-above-baseline ratchet; targets economic + labor impacts of AI
 - [[apple-homeview]] — Apple's forthcoming smart-home hub as central command center for Apple-powered households; limited selection of supported Apple applications and no App Store for additional software (Oct 2026)
 - [[apple-m5]] — Apple's M-series (M5, M5 Ultra, M6) on-device AI silicon
+- [[arcus]] — Decagon's Dec 2026 frontier model for customer conversations; reported procedure-adherence parity with GPT-6.2 Sol + Claude Opus 5.5 on Decagon's AdherenceBench
 - [[audex]] — NVIDIA's 30B / 3B active MoE unified text + audio model — preserves text intelligence while adding broad audio generation and understanding (Jul 2026)
 - [[beam]] — Reflection AI's Oct 2026 open-weight flagship — 501B-total / 23B-active sparse MoE for coding, reasoning, and agentic workloads; US open-weight counter to DeepSeek + Qwen
 - [[beni-robot]] — Aug 2026 consumer follow-and-film robot; tracks users at 17.9 mph, navigates obstacles, cuts footage into a reel, all on-device (no cloud)
@@ -519,6 +521,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[mai-cyber-1-flash]] — Microsoft's Jul 2026 cost-optimized AI cybersecurity model; 96% CyberGym paired with GPT-5.4; half the cost of previous MAI cyber system; integrated into Microsoft MDASH agent system
 - [[mai-thinking-1]] — Microsoft's first internally-built reasoning + Codex-competitor model family (MAI-Thinking-1 35B-active + MAI-Code-1-Flash 5B); Build 2026 (Jun 2026)
 - [[mai-transcribe-2]] — Microsoft's Sep 2026 speech-recognition model at $0.10/hour across 60 languages; positioned as fastest + most accurate + cheapest in market
+- [[mai-transcribe-2-5]] — Microsoft's Dec 2026 speech-recognition point-release successor to MAI-Transcribe-2; 23% WER reduction vs prior generation across 60 languages
 - [[marble]] — World Labs' commercial world model; persistent 3D environments from text/images/video *(stale)*
 - [[matraix]] — Harvard-MIT digital world simulating Earth's population with 8.3B agents mirroring real humans; large-scale multi-agent social simulation substrate (Aug 2026)
 - [[mcpfs]] — OpenAI's Dec 2026 open-source tool mounting MCP servers as a read-only Linux filesystem (resources→files, skills→directories, tools→shell scripts); github.com/openai/mcpfs
@@ -666,6 +669,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[qwen-image-2]] — Alibaba's Feb 2026 unified image gen + editing model; #2/#3 AI Arena Elo *(stale)*
 - [[qwen-image-3]] — Alibaba's Jul 2026 image model; 4,500-token prompts + 10px legible text + 12-language rendering + real-looking UI mockups; invite-only, no open weights, mixed vs GPT Image 2
 - [[qwen3-coder-next]] — Alibaba's Feb 2026 open-weights 80B MoE coding-agent model (800K coding tasks) *(stale)*
+- [[qwen4-35b-a3b]] — Alibaba's Dec 4 2026 open-weight Qwen4-generation compact MoE under Apache 2.0; 35B total / ~3.8B active per token / 256 routed experts / 1M-token context / native text+image+video; matches Qwen3.8-Flash-Next (125B) on coding, tool use, and video understanding; day-0 on [[ollama]]
 - [[qwen4-max]] — Alibaba's Nov 2026 Qwen4-generation flagship — reported 2.4T parameters + 1M-token context + lower average task costs; positioned as major Chinese competitor for complex reasoning + agentic workloads; 3D modeling + game development + finance workload scope
 - [[qwengyre]] — Oct 2026 "QwenGyre: An Elastic Reinforcement Learning Framework for Training xLong-Horizon Agents" (arxiv.org/abs/2609.33848); likely Alibaba Qwen team based on naming cohort
 - [[rtx-spark]] — NVIDIA's 1-petaflop consumer-PC superchip for running frontier-scale AI models locally on laptops and desktops; ships fall 2026
