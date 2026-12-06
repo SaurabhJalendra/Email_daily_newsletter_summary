@@ -9,7 +9,7 @@ type: topic
 > **Type**: topic
 > **First mentioned**: 2026-09-28-morning
 > **Last updated**: 2026-09-28-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[anthropic]], [[chatgpt]], [[gemini]], [[ai-cybersecurity-arms-race]], [[ai-regulation]], [[prompt-injection]]
 
 ## Summary

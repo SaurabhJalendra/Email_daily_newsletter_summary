@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[google]]
 > **First mentioned**: 2026-09-24-morning
 > **Last updated**: 2026-09-24-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[google]], [[gemini]], [[gemini-3-8-flash]], [[gemini-3-1-flash-tts]], [[elevenlabs]], [[fish-audio]], [[speechmatics]], [[linden-stt]]
 
 ## Summary

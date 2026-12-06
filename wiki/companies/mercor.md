@@ -9,7 +9,7 @@ type: company
 > **Type**: company
 > **First mentioned**: 2025-10-28
 > **Last updated**: 2026-09-18-evening (**Reactivates from stale — Mercor ships [[apex-agents]] ("APEX-Agents", the AI Productivity Index for Agents) — a public leaderboard that evaluates frontier AI on long-horizon multi-step tasks across economically valuable work, ranking models by productivity**. AlphaSignal HIGH: *"Mercor has released APEX-Agents, the AI Productivity Index for Agents, which evaluates frontier AI on long-horizon, multistep tasks across economically valuable work. The leaderboard ranks models by productivity, providing a comparison of their performance on various tasks"*. First-in-wiki *concrete Mercor-authored APEX-Agents leaderboard canonical anchor* on frontier-model evaluation-substrate (structurally significant — repositions Mercor from *human-labeling-labor infrastructure operator* into *frontier-agent-evaluation-substrate operator*; pairs cycle-structurally with [[benchmark-integrity]] arc as *concrete Mercor-authored economically-valuable-multi-step-work benchmark canonical anchor tier*; canonicalizes Mercor as *canonical mid-Sep-2026 agent-productivity-evaluation-tier operator*; likely durable reference-anchor for future frontier-agent-benchmarking discussion). See [[apex-agents]] (NEW) + [[benchmark-integrity]] + [[agent-frameworks]] — *source: data/summaries/2026-09-18-evening.json (AlphaSignal HIGH "⚖️ OpenAI GPT-6 Astra targets law firms with 230M-URL index")*)
-> **Status**: active
+> **Status**: stale
 > **Related**: [[ai-funding-rounds]], [[enterprise-ai]], [[apex-agents]], [[benchmark-integrity]]
 
 ## Summary

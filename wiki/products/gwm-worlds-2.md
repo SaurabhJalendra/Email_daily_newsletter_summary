@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[runway]]
 > **First mentioned**: 2026-09-05-morning
 > **Last updated**: 2026-09-25-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[runway]], [[runway-gen-4-5]], [[solaris]], [[world-labs]], [[world-models]], [[atlas-world-labs]], [[hydra-0]], [[odyssey-3]], [[ai-video-generation]]
 
 ## Summary

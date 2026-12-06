@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[nvidia]]
 > **First mentioned**: 2026-10-06-morning
 > **Last updated**: 2026-10-06-morning
-> **Status**: launched
+> **Status**: stale
 > **Related**: [[nvidia]], [[ai-hardware]], [[apple-m5]], [[ollama]]
 
 ## Summary

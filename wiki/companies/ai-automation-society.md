@@ -16,7 +16,7 @@ type: company
 > **Previously updated**: 2026-08-23-evening (Aug 16 digest — Nate Herk *"Becoming AI Native"* book launch + 5-of-6 Claude-Code-centric videos + AIS+ 5-step framework)
 > **Previously updated**: 2026-08-02-evening (first hackathon launch $6K prizes + beginner track + 100K+ members + 2K+ Plus subscribers)
 > **Previously updated**: 2026-07-26-evening (cycle-2 weekly digest — Nate Herk monetization videos + member wins + Claude Opus 5 positioning)
-> **Status**: active
+> **Status**: stale
 > **Related**: [[skool]], [[n8n]], [[no-code-ai-automation]], [[claude-code]], [[claude-opus-5]], [[claude-fable-5]]
 
 ## Summary

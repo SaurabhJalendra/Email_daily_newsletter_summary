@@ -10,7 +10,7 @@ type: company
 > **Parent**: [[google]] (Alphabet)
 > **First mentioned**: 2026-09-24-morning
 > **Last updated**: 2026-09-24-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[google]], [[nvidia]], [[humanoid-robotics]], [[isaac-groot]], [[jetson-thor]]
 
 ## Summary

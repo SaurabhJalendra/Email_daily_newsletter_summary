@@ -10,7 +10,7 @@ type: product
 > **Vendor**: Shanghai AI Laboratory (built on GLM-5.2 base, see [[zhipu-ai]] lineage)
 > **First mentioned**: 2026-09-16-morning
 > **Last updated**: 2026-09-16-morning
-> **Status**: active (preview / open weights)
+> **Status**: stale
 > **Related**: [[claude-opus-5]], [[claude-fable-5-1]], [[openai-astra]], [[agent-frameworks]], [[open-source-models]]
 
 ## Summary

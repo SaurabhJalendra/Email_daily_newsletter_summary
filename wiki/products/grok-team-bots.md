@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[xai]]
 > **First mentioned**: 2026-10-01-morning
 > **Last updated**: 2026-10-01-morning
-> **Status**: launched
+> **Status**: stale
 > **Related**: [[xai]], [[grok-bot]], [[grok-4-7]], [[spacex]], [[dots]], [[meta-muse-agent]], [[claude-corps]], [[openai-workspace-agents]], [[agent-frameworks]]
 
 ## Summary

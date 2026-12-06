@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[google]]
 > **First mentioned**: 2026-09-27-morning
 > **Last updated**: 2026-09-27-morning
-> **Status**: active (early-stage; v0.3.1 released 2026-09-25; expected to undergo breaking changes before stable release)
+> **Status**: stale
 > **Related**: [[google]], [[agent-frameworks]], [[a2a-protocol]], [[model-context-protocol]], [[antigravity-2]], [[recursive-self-improvement]]
 
 ## Summary

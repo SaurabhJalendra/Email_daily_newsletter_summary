@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[aleph-alpha]]
 > **First mentioned**: 2026-10-06-morning
 > **Last updated**: 2026-10-06-morning
-> **Status**: launched (open-weight)
+> **Status**: stale
 > **Related**: [[aleph-alpha]], [[cohere]], [[cohere-command-a-plus]], [[mistral-3]], [[open-source-models]]
 
 ## Summary

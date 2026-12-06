@@ -11,7 +11,7 @@ type: product
 > **First mentioned**: 2026-09-18-evening
 > **Last updated**: 2026-09-26-evening (**AI Breakfast HIGH: Gemini 4 confirmed in post-training + early post-training output release plan + "earlier than the end of 2026" timeline canonical anchor** — Google DeepMind's Koray Kavukcuoglu concrete-executive attribution. Sharpens the 09-18-evening argon-codename + October-2026-target leak canonical anchor cluster with a *concrete-official-Google-DeepMind-post-training-stage-confirmation + concrete-early-post-training-output-release-plan + concrete-earlier-than-end-of-2026 timeline canonical anchor tier*.)
 > **Previously updated**: 2026-09-18-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[google]], [[deepmind-institute]], [[claude-fable-5-1]], [[openai-astra]]
 
 ## Summary

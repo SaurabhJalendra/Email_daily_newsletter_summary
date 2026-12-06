@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[apple]]
 > **First mentioned**: 2026-09-18-evening
 > **Last updated**: 2026-09-18-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[apple]], [[model-context-protocol]], [[chatgpt-atlas]], [[perplexity]], [[claude-code]]
 
 ## Summary

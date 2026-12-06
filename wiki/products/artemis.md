@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[google]]
 > **First mentioned**: 2026-09-16-morning
 > **Last updated**: 2026-09-16-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[google]], [[computer-use]], [[agent-frameworks]], [[ai-edge-gallery]]
 
 ## Summary

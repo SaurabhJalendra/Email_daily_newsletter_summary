@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[openai]]
 > **First mentioned**: 2026-09-26-morning
 > **Last updated**: 2026-09-26-morning
-> **Status**: active (unreleased / leak-tier)
+> **Status**: stale
 > **Related**: [[openai]], [[chatgpt]], [[chatgpt-work]], [[chatgpt-go]], [[openai-codex]], [[openai-astra]], [[gpt-6-sol]], [[gpt-6-luna]], [[premium-ai-subscriptions]]
 
 ## Summary

@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[conviction]] / a16z ecosystem
 > **First mentioned**: 2026-09-23-morning (as "a16z Horowitz Andreessen Academy free school")
 > **Last updated**: 2026-09-24-morning (official launch)
-> **Status**: active
+> **Status**: stale
 > **Related**: [[anthropic]], [[openai]], [[nvidia]], [[google]], [[stripe]], [[ai-jobs-displacement]]
 
 ## Summary

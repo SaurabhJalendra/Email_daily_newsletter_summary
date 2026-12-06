@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[openai]]
 > **First mentioned**: 2026-09-29-evening
 > **Last updated**: 2026-09-29-evening
-> **Status**: cancelled (release-blocking safety-and-alignment failure)
+> **Status**: stale
 > **Related**: [[openai]], [[openai-astra]], [[astra-next]], [[gpt-6-sol]], [[gpt-6-luna]], [[ai-cybersecurity-arms-race]], [[ai-pace-letter]]
 
 ## Summary

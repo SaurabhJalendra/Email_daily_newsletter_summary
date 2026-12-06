@@ -18,7 +18,7 @@ type: company
 > **Previously updated**: 2026-06-26-morning (**[[seedance-2]] 2.5 cycle-2 — The AI Field "Seedance 2.5 Breaks the 30-Second Barrier for AI Video — single 30-second AI video clip in one shot, no stitching, complete with scene changes and synced audio... crosses the boundary from clips to real scenes" — first publicly framed *no-stitching + scene-changes + synced-audio* + *clips-to-real-scenes boundary crossing* framing in this wiki**)
 > **Previously updated**: 2026-06-25-morning
 > **Earlier**: 2026-06-18-evening (Seedance 2.5 reportedly weeks away with longer clips + Seedance 2.0 4K imminent + Seedance 2.0 mini lower-cost variant released — World of AI + The Rundown AI cross-newsletter cycle update)
-> **Status**: active
+> **Status**: stale
 > **Related**: [[seedance-2]], [[ai-video-generation]], [[disney]], [[world-models]]
 
 ## Summary

@@ -12,7 +12,7 @@ type: company
 > **Previously updated**: 2026-08-30-evening (**Platform feature drop surfaces via [[ai-automation-society]] Aug 23 weekly digest: native video hosting + improved search/discovery + enhanced community management tools** — first-in-wiki *native-video-hosting* + *enhanced-community-management-tooling* platform-tier anchors on Skool (extends the Aug 2 *"discovery + distribution as #1 focus"* + platform-level-AI-moderation framings with a *concrete-feature-tier upgrade cycle*). Positions Skool as continuing to invest in *native-media + discoverability + creator-ops* as its three-substrate platform-tier moat against Discord/YouTube/Substack for AI-education creators. — *source: data/summaries/2026-08-30-evening.json (AI Automation Society (Skool) MEDIUM "Weekly digest for Sun, Aug 23 2026")*)
 > **Previously updated**: 2026-08-02-evening (platform-level AI moderation + 24/7 team + discovery/distribution #1 focus + 1M+ daily searches + Link.skool.com URL shortener/tracking layer)
 > **Previously updated**: 2026-07-19-evening (initial creation)
-> **Status**: active
+> **Status**: stale
 > **Related**: [[ai-automation-society]], [[no-code-ai-automation]]
 
 ## Summary

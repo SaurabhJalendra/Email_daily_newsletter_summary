@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[anthropic]]
 > **First mentioned**: 2026-09-16-morning
 > **Last updated**: 2026-09-16-morning
-> **Status**: active (in preparation)
+> **Status**: stale
 > **Related**: [[anthropic]], [[claude-fable-5-1]], [[chatgpt-for-financial-services]]
 
 ## Summary

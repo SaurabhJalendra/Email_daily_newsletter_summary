@@ -9,7 +9,7 @@ type: company
 > **Type**: company
 > **First mentioned**: 2026-09-18-evening
 > **Last updated**: 2026-09-18-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[linden-stt]], [[assemblyai]], [[elevenlabs]], [[fish-audio]]
 
 ## Summary

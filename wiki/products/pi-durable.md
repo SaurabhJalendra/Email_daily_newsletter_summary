@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[earendil]]
 > **First mentioned**: 2026-10-02-evening
 > **Last updated**: 2026-10-02-evening
-> **Status**: announced (TypeScript port, companion to [[pi-1-0]])
+> **Status**: stale
 > **Related**: [[pi-1-0]], [[earendil]], [[agent-harness]]
 
 ## Summary

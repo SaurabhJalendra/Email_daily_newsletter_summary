@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[openai]]
 > **First mentioned**: 2026-09-30-evening
 > **Last updated**: 2026-09-30-evening (**Launch at [[openai]] DevDay 2026 as *shared human/agent workspaces* — collaborative surface where people, ChatGPT, and agents work together**. AINews HIGH cycle-headline groups Spaces among DevDay 2026's core productizations: *"OpenAI introduced ChatGPT Spaces, shared human/agent workspaces, and ChatGPT Pages, enabling users to spend their plan quota in partner apps"*. researchFindings.additionalContext: *"ChatGPT Space for collaborative work between people, ChatGPT, and agents"*. World of AI HIGH sibling context: *"OpenAI also introduced Sign in with ChatGPT, allowing users to spend their ChatGPT plan allowance inside 16 partner tools, and OpenAI Marketplace, which lets enterprises apply their OpenAI spend to over 32 partners"*. Pairs cycle-structurally with same-cycle [[dots]] (persistent-autonomous-agent-tier substrate) as *canonical late-Sep-2026 twin OpenAI shared-workspace + persistent-agent productization anchor pair*. Extends the multi-cycle [[chatgpt-work]] agentic-workspace arc into a *collaborative human+ChatGPT+agent surface tier*. See [[openai]] + [[chatgpt]] + [[chatgpt-work]] + [[dots]] + [[openai-marketplace]] — *source: data/summaries/2026-09-30-evening.json (AINews HIGH "[AINews] OpenAI DevDay 2026: Dots, 6.1 Sol, Ultrafast, Decisions API, Agents API, Spaces, Marketplace, and 1.2 Billion ChatGPT WAU"; World of AI HIGH "OpenAI DROPS Dots!"; researchFindings.additionalContext — OpenAI)*)
-> **Status**: launched at DevDay 2026
+> **Status**: stale
 > **Related**: [[openai]], [[chatgpt]], [[chatgpt-work]], [[dots]], [[chatgpt-pages]], [[openai-marketplace]]
 
 ## Summary

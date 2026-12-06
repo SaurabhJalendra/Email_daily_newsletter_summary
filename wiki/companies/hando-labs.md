@@ -9,7 +9,7 @@ type: company
 > **Type**: company
 > **First mentioned**: 2026-09-27-morning
 > **Last updated**: 2026-09-27-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[humanoid-robotics]], [[hando-labs]] pairs with [[mecka-ai]] (human-motion-data vendor) + [[laion-10m-hour-video]] as third canonical *humanoid-training-data-vendor* substrate; [[nvidia]] + [[apple]] named as tokenized-exposure equity substrate
 
 ## Summary

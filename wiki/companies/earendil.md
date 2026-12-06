@@ -9,7 +9,7 @@ type: company
 > **Type**: company
 > **First mentioned**: 2026-10-02-evening
 > **Last updated**: 2026-10-02-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[pi-1-0]], [[pi-durable]], [[agent-harness]], [[model-context-protocol]]
 
 ## Summary

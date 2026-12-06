@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[hugging-face]]
 > **First mentioned**: 2026-09-16-morning
 > **Last updated**: 2026-09-16-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[hugging-face]], [[claude-code]], [[openai-codex]], [[cursor]], [[agent-frameworks]]
 
 ## Summary

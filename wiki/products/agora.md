@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[nvidia]]
 > **First mentioned**: 2026-09-21-morning
 > **Last updated**: 2026-09-21-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[nvidia]], [[agent-frameworks]], [[agentic-ai-foundation]], [[agent-harness]], [[software-factories]]
 
 ## Summary

@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[nvidia]]
 > **First mentioned**: 2026-09-24-evening
 > **Last updated**: 2026-09-24-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[nvidia]], [[medgemma]], [[ai-healthcare]], [[nvidia-cosmos]]
 
 ## Summary

@@ -10,7 +10,7 @@ type: product
 > **Vendor**: Steve Yegge (independent)
 > **First mentioned**: 2026-09-17-evening
 > **Last updated**: 2026-09-17-evening (**Yegge shuts down Gas Town + admits "never successfully built anything with it" despite thousands spent on subscriptions — canonical vibe-coding-orchestrator reliability-tier failure anchor**. AINews HIGH cycle-headline *"[AINews] Reality Checks on AI News (Yegge shuts down Gas Town, Databricks' +60% Astra cost)"*: *"Steve Yegge has shut down Gas Town, citing difficulties in achieving desired outcomes despite spending thousands of dollars on coding agent subscriptions, and has admitted that he was unable to successfully build anything with Gas Town. This development highlights the challenges and limitations of relying on AI coding agents for complex tasks"*. Dan Luu tweet (cited via AINews): *"Interesting to see Yegge say he never successfully built anything with Gas Town. In danluu.com/ai-coding/, I mentioned not finding these ultra vibed orchestrators useful b/c reliability (w.r.t. completing tasks). Turns out the author of the most famous one had the same issue"*.)
-> **Status**: shut down (Sep 15 2026 per Dan Luu tweet timestamp)
+> **Status**: stale
 > **Related**: [[cursor]], [[claude-code]], [[cognition]], [[vibe-coding]], [[agent-harness]], [[loop-engineering]]
 
 ## Summary

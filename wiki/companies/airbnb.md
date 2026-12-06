@@ -9,7 +9,7 @@ type: company
 > **Type**: company
 > **First mentioned**: 2026-10-03-morning
 > **Last updated**: 2026-10-03-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[meta]], [[shopify]], [[claude-code]], [[openai]], [[enterprise-ai]], [[software-factories]]
 
 ## Summary

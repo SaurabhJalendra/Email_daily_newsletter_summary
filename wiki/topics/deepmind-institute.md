@@ -10,7 +10,7 @@ type: topic
 > **First mentioned**: 2026-09-17-morning
 > **Last updated**: 2026-09-18-morning (**Cross-cycle HIGH-cohort morning saturation on named-leadership + expanded research scope framing (safety + governance + institutions + human values)**. TLDR AI HIGH cycle-headline *"Claude + Cowork merge 🛠️, ChatGPT sponsored agents 💰, harness tax 🤖"*: *"The DeepMind Institute has been launched to study AGI's technical and societal implications across safety, governance, institutions, and human values, led by Demis Hassabis, James Manyika, and Shane Legg"*. First-in-wiki: *concrete four-axis-research-scope canonical anchor cluster (safety + governance + institutions + human values)* — sharpens 09-17-evening three-axis-research-scope framing (safe AGI + economic/social + institutional adaptation) with a *concrete four-axis-research-substrate canonical anchor tier*.)
 > **Previously updated**: 2026-09-17-evening (**Named-leadership triple-director canonical anchor — Demis Hassabis + Shane Legg + James Manyika**. The Rundown AI HIGH: *"Google DeepMind launches the DeepMind Institute, an in-house think tank directed by Demis Hassabis, Shane Legg, and James Manyika, to publish research on how society should get ready for AGI"*. Evolving AI Insights: *"Google DeepMind has launched the DeepMind Institute, a new forum for studying the development of safe AGI, its economic and social effects, and how institutions may need to adapt, with a focus on competing ideas and revising views as new evidence emerges"*.)
-> **Status**: launched
+> **Status**: stale
 > **Related**: [[google]], [[demis-hassabis]], [[agi-timelines]], [[ai-pace-letter]], [[ai-regulation]]
 
 ## Summary

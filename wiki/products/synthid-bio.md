@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[google]]
 > **First mentioned**: 2026-10-02-evening
 > **Last updated**: 2026-10-02-evening
-> **Status**: proof-of-concept (research preview, not GA)
+> **Status**: stale
 > **Related**: [[google]], [[ai-watermarking]], [[ai-biosecurity]], [[gemini-4-argon]]
 
 ## Summary

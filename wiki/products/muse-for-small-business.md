@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[meta]]
 > **First mentioned**: 2026-10-01-morning
 > **Last updated**: 2026-10-01-morning
-> **Status**: launched (small-business tier)
+> **Status**: stale
 > **Related**: [[meta]], [[meta-muse-agent]], [[muse-spark-1-3]], [[meta-enterprise-platform]], [[dots]], [[grok-team-bots]], [[shopify]], [[stripe]], [[canva]], [[agent-frameworks]]
 
 ## Summary

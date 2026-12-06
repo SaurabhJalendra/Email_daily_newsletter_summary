@@ -9,7 +9,7 @@ type: product
 > **Type**: product
 > **First mentioned**: 2026-09-21-evening
 > **Last updated**: 2026-09-21-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[a2a-protocol]], [[google]], [[gemini-enterprise]], [[agent-frameworks]]
 
 ## Summary

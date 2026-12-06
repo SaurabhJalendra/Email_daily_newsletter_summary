@@ -9,7 +9,7 @@ type: topic
 > **Type**: topic
 > **First mentioned**: 2026-09-21-evening
 > **Last updated**: 2026-09-21-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[google]], [[model-context-protocol]], [[agent-frameworks]], [[foldrun]], [[agentic-ai-foundation]]
 
 ## Summary

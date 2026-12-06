@@ -9,7 +9,7 @@ type: company
 > **Type**: company
 > **First mentioned**: 2026-09-24-morning
 > **Last updated**: 2026-09-24-morning
-> **Status**: active
+> **Status**: stale
 > **Related**: [[ai-biosecurity]], [[anthropic]], [[claude-science]], [[ai-cybersecurity-arms-race]], [[world-models]]
 
 ## Summary

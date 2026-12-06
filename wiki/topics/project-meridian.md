@@ -9,7 +9,7 @@ type: topic
 > **Type**: topic
 > **First mentioned**: 2026-10-01-evening
 > **Last updated**: 2026-10-01-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[ai-military]], [[ai-regulation]], [[anduril]], [[palantir]], [[helsing]], [[openai]], [[xai]], [[tesla]], [[spacex]]
 
 ## Summary

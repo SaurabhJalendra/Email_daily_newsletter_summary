@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[firecrawl]]
 > **First mentioned**: 2026-09-17-evening
 > **Last updated**: 2026-09-17-evening (**Firecrawl team open-sources Lovable-clone with 28,000+ GitHub stars — reproducible reference architecture for prompt-to-app vibe-coding tier**. The AI Leverage MEDIUM cycle-headline *"Someone open sourced Lovable"*: *"Someone has open-sourced Lovable, a popular AI-powered app builder that can turn natural-language descriptions into full-stack web applications, allowing users to clone and modify the code for their own use"* + *"The open-sourced Lovable repository, called Open Lovable, comes from the Firecrawl team and has been starred by over 28,000 people on GitHub. It can be installed and run locally using a few commands, but it requires API keys from Firecrawl, a model provider (Gemini, Anthropic, OpenAI, or Groq), and a sandbox (Vercel)"* + *"To turn Open Lovable into a business, users need to add a login system (e.g., Supabase or Clerk), billing (e.g., Stripe), and usage caps, as well as a solid business idea that lots of people want"*.)
-> **Status**: launched
+> **Status**: stale
 > **Related**: [[lovable]], [[firecrawl]], [[vibe-coding]], [[vercel]]
 
 ## Summary

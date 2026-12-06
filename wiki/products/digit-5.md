@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[agility-robotics]]
 > **First mentioned**: 2026-08-13-morning (as "Digit v5" announcement)
 > **Last updated**: 2026-09-17-morning (**Public Digit 5 unveil with concrete 50-lb payload + swappable end-effectors + 9-min recharge + ~20 working hours per 24h canonical anchor cluster + >$300M multi-year orders + Toyota-named-customer + EU/UK CE-mark expansion + H1 2027 early access → end-2027 broader availability canonical roadmap anchor.** TLDR Hardware MEDIUM: *"Agility Robotics has introduced Digit 5, a next-generation humanoid robot featuring a 50-pound payload capacity, swappable end-effectors, and a rapid nine-minute recharge capability, designed for cooperatively safe work at scale"*. researchFindings.additionalContext canonicalizes: *"~5'11" stature + new leg design for repetitive lifting + battery system delivers ~90-minute runtime + rapid 9-minute charging + >20 working hours in 24h + interchangeable grippers (paddle, pincher, claw, five-finger hand) + onboard sensing enables safer operation around people + >65,000 hours of real production experience across multiple customer facilities + >$300M multi-year orders + expansion to EU/UK (CE mark) + early access H1 2027 → broader availability end-2027 + anticipated public listing via SPAC"*. See [[agility-robotics]] + [[humanoid-robotics]])
-> **Status**: announced Aug 2026 · public unveil Sep 2026 · early access H1 2027
+> **Status**: stale
 > **Related**: [[agility-robotics]], [[humanoid-robotics]], [[figure]], [[walden-robotics]], [[weave-isaac-1]], [[skild-s1]], [[gen-1-5]], [[dyna-2]]
 
 ## Summary

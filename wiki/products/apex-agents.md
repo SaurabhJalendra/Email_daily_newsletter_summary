@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[mercor]]
 > **First mentioned**: 2026-09-18-evening
 > **Last updated**: 2026-09-18-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[mercor]], [[benchmark-integrity]], [[agent-frameworks]]
 
 ## Summary

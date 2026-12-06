@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[anthropic]]
 > **First mentioned**: 2026-10-06-morning
 > **Last updated**: 2026-10-06-morning
-> **Status**: launched
+> **Status**: stale
 > **Related**: [[anthropic]], [[claude-academy]], [[claude-corps]], [[anthropic-fellows]], [[ai-jobs-displacement]], [[enterprise-ai]]
 
 ## Summary

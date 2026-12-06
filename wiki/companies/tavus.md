@@ -9,7 +9,7 @@ type: company
 > **Type**: company
 > **First mentioned**: 2026-10-02-evening
 > **Last updated**: 2026-10-02-evening
-> **Status**: active
+> **Status**: stale
 > **Related**: [[tavus-griffin]], [[synthesia]], [[muse-voice-transcribe]], [[meta-muse-agent]]
 
 ## Summary

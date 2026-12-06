@@ -10,7 +10,7 @@ type: product
 > **Vendor**: [[tavus]]
 > **First mentioned**: 2026-10-02-evening
 > **Last updated**: 2026-10-02-evening
-> **Status**: public reveal; Griffin-Lite in trusted-user testing for safety/disclosure refinement before public rollout
+> **Status**: stale
 > **Related**: [[tavus]], [[synthesia]], [[muse-voice-transcribe]], [[elevenlabs]], [[meta-muse-agent]]
 
 ## Summary
