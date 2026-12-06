@@ -360,6 +360,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[flux-3]] — Black Forest Labs' Jul 2026 multimodal foundation model (image + video + audio + robotics); powers real-world factory robots at Audi
 - [[flux-3-action]] — Black Forest Labs' Oct 2026 7B-parameter world-action model turning camera feeds + text instructions into robot movements; tops Nvidia's RoboLab simulation benchmark; HF-hosted under FLUX Kommunity License
 - [[frozen-v2]] — Google's next-gen server chip embedding pieces of Gemini's model design into silicon; projected 6-10× more efficient than current TPUs; target ship as early as 2028 (Jul 2026)
+- [[freehand]] — Microsoft Research + academic-collaborator open-source "bitter lesson" minimalist AI-agent harness (arXiv:2612.02442, Dec 2026); outperforms Codex + Claude Code + Gemini CLI on tested frontier-model benchmarks at ~49% lower inference cost
 - [[frontiercode]] — Cognition's code-quality benchmark (corrected 2026-06-10 — initially framed as AINews/Latent Space); mergeability over unit-tests; Opus 4.8 13/100 score (Jun 2026)
 - [[function-gemma]] — Google 270M on-device function-calling model *(stale)*
 - [[gemini]] — Google's flagship model family
@@ -542,6 +543,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[mimo-v2-6]] — Xiaomi's Sep 2026 open-weights AI series (1.02T MoE Pro + Flash + UltraSpeed + 9B distilled); MIT license; $3M training cost; top open-weights on AA-II 46 at $0.13/task Pareto frontier
 - [[minimax-h3]] — MiniMax's Jul 2026 next-generation multimodal video model — native 30-second + consistent three-minute videos + interactive frame editing + up to 50 multimodal references
 - [[minimax-m3-1-flash]] — MiniMax's Oct 2026 Flash-tier model; ~3× faster + 70% cheaper vs predecessor + 1M-token context + text+image; Ollama day-0 free through Oct 22; open weights promised Oct 23
+- [[minimax-m4]] — MiniMax's Dec 3 2026 flagship natively multimodal MoE; 2.74T total / 66B active / 1M-token context; hosted-only pending safety eval; runs on domestic Chinese silicon incl. Huawei
 - [[mojo]] — Modular's Python-superset AI/ML systems programming language; fully open-sourced under Apache 2.0 with LLVM exceptions (Aug 2026)
 - [[monzo-agent-chip]] — Monzo's in-house AI coding-agent ecosystem; Slack-triggered + MCP-gateway-controlled + sandboxed; ~10% of merged PRs + 1,800+ tasks/day (Oct 2026)
 - [[motif-3]] — Motif Technologies (South Korea) 314B/13.2B-active MoE MIT-licensed open-weight LLM; ~256K context; ~44 Artificial Analysis Intelligence Index; strongest open-weight MoE LLM outside US/China ecosystem; Dokpamo sovereign-AI program (Sep 2026)
@@ -747,6 +749,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[agent-frameworks]] — SDKs and scaffolding for building AI agents
 - [[app-intents]] — Apple's framework declaring app actions/content/entities/data in structures Apple Intelligence can understand; backbone of Siri AI cross-app agent tasks; Developer Preview opens to all developers Nov 3 2026
 - [[agent-harness]] — Latent Space canonicalizes *harness = everything besides the model weights that makes an agent work (environment + tools + context + guardrails)* + three-era framework: Bolt-On 1.0 → Co-Training 2.0 → Attention 3.0 (Aug 2026)
+- [[agent-management-science]] — Newly proposed field (Dec 2026) applying management/organizational science to AI-agent coordination; Stanford–Northeastern result lifted a GPT-6.1 Sol agent-swarm on hard math problems from 35% → 78% via dynamic organization
 - [[attention-interface]] — Harness 3.0 — the portion of the agent harness that faces the human (when to interrupt, what to show, which decisions require human input); predicted by Latent.Space (Aug 2026), productized via [[claude-mods]] (Oct 2026)
 - [[agentic-ai-foundation]] — Linux Foundation project for open agentic-AI standards; OpenAI/Anthropic/Block + MCP *(stale)*
 - [[ai-browsers]] — browsers as AI runtimes; Atlas, Comet, Opera Neon, Microsoft AI browser *(stale)*
