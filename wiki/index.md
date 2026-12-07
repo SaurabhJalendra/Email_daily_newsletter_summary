@@ -124,6 +124,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[neuralink]] — Musk brain-computer-interface vendor; pretraining decoders on 50,000+ hours of unlabeled freeform neural data from clinical trials for more accurate + long-lived decoders (Oct 2026)
 - [[notion]] — workspace app; Custom Agents autonomous AI teammates Feb 2026 *(stale)*
 - [[nous-research]] — open-source AI research collective; Hermes Agent self-improving AI agent Feb 2026
+- [[narrative]] — AI startup building "compliance agents" for banks + regulated enterprises; emerged from stealth Dec 2026 with $30M total funding incl. $25M Series A led by Threshold
 - [[nscale]] — UK-based AI infrastructure/cloud-compute provider; $45B / ~6-year / ~460MW West Virginia deal with Anthropic (Aug 2026)
 - [[nvidia]] — AI GPUs; Cosmos physical AI; Ising quantum; Vera Rubin; $57B record quarter; Alpamayo-R1
 - [[ollama]] — local-model runtime; launches Pi coding agent behind OpenClaw with Pro/Max cloud tiers Mar 2026
@@ -611,6 +612,8 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[nemotron-3-5-super-vl]] — NVIDIA's Oct 15 2026 open customizable vision-language model — 120B MoE / ~12B active, hybrid Mamba-Transformer + RADIO/C-RADIO vision + native multi-token prediction + video support; text + images + video input (no audio)
 - [[nemotron-3-5-transcribe]] — NVIDIA's Oct 30 2026 open-weight unified multilingual speech model — transcription + translation + speaker attribution + audio Q&A, up to 40 languages, vendor-reported #1 across several transcription + speaker-attribution leaderboards; distributed via Hugging Face `nvidia/nemotron-transcribe-granary`
 - [[nemotron-4]] — NVIDIA's in-development ~1-trillion-parameter open-source model family; rival to the most capable global open models (Aug 2026)
+- [[nemotron-retrieval]] — NVIDIA family of open-weight retrieval models at 8B + 1B sizes (Dec 2026); extends Nemotron family into dedicated retrieval-backbone-tier substrate for RAG + agent-memory pipelines
+- [[nlp-newsletter]] — weekly AI/ML research-curation newsletter by Elvis Saravia (nlp.elvissaravia.com) — recurring primary carrier for *Top AI Papers of the Week* + *AI Agents Weekly*; multi-cycle cycle-carrier for the [[agent-harness]] research surface
 - [[nemotron-for-science]] — NVIDIA's Nov 2026 open scientific-agent package combining [[nemotron-3-5-super-vl]] + an open chemistry dataset (~50K reasoning questions) + post-training recipes for building domain-specialized scientific agents
 - [[niji-7]] — Midjourney's anime-style image model (Jan 2026) *(stale)*
 - [[nitrogen]] — NVIDIA open-source gaming-agent model *(stale)*
