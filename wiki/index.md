@@ -217,6 +217,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[alphagenome-2]] — Google DeepMind's Nov 11 2026 next-generation genomics AI model predicting cell-type-specific effects of DNA sequences + variants; trained on 100M+ cell profiles across 68 tissues; TenK10K immune-cell benchmark ~30% causal-variant recovery at 90% precision vs 16% predecessor
 - [[alphaproof-code]] — Google DeepMind's Nov 2026 multi-agent AI framework for formally verifying security properties of cryptographic protocol implementations; first demonstrated on Signal protocol at the implementation level
 - [[amd-helios]] — AMD's first rack-scale AI system; deployed in Microsoft Azure with Meta/OpenAI/Oracle as early customers; NVIDIA GB200 NVL72 alternative (Jul 2026)
+- [[android-18]] — Google's next major Android OS release; first beta Dec 4 2026 + stable Q2 2027; introduces NpuManager system service for central management of on-device ML + generative-AI model memory (Dec 2026)
 - [[antigravity]] — Google's free agent-first VSCode-forked IDE built for Gemini 3 *(stale)*
 - [[antigravity-2]] — Google's I/O 2026 rebuilt parallel-agent desktop app + CLI + SDK powered by Gemini 3.5 Flash
 - [[apex-agents]] — Mercor's Sep 2026 AI Productivity Index for Agents — public leaderboard ranking frontier models by productivity on long-horizon multistep economically-valuable work *(stale)*
