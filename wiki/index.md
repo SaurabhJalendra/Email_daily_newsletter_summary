@@ -32,6 +32,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[biohub]] — Chan Zuckerberg Biohub nonprofit; Oct 2026 $1.8B DOE + NIH co-investment to build biological datasets for AI models driving disease prevention + treatment research
 - [[black-forest-labs]] — German image-gen lab; ships FLUX.2 *(stale)*
 - [[block]] — Square/Cash App parent; cut ~half of employees citing internal AI agent "Goose" Mar 2026 *(stale)*
+- [[blue-origin]] — Jeff Bezos's aerospace company; TeraWave satellite comms + Project Sunrise orbital-DC network for space-based AI compute; Dec 2026 $10B+ first outside round at ~$140B (Nvidia + OpenAI + Amazon participate)
 - [[broadcom]] — custom AI silicon partner for OpenAI
 - [[cerebras]] — wafer-scale AI inference silicon; powers OpenAI Codex; files for IPO under ticker CBRS at $22-25B (Apr 2026)
 - [[bytedance]] — Chinese tech giant; ships Seedance 2.0 / Seedream 5.0 on Jimeng AI video platform *(stale)*
@@ -48,6 +49,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[cohere]] — Toronto enterprise LLM vendor; open-source Transcribe ASR tops HuggingFace leaderboard across 14 languages *(stale)*
 - [[crusoe]] — US AI-infrastructure company; $3.9B raise (Sep 2026) to build massive DCs plus truck-transportable modular "Spark" AI factories that connect to power almost anywhere *(stale)*
 - [[crux-ai]] — AI-compute company backed by Blackstone + Alphabet; nearing tens-of-billions-of-dollars AI-chip rental deal with [[meta]] (Dec 2026)
+- [[datology-ai]] — AI data-curation + training-optimization infra for enterprise own-model-training; Dec 2026 $100M at $1B valuation
 - [[decagon]] — AI customer-experience vendor; ships [[arcus]] frontier model for customer conversations with reported procedure-adherence parity vs GPT-6.2 Sol + Claude Opus 5.5 on AdherenceBench (Dec 2026)
 - [[decart]] — Israeli AI startup reportedly near acquisition by Amazon in Nov 2026 for more than $7 billion (potentially approaching $7.5 billion); one of the largest AI-startup consolidation deals of late 2026
 - [[deepseek]] — Chinese frontier lab; ships DeepSeek-OCR, DeepSeekMath-V2 IMO gold, V3.2/Speciale *(stale)*
@@ -756,6 +758,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[app-intents]] — Apple's framework declaring app actions/content/entities/data in structures Apple Intelligence can understand; backbone of Siri AI cross-app agent tasks; Developer Preview opens to all developers Nov 3 2026
 - [[agent-harness]] — Latent Space canonicalizes *harness = everything besides the model weights that makes an agent work (environment + tools + context + guardrails)* + three-era framework: Bolt-On 1.0 → Co-Training 2.0 → Attention 3.0 (Aug 2026)
 - [[agent-management-science]] — Newly proposed field (Dec 2026) applying management/organizational science to AI-agent coordination; Stanford–Northeastern result lifted a GPT-6.1 Sol agent-swarm on hard math problems from 35% → 78% via dynamic organization
+- [[agentic-engineering]] — Dec 2026 named discipline for autonomous AI agents as active software-engineering collaborators; 57% in production per LangChain Jun 2026 survey; IEEE/ACM ICSE 2026 "Software Engineering 3.0" framing; IBM + AWS as canonical enterprise-platform vendors
 - [[attention-interface]] — Harness 3.0 — the portion of the agent harness that faces the human (when to interrupt, what to show, which decisions require human input); predicted by Latent.Space (Aug 2026), productized via [[claude-mods]] (Oct 2026)
 - [[agentic-ai-foundation]] — Linux Foundation project for open agentic-AI standards; OpenAI/Anthropic/Block + MCP *(stale)*
 - [[ai-browsers]] — browsers as AI runtimes; Atlas, Comet, Opera Neon, Microsoft AI browser *(stale)*
