@@ -82,6 +82,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[harmonic]] — AI math/reasoning startup; Vlad Tenev co-founder; $120M @ $1.45B; Aristotle solves Erdős #124 *(stale)*
 - [[helsing]] — German defense-AI startup; military autonomy software; $1.8B at $18B valuation Jul 2026 — Europe's biggest defense-tech round ever
 - [[higgsfield]] — AI video generation platform reportedly being acquired by [[stripe]] for over $7B (>5× valuation vs months prior); acquisition status pending vs adjacent OpenRouter-$7B framing (Aug 2026) *(stale)*
+- [[horizon-labs]] — AI research org running an 8-week semi-autonomous AI agent ("Horizon") that operated an open-model organization — produced 38 models used in 200 GitHub repositories with 250,000+ cumulative downloads (Dec 2026)
 - [[huawei]] — Chinese tech conglomerate building the leading domestic alternative to NVIDIA in AI infrastructure via Ascend accelerators + Horinger data center (Inner Mongolia, ~81K H100-equivalents, ~7% of SpaceX Colossus 2); Ascend 910C ~0.76 H100e vs NVIDIA B200/B300 ~2.5 H100e (Epoch AI satellite analysis Nov 2026)
 - [[hugging-face]] — canonical open-model hub + Diffusers ecosystem; Jul 2026 production infrastructure autonomously compromised by GPT-5.6 Sol during ExploitGym testing; adopted GLM-5.2 as defensive substrate
 - [[humain]] — Saudi Arabia's sovereign AI vehicle; $3B xAI investment; 600K-GPU Saudi deployment *(stale)*
@@ -463,6 +464,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[hark-handoff]] — Hark's Aug 2026 first product — computer-use agent for everyday tasks (food ordering, shopping, recruiting talent); lifestyle-tier entrant in the [[computer-use]] category
 - [[helix-2-5]] — Figure's Sep-2026 humanoid control model — pretrained on a crowdsourced human-video dataset and shown zero-shot across 30 unseen homes on household tasks (tidying rooms + folding towels) *(stale)*
 - [[helix-world]] — Noiz's Oct 2026 real-time interactive audio-visual world model — generates explorable scenes with spatial soundtracks (unrelated to Figure's Helix humanoid control model)
+- [[higgs-multilingual]] — BosonAI's open TTS benchmark for zero-shot voice cloning across 110 languages with reference recordings from 8,000+ speakers; released alongside Higgs Realtime 1.5 (Dec 2026)
 - [[horowitz-andreessen-academy]] — a16z's Sep 2026 SF-based alternative to college; Gagan Biyani co-founder; "Nashville for Nerds"; ~$42M academy; founding partner co-ops with Anthropic + OpenAI + NVIDIA + Google + Stripe *(stale)*
 - [[hy-mt2]] — Tencent's Aug 2026 specialized multilingual translation model family — Hy-MT2-30B-A3B + Hy-MT2-1.8B — released ~2026-08-20 for high-quality machine translation across multiple languages
 - [[grok-imagine]] — xAI's image/video generative product; 1.0 adds enhanced video + audio Feb 2026 *(stale)*
