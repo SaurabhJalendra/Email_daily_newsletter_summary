@@ -323,6 +323,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[chroma-foundation]] — Chroma's Aug 2026 shared-memory system for AI agents; ChromaDB + Context-1 20B GPT-OSS backing; integrates with Codex + Claude Code + Cursor + Slack; ~400 tok/s, ~25× cheaper than Opus for agentic search; self-improving system prompt
 - [[cohere-command-a-plus]] — Cohere's first open-weights frontier model; 218B Apache 2.0 (May 2026) *(stale)*
 - [[cohere-parse]] — Cohere's Aug 2026 enterprise document-intelligence tool converting complex files to structured machine-readable data; $1.50 per 1,000 pages via Cohere API
+- [[cohere-transcribe-2]] — Cohere's Dec 2026 open-weight Apache-2.0 speech-recognition family (2B + 450M Nano); 14 languages + word-level timestamps + auto language detection; vendor-reported lowest English WER of any open-weight model as of December
 - [[cursor]] — AI IDE; 1.7, Plan Mode, 2.0 with Composer and multi-agent UI; $3B ARR + SpaceX $60B option
 - [[databricks]] — data-lakehouse + AI platform; $188B Series M funding (Jul 2026); third-party benchmark authority for coding agents *(stale)*
 - [[cursor-composer]] — Cursor's first in-house coding model; ~4× faster, sub-30-second tasks *(stale)*
@@ -462,6 +463,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[grok-4-5]] — xAI/SpaceXAI's Jul 2026 Opus-class Grok; $2/$6 pricing "cheapest smart model on the market"; Word/Excel/PowerPoint plugins; 21 multilingual Grok Voice voices with 1-min cloning
 - [[grok-4-6]] — xAI's ~Aug 7 2026 1.5T-parameter Grok successor to 4.5 with improved SFT+RL; Kimi K3-tier target; Grok 4.7 (2.1T) queued a few weeks behind + Arena.ai eval slot
 - [[grok-4-7]] — xAI/SpaceXAI's Grok 4.6 successor; ships in 3-4 weeks (early-Sept 2026); supplemental training on SpaceX internal data; Musk claims "exceed all current models" *(stale)*
+- [[grok-4-8]] — xAI's teased Dec 2026 successor to Grok 4.7 — reportedly a 2.5T-parameter model built with a new C++ software stack; teaser hints at December 9 release date (pre-launch)
 - [[gpt-red]] — OpenAI's dedicated adversarial red-team AI trained via self-play at compute-scale of largest model runs; 84% test-scenario success vs 13% human red-teamers (Jul 2026)
 - [[hark-handoff]] — Hark's Aug 2026 first product — computer-use agent for everyday tasks (food ordering, shopping, recruiting talent); lifestyle-tier entrant in the [[computer-use]] category
 - [[helix-2-5]] — Figure's Sep-2026 humanoid control model — pretrained on a crowdsourced human-video dataset and shown zero-shot across 30 unseen homes on household tasks (tidying rooms + folding towels) *(stale)*
@@ -547,6 +549,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[midjourney-scan]] — Midjourney's first hardware: full-body ultrasonic CT scanner; "first new whole-body medical imaging modality in 50 years" per Holz; Midjourney Spa SF deployment (Jun 2026)
 - [[mimo-code]] — Xiaomi's coding-specialized model; three-cycle cross-newsletter convergence (TLDR AI → Hello World "Claude vs Mimo" → NLP Newsletter AI Agents Weekly digest, Jun 2026)
 - [[mimo-v2-6]] — Xiaomi's Sep 2026 open-weights AI series (1.02T MoE Pro + Flash + UltraSpeed + 9B distilled); MIT license; $3M training cost; top open-weights on AA-II 46 at $0.13/task Pareto frontier *(stale)*
+- [[mini-frontier-lab]] — Meta FAIR's Dec 2026 benchmark for AI agents performing language-model training work; 29 tasks spanning build → train → serve; distributed via github.com/facebookresearch/Mini-Frontier-Lab
 - [[minimax-h3]] — MiniMax's Jul 2026 next-generation multimodal video model — native 30-second + consistent three-minute videos + interactive frame editing + up to 50 multimodal references
 - [[minimax-m3-1-flash]] — MiniMax's Oct 2026 Flash-tier model; ~3× faster + 70% cheaper vs predecessor + 1M-token context + text+image; Ollama day-0 free through Oct 22; open weights promised Oct 23
 - [[minimax-m4]] — MiniMax's Dec 3 2026 flagship natively multimodal MoE; 2.74T total / 66B active / 1M-token context; hosted-only pending safety eval; runs on domestic Chinese silicon incl. Huawei
@@ -610,6 +613,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[n8n]] — open-source no-code / low-code workflow-automation platform; canonical glue layer for [[no-code-ai-automation]] cohorts wiring LLM APIs + agents into business SaaS (Jul 2026) *(stale)*
 - [[naive-n0-5-flash]] — NaiveAI's Sep 27 2026 MIT-licensed MoE open-weights model — 309B total / 15.5B active + native 1M-token context; new Beijing-based Chinese-open-frontier entrant *(stale)*
 - [[nano-banana-2]] — Google's next-gen image model; successor to Nano Banana Pro (Feb–Mar 2026) *(stale)*
+- [[nano-banana-3]] — Google's Dec 2026 image model in the Nano Banana lineage; adds transparency and layer features across Gemini surfaces
 - [[nemotron-labs-twotower]] — NVIDIA's Jul 2026 open-weight parallel text diffusion model; dual 30B-copy pipelined-role architecture generating chunks of text in parallel at 2.42× throughput + 98.7% baseline quality
 - [[nano-banana-pro]] — Google's Gemini 3 Pro Image; 4K, 14-input, 5-character consistency, SynthID+C2PA *(stale)*
 - [[nanochat]] — Karpathy's end-to-end ChatGPT clone repo *(stale)*
