@@ -21,6 +21,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[anduril]] — defense-tech prime; $1.8B US Army NGC2 Lattice prime contract + $6.6B Baltimore shipbuilding mega-factory (Oct 2026); $8B at $60B valuation Mar 2026; ExoAnalytic Solutions acquisition doubled space unit
 - [[ant-group]] — Alibaba-affiliated Chinese fintech + AI lab; open-source trillion-parameter Ling-2.6 (fast) + Ring-2.6 (agentic reasoning) (Jul 2026)
 - [[anthropic]] — Claude maker; Opus 4.7/4.8, Claude Design, Routines, $965B confidential IPO, Fable 5 release
+- [[anyscale]] — AI software startup (Ray distributed-compute framework commercial steward); Dec 2026 target of a dropped $1.65B Nscale acquisition replaced by a joint-service partnership
 - [[apple]] — solo-AI strategy abandoned; Siri+Gemini deal; M5 chip; Subramanya new AI VP
 - [[artificial-analysis]] — Independent AI-model benchmarking organization; Oct 2026 ships Intelligence Index v5 (four categories + 9 evals, 60% private test sets, adds Cognition's FrontierCode 2.0 + Terminal-Bench-Science)
 - [[assemblyai]] — voice/speech AI vendor; Voice Agent API collapses pipeline into a single WebSocket (Jun 2026)
