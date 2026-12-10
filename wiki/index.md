@@ -850,6 +850,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[waico]] — World Artificial Intelligence Cooperation Organization; China-led intergovernmental AI governance body launched Jul 16 2026 in Shanghai; 29 founding countries (US/UK/Canada/EU absent)
 - [[webmcp]] — Web Model Communication Protocol — enables websites to expose direct JavaScript tools callable by AI agents, bypassing slow browser-automation + screen-scraping agent-site interaction (Oct 2026)
 - [[weight-space-programming]] — MIT CSAIL research technique in which a frontier reasoning model reads and modifies another model's weights directly from natural-language specifications without gradient descent; initial demo uses [[gpt-6-1-astra]] as programmer model; points toward models that inspect and reprogram internal parameters (Nov 2026)
+- [[workload-authorization-grant]] — Anthropic-backed open standard built on OAuth for agent identity + authorization — secure traceable agent access with individual credentials + precise access control without shared keys (Dec 2026)
 - [[world-models]] — AI systems that model physical/spatial environments; Marble, Atlas, Hydra-0, GWM Worlds 2, Odyssey-3, Google DeepMind Genie 4 (native audio Oct 2026)
 
 ## Trends
