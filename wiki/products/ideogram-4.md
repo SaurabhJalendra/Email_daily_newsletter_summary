@@ -9,8 +9,9 @@ type: product
 > **Type**: product
 > **Vendor**: Ideogram
 > **First mentioned**: 2026-06-05
-> **Last updated**: 2026-06-05
-> **Status**: stale (launched, open-weight)
+> **Last updated**: 2026-12-11-morning (**TLDR AI MEDIUM Top Updates + daily-digest AI Models & Research canonical NEW Ideogram 4.6 Dev open-source precise-image-editing-model canonical successor-SKU anchor** — TLDR AI MEDIUM: *"New tools and models include Ideogram 4.6 Dev, an open-source precise image editing model"*. Notable link ideogram.ai/models/4.6-dev. First-in-wiki: (a) **Ideogram 4.6 Dev canonical NEW concrete-open-source-dev-release-point-version-successor-SKU anchor** — graduates the 06-05 Ideogram 4.0 open-weight canonical anchor arc with a *concrete 4.6-Dev successor-SKU canonical anchor tier*; rescues Ideogram page from >6-month stale status; productizes Ideogram as *canonical early-Dec-2026 concrete-second-point-release-open-source-image-editing-vendor substrate operator*; (b) **"Precise image editing model" canonical NEW named-editing-tier anchor** — graduates the 06-05 "structured JSON prompting" layout-tier canonical anchor with a *concrete precision-editing-tier canonical anchor* on Ideogram substrate; pairs cycle-structurally with same-cycle [[midjourney]] V9 "new image editing model" + [[nano-banana-3]] + [[cohere-transcribe-2]] canonical anchor cluster as *canonical early-Dec-2026 four-vendor concrete-image-plus-speech-open-source-editing-plus-transcription canonical anchor cluster*. See [[midjourney]] this cycle + [[nano-banana-3]] + [[flux-3]] — *source: data/summaries/2026-12-11-morning.json (TLDR AI MEDIUM "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐"; daily-digest AI Models & Research; notable link ideogram.ai/models/4.6-dev)*)
+> **Previously updated**: 2026-06-05
+> **Status**: active (Ideogram 4.6 Dev open-source release Dec 2026)
 > **Related**: [[flux-2]], [[nano-banana-pro]], [[qwen-image-2]], [[gpt-image-1-5]], [[ai-video-generation]]
 
 ## Summary

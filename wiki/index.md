@@ -242,6 +242,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[broadcom-truesource]] — Broadcom's Sep 2026 enterprise suite for securely managing + supporting open-source software; verified, human-checked code + enterprise support tier
 - [[build-a-reasoning-model]] — Sebastian Raschka's 2026 book + 8-video / >11h Python/PyTorch video course for implementing a reasoning model end-to-end (evaluation + inference-time scaling + RL + distillation); shipped Oct 24 2026
 - [[buzz]] — [[block]]'s Aug 2026 open-source, self-hosted workspace unifying chat + search + Git events + YAML-based automation where humans and AI agents share the same rooms
+- [[canto-2]] — Wispr Flow's Dec 2026 second-generation proprietary speech-to-text model; lowest average error rate across 14 languages + fewer errors than Google and OpenAI on real-world English dictation
 - [[canva-ai-2]] — Canva's Apr 2026 AI-native creative environment; fully editable generated designs *(stale)*
 - [[career-ops]] — Open-source AI system by Santiago Fernández de Valderrama that automates end-to-end job search (~50K+ GitHub stars at launch, Jun 2026)
 - [[canva-design-model]] — Canva's in-house multimodal foundation model *(stale)*
@@ -276,6 +277,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[claude-cowork]] — Anthropic's local-file agent for organizing digital work; anchor surface in PwC 30K-staff deployment (May 2026) *(stale)*
 - [[claude-duet]] — Anthropic's Oct 2026 AI agent built for work tasks; takes actions and performs tasks on its own; explicitly less capable at personal errands vs OpenAI Dots and Meta Muse
 - [[claude-design]] — Anthropic's prompt-to-deck/prototype design tool
+- [[claude-explore]] — Anthropic's Dec 2026 artifact-discovery page for finding, opening, and adapting interactive tools/dashboards/creations made with Claude; Team + Enterprise shared organizational space + public ideas page; beta on web + desktop
 - [[claude-docs]] — Anthropic's Sep 2026 beta document-authoring product surface bundled into the unified Claude app; competitive with Google Docs + Microsoft Word *(stale)*
 - [[claude-dreams]] — Anthropic's Nov 2026 research-preview "dreaming" memory capability for [[claude-managed-agents]]; reviews prior session transcripts and existing memory store during idle periods; merges duplicates + replaces stale/contradicted info + corrects mistakes + surfaces new insights; changes stored context rather than model weights
 - [[claude-fable-5]] — Anthropic's June 2026 frontier Claude release; "Beats Opus" per TAAFT; introduces "Fable" as a new versioned Claude tier alongside Haiku/Sonnet/Opus/Mythos (Jun 2026)
@@ -534,6 +536,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[mai-transcribe-2-5]] — Microsoft's Dec 2026 speech-recognition point-release successor to MAI-Transcribe-2; 23% WER reduction vs prior generation across 60 languages
 - [[marble]] — World Labs' commercial world model; persistent 3D environments from text/images/video *(stale)*
 - [[matraix]] — Harvard-MIT digital world simulating Earth's population with 8.3B agents mirroring real humans; large-scale multi-agent social simulation substrate (Aug 2026)
+- [[mcode]] — MiniMax's Dec 2026 open-source coding agent (MiniMax Code v0.8.5); terminal interface + local runtime; github.com/MiniMax-AI/minimax-code
 - [[mcpfs]] — OpenAI's Dec 2026 open-source tool mounting MCP servers as a read-only Linux filesystem (resources→files, skills→directories, tools→shell scripts); github.com/openai/mcpfs
 - [[medgemma]] — Google open medical-imaging model family (Jan 2026) *(stale)*
 - [[melius]] — node-based creative canvas for AI-generated digital assets; bulk team generation via top image + video models; positions against chat-tier AI creative-tool excessive-prompting + inconsistency (Jul 2026)
