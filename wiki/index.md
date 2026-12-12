@@ -318,6 +318,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[codex-app]] — OpenAI's native macOS app for Codex; parallel agents, Skills library, Automations *(stale)*
 - [[codex-micro]] — OpenAI's keyboard-form developer gadget for Codex agents debuted at AI Engineer World Fair (Jun 2026)
 - [[codex-security]] — OpenAI's autonomous appsec agent inside Codex; scans repos, builds threat models, proposes patches (Mar 2026) *(stale)*
+- [[colossus-3]] — SpaceX's planned $50B 6-GW AI data center in Cochise County, Arizona; Dec 11 2026 zoning approval 7-2 despite "huge public opposition" after nearly 10-hour hearing
 - [[copilot-cowork]] — Microsoft 365 Copilot's Claude-powered multi-step task agent across Office apps (Mar 2026) *(stale)*
 - [[copilot-fusion]] — GitHub's Oct 2026 intelligent model-routing + orchestration layer for Copilot combining Project HydraFusion multi-model orchestration + Copilot auto model selection to balance performance and cost per task
 - [[cs-4]] — Cerebras's fourth-gen wafer-scale AI system; 3 wafer-scale chips per rack + 750 PFLOPS + 129.6 PB/s bandwidth + ~10× efficiency vs CS-3 + up to 30× faster inference than GPUs (Aug 2026)
@@ -399,6 +400,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[gemini-omni]] — Google's I/O 2026 conversational video model; any-input → editable video; "Nano Banana for video"
 - [[gemini-robotics-2]] — Google DeepMind's Jul 2026 single-model whole-body robot control; adapts to new hardware in hours + 89.6% precise-insertion success; ships with Gemini Robotics ER 2 embodied-reasoning planning-brain sibling
 - [[gemini-spark]] — Google's I/O 2026 24/7 personal agent on Google Cloud VMs; AI Ultra $100/mo; Sep 2026 integrated with Google Photos (search + edit + curate + collages/videos)
+- [[gemini-transcribe-1]] — Google's Dec 2026 speech-to-text model for long-form recordings up to 8 hours + companion Gemini Transcribe Live 1 real-time variant that ranks first for streaming accuracy on Voice Arena
 - [[gemini-decisions-api]] — Google's Nov 11 2026 specialized endpoint for fast closed-set decisions; powered by Gemini Decision 1; up to 1,000 questions per request + up to 255 options + 256K context + 150-250ms latency + $0.10/M input, no output-token charges
 - [[gemini-embedding-2]] — Google's multimodal embedding model across text/image/video/audio/PDF (Mar 2026) *(stale)*
 - [[gemini-enterprise]] — no-code workplace AI from Google *(stale)*
