@@ -335,6 +335,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[cursor-composer-2-5]] — Cursor's May 2026 RL-trained model; 79.8% SWE-Bench Multilingual at ~10× efficiency *(stale)*
 - [[cursor-origin]] — Cursor's Aug 2026 code hosting platform with GitHub two-way sync + built-in agents; ~22.6 commits/sec/repo agent-throughput anchor; beta for paid customers
 - [[cursor-router]] — Cursor's intelligent per-request model router (Intelligence/Balance/Cost modes); 60% AI coding cost cut vs single-premium-model default; 600K+ live-coding-request classifier (Jul 2026)
+- [[deep-learning-focus]] — Cameron R. Wolfe's Substack newsletter; weekly applied-ML survey-depth explainers; canonicalized the late-2026 decision-model cohort in "Decision Models: Jev, Kev, Mammoth, Nimble, and More" (Dec 2026)
 - [[deep-review]] — Google Research's Oct 2026 agentic AI system providing rigorous feedback and technical verification on complex documents; targets research + literature analysis + technical writing + research validation workflows (structured analysis, not simple text generation); sibling to [[gemini-deep-research]] + [[deep-think]] in Google's *Deep*-prefix agent-SKU family
 - [[deepinfer]] — DeepSeek's Oct 2026 open-sourced production-ready inference engine; 155T tokens/day/cluster + $22M/day at ~80% margin + 81-day payback; distributed inference + speculative decoding + SWA Bounded Replay + structured output; supports NVIDIA GB200 + Huawei Ascend 950DT
 - [[deepseek-harness]] — DeepSeek's Aug 2026 open-source plugin-first agent framework under MIT license; four ready modes (Standard, Code, Minimal, Creator); commercial use with zero restrictions
@@ -500,6 +501,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[jev]] — Diogo Almeida's Sep 2026 decision-making AI model — can't hallucinate; typed decisions with confidence scores; ~400× cheaper than ChatGPT/Claude; built for high-volume automation
 - [[jules]] — Google's coding agent; CLI and API *(stale)*
 - [[kat-coder-v2-5]] — Kwaipilot two-tier coding-agent model family on OpenRouter: Pro V2.5 ($0.74/$2.96 per M, 256K ctx, native tool calling, structured outputs) + Air V2.5 ($0.15/$0.60 per M with free variant) (Jul 2026)
+- [[kev]] — Open-source family of decision models (0.8B / 4B / 9B / 27B parameters) in the [[system-one-models]] class; targeted data curation across public classification datasets + synthetic decision problems + specialized data for dates/missing evidence/software (Dec 2026)
 - [[kimi-k2-5]] — Moonshot AI's 1T MoE + 400M MoonViT multimodal agentic model with Agent Swarm (Jan 2026) *(stale)*
 - [[kimi-k2-6]] — Moonshot AI's Apr 2026 open-source trillion-parameter multimodal model; Agent Swarm; outperforms GPT-5.4 / Opus 4.6 on several benchmarks *(stale)*
 - [[kimi-k2-7-code]] — Moonshot AI's Jun 2026 coding-specialized K2.7-series Kimi variant; launches on Ollama's US-hosted cloud (Jun 2026)
