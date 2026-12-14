@@ -732,6 +732,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[tavus-griffin]] — [[tavus]]'s Oct 2 2026 "Human Interaction Model" — real-time video+voice avatar; ~48% of live-call test participants mistook it for a human; Griffin-Lite in trusted-user safety-and-disclosure testing *(stale)*
 - [[tesla-megapod]] — Tesla's modular AI data center hardware system; self-contained compute pod bundling servers/networking/power/cooling; bid into AI-infrastructure-vendor market against NVIDIA DGX
 - [[terafab]] — Tesla + SpaceX jointly-developed AI chip factory in Grimes County, Texas outside Houston; $16.8B initial investment; logic + memory chips for Optimus + Cybercab + SpaceX orbital DCs; >100M sq ft + 3,000+ employees (Aug 2026)
+- [[the-counterfactual]] — Sean Trott's Substack newsletter on cognitive science + statistics + LLMs; uses LLMs as "model organisms" to study language and cognition; AI-safety thread since Nov 2026 (Dec 2026)
 - [[timesfm-3]] — Google's Sep 2026 zero-shot multivariate time-series foundation model; 330M params, pretrained on 1T time points; #1 on GIFT-Eval + FEV-Bench + TIME; non-commercial license; on Hugging Face + GitHub
 - [[timestral]] — Mistral's Oct 2026 open probabilistic time-series foundation model family (5M–209M params); forecasting + demand planning + anomaly detection + finance + industrial monitoring
 - [[tinker-api]] — Thinking Machines' LLM fine-tuning API *(stale)*
