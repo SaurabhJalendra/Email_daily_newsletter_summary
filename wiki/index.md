@@ -104,6 +104,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[kling-ai]] — Kuaishou spin-off Chinese AI video-generation company; $15B valuation Jul 2026 (~$2.8B round led by Alibaba + Tencent); short-form AI video focus
 - [[lila-sciences]] — AI-run science startup building a "lab as data center"; automated experiments 24/7 → 10T experimentally validated scientific tokens; CTO Andy Beam + CSO Rafa Gómez-Bombarelli (Jul 2026)
 - [[liquid-ai]] — MIT-spinout efficient-model lab; LFM2 family; LFM2-2.6B-Exp Dec 2025 *(stale)*
+- [[lockheed-martin]] — Prime US aerospace and defense contractor; mid-Dec-2026 partnership with OpenAI to expand ChatGPT Desktop company-wide and explore cybersecurity + advanced technology
 - [[lovable]] — Swedish vibe-coding startup; $330M @ $6.6B Dec 2025 *(stale)*
 - [[luma]] — AI video startup; Ray3 Modify video-model update *(stale)*
 - [[manus]] — Singapore-HQ Chinese-roots agent startup; China formally blocks Meta's $2B acquisition Jul 2026 (~3 months after co-founder Chinese-review) *(stale)*
@@ -717,6 +718,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[snap-specs]] — Snap's $2,195 standalone AI AR glasses for the post-phone era; 51° FOV, 7ms latency, two Snapdragon chips, contextual AI (Jun 2026)
 - [[solaris]] — Runway's Sep 2026 "Interface World Model" — generates interactive website/app UIs frame-by-frame as live AI video conditioned on user input; built on Gen-4.5, ~720p, sub-500ms latency target
 - [[sora-2]] — OpenAI's video model; physics, audio, monetization, Hollywood pushback *(stale)*
+- [[span-03]] — RespanAI's mid-Dec-2026 streaming-video model with unlimited memory that answers questions about live footage in real time at ~$0.20/hour (400× cheaper framing)
 - [[spatialclaw]] — NVIDIA's spatial reasoning model for coding and robotics tasks (Jun 2026)
 - [[step-5-preview]] — StepFun's Oct 2026 preview LLM; near-Opus-5 intelligence at 80% lower input / 89% lower output pricing; 1M context; ahead of Kimi K3 + GLM-5.3 on DeepSWE; distributed via OpenRouter + OpenCode + Kilo Code + Cline + omp + Hermes Agent
 - [[standardos]] — Standard Bots' AI robotics development platform (APIs + SDKs for third-party developers to build industrial-robotics applications on Standard Bots' pretrained models + edge-GPU inference stack, Oct 2026)
@@ -838,12 +840,14 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[reasoning-models]] — LLM subclass trading inference-time compute (CoT, verifier loops, inference-time search) for better math/coding/planning performance; four construction pillars (evaluation + inference-time scaling + RL + distillation) canonicalized by Raschka's Oct 2026 course; 2026 shift toward *configurable effort knob* on general-purpose models
 - [[reasoning-trace-extraction]] — cross-vendor API vulnerability disclosed by Alexander Panfilov et al. that enables extraction of hidden reasoning tokens from frontier LLM APIs (Claude, GPT, Gemini); reasoning-token count matches billed thinking-tokens 1:1 (Aug 2026)
 - [[recursive-architectures]] — latent-space recurrent reasoning models — HRM, TRM, RecursiveMAS — token-free hierarchical reasoning (May 2026) *(stale)*
+- [[safe-ai-act]] — Proposed US federal bill shifting liability for fine-tunes and modifications of open-weight AI models back to the original model developer; paired with TRACE Act as mid-Dec-2026 twin open-model regulatory bill
 - [[software-factories]] — cross-vendor thesis (Warp Oz + Cursor FDE + Factory) that every major software project will soon run on an automated main-loop factory (triage → spec → implement → review → verify → ship → monitor) (Jul 2026)
 - [[speech-models]] — AI systems that generate or understand spoken audio: TTS, STT, and full-duplex speech-to-speech; late-Oct-2026 trend toward lower-latency, more natural, and more locally deployable voice AI (Phonon + Dessa + Voxtral 3 three-vendor cohort)
 - [[synthetic-consensus]] — AI swarms (coordinated LLM+multi-agent networks) infiltrating online communities to create illusion of broad public agreement; researcher-recommended four-primitive defense playbook; first-in-wiki canonical anchor (Aug 2026)
 - [[system-one-models]] — emerging decision-only model class returning typed structured judgments (choices, scores, probabilities) with calibrated confidence rather than free text; coined by TypeSafe AI for the Jev launch, canonicalized by Simon Willison; heterogeneous stack framing (code + decision models + generative models)
 - [[tabular-foundation-models]] — new pretrained model class for structured/tabular data (spreadsheets, CSVs, DB tables); zero-shot in-context learning replaces per-dataset training; canonical cohort TabFM/TabPFN/KumoRFM/TabICL (Jul 2026)
 - [[tokenmaxxing]] — informal term for maximizing AI token consumption as proxy for productivity; Amazon Oct 27 2026 internal memo calls metrics "deeply flawed when turned into targets"; Palantir Alex Karp critique Jul 2026; "valuemaxxing" counter-framing
+- [[trace-act]] — Proposed US federal bill requiring know-your-customer registration of users who upload or download powerful open-weight AI models from platforms like Hugging Face and GitHub; publicly supported by Anthropic CEO Dario Amodei in mid-Dec-2026
 - [[project-glasswing]] — Anthropic-led cybersecurity coalition (AWS, Apple, Google, Microsoft, NVIDIA) using Claude Mythos Preview
 - [[project-meridian]] — Pentagon's 120-day AI-weapons futures study introduced Oct 1 2026 by Pete Hegseth; co-led by Elon Musk, Newt Gingrich, Palmer Luckey; aims to identify which AI technologies the US military should develop (Oct 2026) *(stale)*
 - [[prompt-compression]] — techniques to compress long prompts into smaller representations preserving task-relevant info; Shopify "gisting" as named canonical technique for reducing agent-loop context/cost/latency (Sep 2026) *(stale)*
