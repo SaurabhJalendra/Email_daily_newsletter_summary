@@ -717,6 +717,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[slack-code]] — Slack's Aug 2026 shared-room coding surface — AI agents author code while human teammates watch/steer/direct across teams; live previews + human-approval gate for deploy
 - [[snap-specs]] — Snap's $2,195 standalone AI AR glasses for the post-phone era; 51° FOV, 7ms latency, two Snapdragon chips, contextual AI (Jun 2026)
 - [[solaris]] — Runway's Sep 2026 "Interface World Model" — generates interactive website/app UIs frame-by-frame as live AI video conditioned on user input; built on Gen-4.5, ~720p, sub-500ms latency target
+- [[skydive]] — OpenAI's Dec 14 2026 ChatGPT-desktop computer-use feature on Mac — voice/typed control of screen in real time, ~17× faster than existing Voice; Pro-on-macOS (ex-EEA/UK/CH) + Business Premium worldwide at launch
 - [[sora-2]] — OpenAI's video model; physics, audio, monetization, Hollywood pushback *(stale)*
 - [[span-03]] — RespanAI's mid-Dec-2026 streaming-video model with unlimited memory that answers questions about live footage in real time at ~$0.20/hour (400× cheaper framing)
 - [[spatialclaw]] — NVIDIA's spatial reasoning model for coding and robotics tasks (Jun 2026)
