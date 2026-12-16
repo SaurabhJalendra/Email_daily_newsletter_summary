@@ -35,6 +35,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[black-forest-labs]] — German image-gen lab; ships FLUX.2 *(stale)*
 - [[block]] — Square/Cash App parent; cut ~half of employees citing internal AI agent "Goose" Mar 2026 *(stale)*
 - [[blue-origin]] — Jeff Bezos's aerospace company; TeraWave satellite comms + Project Sunrise orbital-DC network for space-based AI compute; Dec 2026 $10B+ first outside round at ~$140B (Nvidia + OpenAI + Amazon participate)
+- [[boston-dynamics]] — Hyundai-owned robotics vendor; Atlas humanoid push to factory-at-scale deployment under new CEO Rohit Prasad (Dec 2026); early partner on Gemini Robotics 2.5
 - [[broadcom]] — custom AI silicon partner for OpenAI
 - [[cerebras]] — wafer-scale AI inference silicon; powers OpenAI Codex; files for IPO under ticker CBRS at $22-25B (Apr 2026)
 - [[bytedance]] — Chinese tech giant; ships Seedance 2.0 / Seedream 5.0 on Jimeng AI video platform *(stale)*
@@ -110,7 +111,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[luma]] — AI video startup; Ray3 Modify video-model update *(stale)*
 - [[manus]] — Singapore-HQ Chinese-roots agent startup; China formally blocks Meta's $2B acquisition Jul 2026 (~3 months after co-founder Chinese-review) *(stale)*
 - [[mechanize]] — AI coding startup building virtual environments + benchmarks + training data for AI agents; reportedly in advanced $1.5B acquisition talks with Google (Aug 2026)
-- [[mercor]] — talent-marketplace AI; $350M raise at $10B valuation *(stale)*
+- [[mercor]] — human-data-labor marketplace; $20B valuation (Dec 2026 — up from $10B in 2025); major hack hits Mercor potentially affecting OpenAI + Google customers (Dec 2026)
 - [[merge-labs]] — Sam Altman BCI startup; $250M raise at $850M valuation Jan 2026 *(stale)*
 - [[metr]] — Model Evaluation & Threat Research; independent AI safety + evaluation org studying frontier-model capabilities + autonomous AI systems + AI R&D acceleration + loss-of-control risks; Nov 2026 publishes high-access assessment of Anthropic (Aug 12–Oct 29) + ~$71M in six-month new commitments
 - [[meta]] — Muse Spark + open-weights pivot; $21B CoreWeave; SAM 3/3D; WorldGen
