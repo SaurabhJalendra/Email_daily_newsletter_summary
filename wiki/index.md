@@ -15,6 +15,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[ai21-labs]] — Israeli foundation-model lab; Jamba family; NVIDIA reported $3B acquisition talks Jan 2026 *(stale)*
 - [[aleph-alpha]] — European sovereign-AI LLM vendor (Heidelberg-origin); merged with Cohere Sep 2026 into a 1,000-plus-person cross-Atlantic company with Toronto + Berlin HQs *(stale)*
 - [[alibaba]] — Qwen model family; Qwen3-Max-Thinking 100% AIME 2025; Quark S1 Smart Specs; 14.2% China open-AI share *(stale)*
+- [[all-purpose]] — enterprise + government AI-agent-coordination platform; $180M early-stage Dec 2026
 - [[ami-labs]] — Yann LeCun's world-models startup spun out of Meta FAIR; €3B raise target *(stale)*
 - [[amazon]] — AWS provider; $38B OpenAI; Nova 2 + Trainium 3; Rufus 805% YoY Black Friday
 - [[amd]] — chipmaker; OpenAI and Oracle partnerships *(stale)*
@@ -267,6 +268,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[core]] — [[ghost]]'s $3,499 screenless local AI computer; NVIDIA RTX Pro 4000 SFF Blackwell GPU (24GB) + Ryzen 5 7600 + 64GB RAM; phone-app-controlled autonomous personal agents (Oct 2026)
 - [[chandra-ocr-2]] — document-intelligence OCR model topping olmOCR on tables (92.1%) + tiny text (93.7%); up to $5K Textract-migration credits (Jul 2026)
 - [[claude-academy]] — Anthropic's free-for-everyone AI-fluency school; 4D AI Fluency Framework + mindsets-over-prompting-tricks curriculum (Aug 2026)
+- [[claude-auto]] — Anthropic's Dec 2026 Claude Enterprise model router (beta) — picks Haiku/Sonnet/Opus + effort level from each chat's first message; first-party frontier-lab model router
 - [[clef]] — Cloudflare's Oct 2 2026 open-source Jev-API-compatible decision model family (Clef + Clef-flash) + companion RL fine-tuning platform; Apache 2.0 on Hugging Face, locally-runnable
 - [[claude-code]] — Anthropic's CLI coding agent; plugins, Routines, Web variant; $1B ARR
 - [[claude-code-agent-view]] — Anthropic's unified dashboard for parallel Claude Code sessions (May 2026) *(stale)*
@@ -318,6 +320,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[cloudflare-computer]] — Cloudflare's virtual file system inside a Durable Object with pluggable execution surface; edge-tier agent-execution substrate (Aug 2026)
 - [[codex-app]] — OpenAI's native macOS app for Codex; parallel agents, Skills library, Automations *(stale)*
 - [[codex-micro]] — OpenAI's keyboard-form developer gadget for Codex agents debuted at AI Engineer World Fair (Jun 2026)
+- [[code-proof]] — Meta's Dec 2026 agent skill that proves code meets a safety rule for every possible input; checked in the Lean proof assistant
 - [[codex-security]] — OpenAI's autonomous appsec agent inside Codex; scans repos, builds threat models, proposes patches (Mar 2026) *(stale)*
 - [[colossus-3]] — SpaceX's planned $50B 6-GW AI data center in Cochise County, Arizona; Dec 11 2026 zoning approval 7-2 despite "huge public opposition" after nearly 10-hour hearing
 - [[copilot-cowork]] — Microsoft 365 Copilot's Claude-powered multi-step task agent across Office apps (Mar 2026) *(stale)*
@@ -706,6 +709,8 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[runway-gen-4-5]] — Runway's text-to-video; tops Veo 3 and Sora on Artificial Analysis benchmark *(stale)*
 - [[safari-mcp]] — Apple's Sep 2026 WebKit-native MCP server shipped in Safari 27.0; lets any coding agent (Claude/ChatGPT/etc.) take control of the browser window *(stale)*
 - [[sakana-fugu]] — Sakana AI's multi-agent orchestration platform; behaves like single model from API consumer's perspective; claimed parity with Fable/Mythos (Jun 2026)
+- [[sakana-code]] — Sakana AI's Dec 2026 high-performance extensible coding agent; joint-launched with Fugu Max v2 to push the Pareto frontier for cost-efficiency and agentic performance
+- [[fugu-max-v2]] — Sakana AI's Dec 2026 second-generation orchestration model; joint-launched with Sakana Code
 - [[scion]] — Anthropic's custom internal source control system; Oct 2026 reported as equivalent in scale to the custom VCS of a 35,000–70,000-staff company (Google/Meta tier)
 - [[scrollcraft]] — Nate Herk's free Claude Code skill for transforming ordinary landing pages into premium scroll-driven websites; interviews the user about the journey and works with existing or AI-generated assets (Aug 2026)
 - [[seedance-2]] — ByteDance's Feb 2026 multimodal video model; 2.5 weeks away with longer clips + 4K imminent + Seedance 2.0 mini lower-cost variant released (Jun 2026)
