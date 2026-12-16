@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-15T18:30:00.000Z",
+  "summary": "# Daily AI Newsletter Digest - Wednesday, 16 December 2026\n\n## 🔥 Top Stories\n1. **GPT-6.3 Astra has been released, showcasing impressive capabilities in video creation and 3D modeling** — This matters because it demonstrates significant advancements in AI's ability to generate complex multimedia content, potentially revolutionizing industries like entertainment, education, and advertising.\n2. **NVIDIA is developing its open-model lineup with Nemotron models and OpenShell, aiming to provide a connected platform for customized models and agent deployment** — This matters because it highlights NVIDIA's commitment to expanding its AI offerings, focusing on safety and control, which could impact the development and deployment of autonomous agents across various industries.\n3. **OpenAI has proposed the creation of new federal and global AI agencies to ensure that people benefit from AI while remaining in control of it** — This matters because it underscores the growing need for regulatory oversight in the AI sector, aiming to balance innovation with safety and ethical considerations.\n4. **DeepSeek-V4.1-Flash-1214, a new open model, is now available on Ollama, offering significant improvements over its predecessor** — This matters because it indicates the rapid progress in open-model development, providing users with more powerful tools for various applications, including data analysis and visualization.\n5. **Anthropic CEO Dario Amodei is now heavily involved in the company's efforts to make AI more useful for biology research** — This matters because it signals a strategic shift towards applying AI in critical scientific research areas, potentially leading to breakthroughs in biology and related fields.\n\n## 🤖 AI Models & Research\n- DeepSeek-V4.1-Flash-1214 can make multiple tool calls at once, read images, and support up to 1M tokens of context, showcasing its enhanced capabilities.\n- Nemotron 4 is announced, with Nemotron 4 Super planned for early 2027, extending NVIDIA's open-model lineup.\n- GPT-6.3 Astra has a preferred aesthetic for game projects and can be used for data analysis and visualization.\n\n## 🛠️ Tools & Products\n- NVIDIA OpenShell is an open-source runtime for autonomous AI agents, providing a secure and controlled environment for agent deployment.\n- Ollama's platform allows for the management and execution of open AI models, including the newly released DeepSeek-V4.1-Flash-1214.\n- GitHub has introduced pull request artifacts, enabling developers to attach interactive evidence and markdown files to pull requests for better collaboration.\n\n## 📰 Industry News\n- A major hack hit Mercor, a $20 billion AI startup, potentially affecting prominent customers like OpenAI and Google.\n- Boston Dynamics is pushing forward with its humanoid robot, Atlas, aiming to deploy it in factories at scale.\n- NVIDIA is hosting the Build-a-Claw event in Bangalore, where attendees can learn to build AI agents using NVIDIA OpenShell and Nemotron.",
+  "totalNewsletters": 4,
+  "newsletters": [
+    {
+      "from": "\"Simon Willison from Simon Willison’s Newsletter\" <simonw@substack.com>",
+      "subject": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "date": "2026-12-16T01:06:11.000Z",
+      "summary": "## Simon Willison's Newsletter\n\n**Priority: MEDIUM**\n\n### Top Updates\n* GPT-6.3 Astra has been released, showcasing impressive capabilities in video creation and 3D modeling. It can generate animated videos and 3D models using a combination of code and its static image generation model.\n* Astra's video creation capabilities were demonstrated by generating a 30-second video based on a prompt, using a custom animation engine written in C++ and leveraging tools like Blender and FluidSynth.\n* The model's 3D modeling capabilities were also showcased, with examples of generating 3D scenes and objects, including a recreation of the Sutro Baths in San Francisco.\n* Astra has a preferred aesthetic for game projects, which is evident in the launch screens and graphics it generates.\n* The model can also be used for data analysis and visualization, with examples including generating graphs and charts using Datasette and creating interactive dashboards.\n* OpenAI has announced a 3x usage boost for GPT-6.3 Astra, making it more accessible to users.\n* The model has been used to create a range of impressive projects, including a 184-acre garden with 38,219 trees in Three.js, an abandoned swimming pool, and a time-lapse of the Sagrada Família's construction.\n\n### Notable Links\n* GPT-6.3 Astra\n* Datasette\n* Blender\n* FluidSynth\n* Datasette Agent\n* Sprites 2.0\n\n### Releases\n* Datasette 0.65.7\n* Datasette 1.0a48\n* datasette-llama-server 0.1a0\n* datasette-llama-server-mac 1.1.1a0\n* sqlite-utils 4.3\n* datasette-graphql 3.2a0\n* datasette-auth-atproto 0.1\n* sqlite-utils 4.4\n* datasette-secrets 0.3a1\n* datasette-agent-sandbox 0.1a0\n* datasette-agent-sandbox-sprites 0.1a0\n\n### Quotes\n* \"If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I’II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil.\"\n* \"AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. \\[...\\] You don’t need a Google-sized platform team to care anymore. If you’re building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago.\" - Sarah Drasner",
+      "links": [
+        {
+          "text": "Subscribe here",
+          "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zaW1vbncuc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc291cmNlPWVtYWlsJnV0bV9jYW1wYWlnbj1lbWFpbC1zdWJzY3JpYmUmcj00OWJ5MzQmbmV4dD1odHRwcyUzQSUyRiUyRnNpbW9udy5zdWJzdGFjay5jb20lMkZwJTJGZ3B0LTYzLWFzdHJhLWlzLWEtYmVhc3QtYXQtdmlkZW8iLCJwIjoyMjk1MjI5ODYsInMiOjExNzMzODYsImYiOnRydWUsInUiOjI1NzUzODY0MCwiaWF0IjoxNzk3MzgzMjAzLCJleHAiOjIxMTI5NTkyMDMsImlzcyI6InB1Yi0wIiwic3ViIjoibGluay1yZWRpcmVjdCJ9.GqXrX43DShJ_rGFmquUJfIC34m-43Q1UvxZK2Q6WfsY?"
+        },
+        {
+          "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://substack.com/app-link/post?publication_id=1173386&post_id=229522986&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyOTUyMjk4NiwiaWF0IjoxNzk3MzgzMjAzLCJleHAiOjE3OTk5NzUyMDMsImlzcyI6InB1Yi0xMTczMzg2Iiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.-XJ9wgGhWoVqLPwbnM-flJlZvNUELvUqiQ-o_D9VjxY"
+        },
+        {
+          "text": "Simon Willison",
+          "url": "https://substack.com/@simonw"
+        },
+        {
+          "text": "READ IN APP",
+          "url": "https://open.substack.com/pub/simonw/p/gpt-63-astra-is-a-beast-at-video?redirect=app-store-no-desktop&inbox=true"
+        },
+        {
+          "text": "Join the Fireworks Ultra-fast Buildathon",
+          "url": "https://substack.com/redirect/2a69e069-b4fc-470c-bca6-dff7385583a7?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://substack.com/redirect/c39e20c1-4d8f-4a4f-bc76-986b6530a84a?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "new GPT-6.3 Astra",
+          "url": "https://substack.com/redirect/21fdde8a-b508-42db-8b89-b82e324bef85?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "shared his result",
+          "url": "https://substack.com/redirect/519f5a4e-56da-41e9-9fad-7e5d98112a83?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "earlier this year",
+          "url": "https://substack.com/redirect/248ee60c-c92c-47f8-9152-75125fa16eeb?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "ChatGPT Images 2.6",
+          "url": "https://substack.com/redirect/e58cdd45-9945-44ad-b13b-6efe6699a18b?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "GPT-6.3 Astra is a beast at video creation and 3D modeling![](https://eotrx.substackcdn.com/o/cbd7de94dca99cce/p.gif?token=eyJtIjoiPDIwMjYxMjE2MDEwNjExLjMuNzgxNDgzZmIzYjE0MzA4N0BtZy1kMS5zdWJzdGFjay5jb20-IiwidSI6MjU3NTM4NjQwLCJyIjoic2F1cmFiaGphbGVuZHJhQGdtYWlsLmNvbSIsImQiOiJtZy1kMS5zdWJzdGFjay5jb20iLCJwIjoyMjk1MjI5ODYsInQiOiJuZXdzbGV0dGVyIiwiYSI6ImV2ZXJ5b25lIiwicyI6MTE3MzM4NiwiYyI6InBvc3QiLCJmIjp0cnVlLCJ6IjoiIiwicG9zaXRpb24iOiJ0b3AiLCJpYXQiOjE3OTczODMyMDMsImV4cCI6MTc5OTk3NTIwMywiaXNzIjoicHViLTAiLCJzdWIiOiJlbyJ9.qVui4LLcoSkRUI456RGqcVTsfwqc4Z89_gJyFNNwzzg)\n\nPlus a flood of releases, and more Datasette advent calendar video demos\n\n͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­"
+    },
+    {
+      "from": "\"Ollama\" <hello@ollama.com>",
+      "subject": "DeepSeek-V4.1-Flash-1214 is now available on Ollama",
+      "date": "2026-12-16T02:07:20.000Z",
+      "summary": "## Ollama Newsletter\n\n**Priority: MEDIUM**\n\n### Top Updates\n- DeepSeek-V4.1-Flash-1214, the newest open model from DeepSeek, is now available on Ollama, offering a significant improvement over the previous version, with a 61.1% score on Terminal-Bench 4.1, compared to the previous version's 38.9% score, and featuring the ability to make multiple tool calls at once, read images, and support up to 1M tokens of context.\n- The model can be run on Ollama Cloud with zero data retention or on local hardware, with commands provided for use with Claude Code, Codex, and Hermes Agent, such as `ollama launch claude --model deepseek-v4.1-flash:1214-cloud` and `ollama run deepseek-v4.1-flash:1214-cloud` for cloud execution, and `ollama run deepseek-v4.1-flash` for local execution, noting that the local download is 511GB and recommends a Mac Studio with 512GB of unified memory.\n- Ollama's platform allows for the management and execution of open AI models, including the newly released DeepSeek-V4.1-Flash-1214, and has recently been updated to version 0.40.23, with added support for Nemotron Bolt and Inkling 2 Small, and MLX performance improvements for Qwen4 and 3.8 Flash.\n- The release of DeepSeek-V4.1-Flash-1214 is part of a broader trend of open models being made available across local and cloud options, with the model also being listed on Cloudflare Workers AI and Snowflake in public preview, highlighting the growing accessibility of advanced AI capabilities.\n\n### Notable Links\n- Try DeepSeek-V4.1-Flash-1214: Ollama model library\n- Ollama's Discord channel: for feedback and discussion\n- Ollama contact sales: for team and enterprise inquiries\n\nNote: No specific academic papers or arXiv IDs were mentioned in the newsletter. The focus was on the release of DeepSeek-V4.1-Flash-1214 and its availability on Ollama, as well as related updates to the Ollama platform.",
+      "links": [
+        {
+          "text": "Try DeepSeek-V4.1-Flash-1214",
+          "url": "https://ollama.com/library/deepseek-v4.1-flash"
+        },
+        {
+          "text": "Ollama's Discord channel",
+          "url": "https://discord.gg/ollama"
+        },
+        {
+          "text": "email us here",
+          "url": "https://ollama.com/contact-sales"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "DeepSeek-V4.1-Flash-1214 is now available on Ollama     \n\n![](https://images.vialoops.com/cljxdpsf70154jt0o2m5pzpx8/cmxodx91q75jt0kyhakjh7402.png)\n\nDeepSeek's newest open model, DeepSeek-V4.1-Flash-1214, is now available on Ollama. Run it on Ollama Cloud with zero data retention or on your own hardware.\n\nIt's a big step up from October's 1017 version. DeepSeek reports 61.1% on Terminal-Bench 4.1, which tests how well a model completes tasks in a terminal. The last version scored 38.9%.\n\n![](https://images.vialoops.com/cljxdpsf70154jt0o2m5pzpx8/cmxozfeoj0s9r0k0xb026dtyd.png)\n\nThe model can now make several tool calls at once, so your agent spends less time waiting. It also reads images and supports up to 1M tokens of context.\n\n[Try DeepSeek-V4.1-Flash-1214](https://ollama.com/library/deepseek-v4.1-flash)\n\n## Get started\n\nTo use DeepSeek-V4.1-Flash-1214 with Claude Code, run:\n\n```\nollama launch claude --model deepseek-v4.1-flash:1214-cloud\n```\n\nFor use with Codex:\n\n```\nollama launch code"
+    },
+    {
+      "from": "\"NVIDIA\" <news@nvidia.com>",
+      "subject": "You’re Invited: NVIDIA Build-a-Claw",
+      "date": "2026-12-16T05:35:19.000Z",
+      "summary": "## NVIDIA Build-a-Claw Newsletter\n\n**Priority: MEDIUM**\n\n### Top Updates\n* NVIDIA is hosting the Build-a-Claw event in Bangalore on January 13, 2027, where attendees can learn to build AI agents using NVIDIA OpenShell and Nemotron through live demos and hands-on sessions. This event is significant because it provides a platform for developers to get hands-on experience with NVIDIA's latest AI technologies and build their own autonomous agents.\n* The event will feature demos of autonomous agents, physical AI, and open models running on NVIDIA hardware, allowing attendees to explore the capabilities of NVIDIA's AI technologies. Attendees will also have the opportunity to deploy NemoClaw using NVIDIA's agentic framework and run their first autonomous agent workflow end-to-end.\n* NVIDIA OpenShell is an open-source runtime for autonomous AI agents that provides a secure and controlled environment for agent deployment. It applies policy-based controls to agent access to files, credentials, tools, networks, and inference services, aiming to prevent unrestricted permissions and ensure agent safety.\n* Nemotron models are designed for reasoning and agent workloads, and NVIDIA has announced Nemotron 4, with Nemotron 4 Super planned for early 2027. This extends NVIDIA's open-model lineup and provides developers with more options for customizing models and deploying agents across different workflows.\n* The Build-a-Claw event will also feature NVIDIA DGX Spark, a platform for building and deploying AI models, and attendees can explore the DGX Spark Founders Edition and systems from Dell, HPI, Lenovo, ASUS, MSI, and Gigabyte.\n\n### Notable Links\n* [NVIDIA OpenShell documentation](https://www.nvidia.com/en-us/deep-learning-ai/open-shell/)\n* [NVIDIA Open Agent Safety Platform](https://www.nvidia.com/en-us/deep-learning-ai/agent-safety-platform/)\n* [NVIDIA Nemotron models](https://www.nvidia.com/en-us/deep-learning-ai/nemotron/)\n* [NVIDIA DGX Spark](https://www.nvidia.com/en-us/datacenter/dgx-spark/)\n* [Build-a-Claw event registration](https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHEN1rOH_-9KOWn95_7ME-6jylHXfJowYkzzAmE_JEvUAfC0V33u3MgZ-4fP75nNLaRbHk=)\n* [NVIDIA Blog](https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHEN71rjWttXQW6hvWldN-NtN0zxFLxu_u1u5C5u6IUb-tKepIR2a42lGqTgUFsliG83mg=)\n* [NVIDIA Privacy Center](https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHEN9fH9PXt-7Myw38Ut8e7A8k4eydM1tYYzzkBClGN6lJGcxAQD1ZfUFuj_Ji_hy3j0wU=)\n* [NVIDIA Contact Us](https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHEN0NgfkyUj_4ffT26E2WrTf0Nq11Ob0EDuC68unvjv4ebgaTucJ6Ulpl3mf8CWf-pYjg=)",
+      "links": [
+        {
+          "text": "Register Now",
+          "url": "https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHEN1rOH_-9KOWn95_7ME-6jylHXfJowYkzzAmE_JEvUAfC0V33u3MgZ-4fP75nNLaRbHk="
+        },
+        {
+          "text": "Privacy Center",
+          "url": "https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHEN9fH9PXt-7Myw38Ut8e7A8k4eydM1tYYzzkBClGN6lJGcxAQD1ZfUFuj_Ji_hy3j0wU="
+        },
+        {
+          "text": "Contact Us",
+          "url": "https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHEN0NgfkyUj_4ffT26E2WrTf0Nq11Ob0EDuC68unvjv4ebgaTucJ6Ulpl3mf8CWf-pYjg="
+        },
+        {
+          "text": "View Online",
+          "url": "https://go.nvidianews.com/v/MTU2LU9GTi03NDIAAAGmHFHEN61txIaWIH2nQnpuf_tT-Ss40aKP-MIuBfG0h6zjk4QuAlDnhzvwC-k-4xaGT6Hc_sk="
+        }
+      ],
+      "papers": [
+        {
+          "url": "https://arxiv.org/abs/images/5939500",
+          "title": null,
+          "arxivId": "images/5939500",
+          "source": "arxiv-id"
+        }
+      ],
+      "priority": "MEDIUM",
+      "originalContent": "NVIDIA         \n\nGet hands-on with NVIDIA OpenShell and Nemotron in Bangalore on January 13.\n\n‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n [![NVIDIA Logo](https://info.nvidia.com/rs/156-OFN-742/images/NVIDIA-Logo-3.3-padded-notr.png?version=0)](https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHENz61JxX37rS_ULBJNoiXPlrGYE12094blfoGZBV82-5JM6RDTQPVS6zmFPv8LwZeZBA= \"NVIDIA\")[![NVIDIA Logo](https://info.nvidia.com/rs/156-OFN-742/images/NVIDIA-Logo-3.3-inverted-padded.png?version=0)](https://go.nvidianews.com/MTU2LU9GTi03NDIAAAGmHFHENz61JxX37rS_ULBJNoiXPlrGYE12094blfoGZBV82-5JM6RDTQPVS6zmFPv8LwZeZBA= \"NVIDIA\")\n\n[![5939500-ent-bac-india-email-banner-1360x360px.jpg](https://info.nvidia.com/rs/156-OFN-742/images/5939500-ent-bac-"
+    },
+    {
+      "from": "\"TLDR\" <dan@tldrnewsletter.com>",
+      "subject": "Anthropic biology 🧬, Boston Dynamics humanoids 🤖, pull request artifacts 👨‍💻 ",
+      "date": "2026-12-16T12:11:16.000Z",
+      "summary": "## TLDR Newsletter\n\n**Priority: MEDIUM**\n\n### Top Updates\n* Anthropic CEO Dario Amodei is now heavily involved in the company's efforts to make AI more useful for biology research, leveraging his background as a trained biophysicist to drive progress in the field.\n* A major hack hit Mercor, a $20 billion AI startup, potentially affecting prominent customers like OpenAI and Google, with the nature and extent of the breach unclear.\n* Boston Dynamics is pushing forward with its humanoid robot, Atlas, aiming to deploy it in factories at scale, with new CEO Rohit Prasad accelerating the timeline to get ahead of competitors.\n* Reflect Orbital's space mirror satellite has been redesigned to orbit closer to Earth, despite concerns over potential safety hazards and interference with astronomical observations.\n* GitHub has introduced pull request artifacts, allowing developers to attach interactive evidence and markdown files to pull requests for better collaboration and understanding of code changes.\n* OpenAI has proposed the creation of new federal and global AI agencies to ensure that people benefit from AI while remaining in control of it, suggesting these agencies would set standards, inspect AI development, and require companies to address risks.\n* NVIDIA is developing its open-model lineup with Nemotron models and OpenShell, aiming to provide a connected platform for customized models and agent deployment, with a focus on safety and control.\n\n### Notable Links\n* [Anthropic CEO Spending More Time on AI Lab's Biology Work](https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work)\n* [Inside Microsoft's AI Agent Platform](https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform)\n* [NVIDIA Nemotron Models](https://www.nvidia.com/en-us/research/nemotron/)\n* [GitHub Pull Request Artifacts](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)\n* [OpenAI Proposal for AI Agencies](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies)",
+      "links": [],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "TLDR\n\nAnthropic CEO Dario Amodei has become very involved in the company's efforts to make AI more useful for biology research. He now spends much ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n  \n\n[Sign Up](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fsignup%3Futm_source=tldr/1/010001a27ec39332-9dab593b-7816-436d-8312-5b8826e938e0-000000/LU8Zf_0Pol1PV1zN66AbKhX5z-00hhJrpkP2S1cywlc=452) |[Advertise](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fadvertise.tldr.tech%2F%3Futm_source=tldr%26utm_medium=newsletter%26utm_campaign=advertisetopnav/1/010001a27ec39332-9dab593b-7816-436d-8312-5b8826e938e0-000000/rUHji4KRxBxWN9Wv6cY-6HmoMrWw4ntAvy6p40i80r0=452)|[View Online](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fa.tldrnewsletter.com%2Fweb-version%3Fep=1%26lc=d3324c64-5f8e-11f0-b1c3-7f12249efa1c%26p=afba15ae-f92b-11f1-8add-8fab64d0fc0e%26pt=campaign%26t=1797423076%26s=da22cd8b1b037ffeaeb04b2a4a3bfbc203"
+    }
+  ],
+  "tldr": [
+    "GPT-6.3 Astra released with video creation.",
+    "NVIDIA develops open-model lineup with Nemotron.",
+    "OpenAI proposes new AI regulatory agencies.",
+    "DeepSeek-V4.1-Flash-1214 model now available.",
+    "Anthropic focuses on AI for biology research."
+  ],
+  "researchFindings": {
+    "additionalContext": [
+      {
+        "topic": "GPT-6.3 Astra",
+        "context": "GPT-6.3 Astra is OpenAI’s flagship reasoning model for coding, visual design, and professional work. OpenAI describes improvements in video creation and editing—such as following storyboards and producing more natural movement—and in 3D understanding for tasks including turning models into technical drawings and working with complex assemblies. Its API can inspect video, but the model itself does not directly generate video through that API, so claims about video creation should be understood as workflow capabilities rather than a standalone video-generation feature. [OpenAI model documentation; OpenAI announcement]\n\nThe model was announced in December 2026, and current reporting highlights its ability to use tools such as Blender in animation and 3D-modeling workflows. OpenAI also emphasizes persistent, multi-step work and direct audio/video processing. These features matter because they extend general-purpose AI assistance into production tasks that traditionally require specialized software and expertise; their industry impact will depend on the quality, reliability, and human oversight of real-world outputs. [Reuters; Simon Willison’s newsletter]",
+        "source": "OpenAI announcement and model documentation; Reuters; Simon Willison’s newsletter"
+      },
+      {
+        "topic": "DeepSeek-V4.1-Flash-1214",
+        "context": "DeepSeek-V4.1-Flash-1214 is DeepSeek’s December 14, 2026 update to its V4.1-Flash open model, aimed particularly at coding and agentic work. DeepSeek says the update strengthens agent capabilities for complex, long-running tasks; Ollama lists it for local use and Ollama Cloud, with the base model under an MIT license. [1][2][3]\n\nThe release is also appearing across hosted platforms: DeepSeek says it is live on its Web, App, and API services, and Cloudflare announced availability on Workers AI; Snowflake listed it in public preview. The industry significance is broader distribution of an open model across local and cloud options, alongside a focus on agents that can complete complex tasks with less intervention. Claims of improved performance are release descriptions, not independent benchmark results in the sources reviewed. [3][5][7]",
+        "source": "DeepSeek API documentation; Ollama model library; Cloudflare Workers AI changelog; Snowflake release notes"
+      },
+      {
+        "topic": "Ollama",
+        "context": "Ollama is a platform for running and managing open AI models locally, with Ollama Cloud also offering hosted access. It matters because it gives developers a relatively straightforward way to try models and build coding or agentic workflows, while keeping local execution as an option. The newsletter’s example is current: Ollama’s model library lists DeepSeek-V4.1-Flash-1214, released December 14, 2026, and provides a cloud run option.[1][15]\n\nThe latest reported Ollama update is v0.40.23, dated December 14, 2026; release coverage highlights added support for Nemotron Bolt and Inkling 2 Small and MLX performance improvements for Qwen4 and 3.8 Flash.[4][5] Together, these developments show Ollama expanding its supported model lineup and improving execution across hardware, helping make a wider range of open models accessible through one platform. The primary sources are Ollama’s model library; the release details are corroborated by release coverage.[1][4]",
+        "source": "Ollama model library; release coverage"
+      },
+      {
+        "topic": "NVIDIA",
+        "context": "NVIDIA’s Build-a-Claw event offers hands-on setup of NemoClaw, an always-on AI assistant built for the OpenClaw community. Its initial features pair Nemotron open models—the models providing the assistant’s AI capabilities—with OpenShell, an open runtime designed to control and improve the safety of what agents can do. NVIDIA’s OpenShell reference architecture describes policy enforcement and ongoing monitoring as key parts of its approach to safer agents.[11][1]\n\nThe broader news is NVIDIA’s push to make open models and agent infrastructure a connected platform: Nemotron models target reasoning and agent workloads, while OpenShell supports multiple agent frameworks. NVIDIA announced Nemotron 4 in December 2026, with Nemotron 4 Super planned for early 2027, extending its open-model lineup. This matters because businesses and developers can customize models and deploy agents across different workflows, while security and control become central adoption challenges; these are NVIDIA’s stated goals, not independent evidence that the tools eliminate agent risks.[2][13]",
+        "source": "NVIDIA announcements and product pages"
+      },
+      {
+        "topic": "NVIDIA OpenShell",
+        "context": "NVIDIA OpenShell is an open-source runtime for autonomous AI agents. It runs agents in isolated, sandboxed environments and applies policy-based controls to their access to files, credentials, tools, networks, and inference services—aiming to let agents work without granting unrestricted permissions. NVIDIA describes it as part of a broader agent-safety approach focused on containment, observability, and governance. [NVIDIA OpenShell documentation; NVIDIA Open Agent Safety Platform]\n\nRecent developments include NVIDIA’s October 2026 OpenShell Reference Architecture announcement and its November 2026 contribution of OpenShell to the Cloud Native Computing Foundation (CNCF), moving the project toward vendor-neutral stewardship while NVIDIA continues engineering investment. OpenShell is also being positioned alongside NemoClaw and agent-building events such as Build-a-Claw: the practical significance is that agent security is becoming a runtime and infrastructure concern, not just a matter of prompting or model behavior. [NVIDIA press release, Oct. 21, 2026; NVIDIA blog, Nov. 10, 2026; NVIDIA AI Day Singapore 2026]",
+        "source": "NVIDIA OpenShell documentation and NVIDIA announcements"
+      }
+    ],
+    "missingStories": [
+      {
+        "headline": "Meta launches Muse AI agent in India",
+        "summary": "Meta launched Muse in India, an AI agent that can help users shop, book travel, and send emails through its app and WhatsApp. The launch comes shortly after Meta blocked rival AI agents from WhatsApp.",
+        "whyItMatters": "It brings agentic tasks to a large consumer market and highlights how platform access and distribution can shape which AI assistants reach users.",
+        "source": "Reuters"
+      },
+      {
+        "headline": "OpenAI launches Skydive for voice control of Mac computers",
+        "summary": "OpenAI launched Skydive, a feature that lets users control Apple Mac computers with voice commands. The product extends ChatGPT from answering questions toward carrying out tasks on a user's computer.",
+        "whyItMatters": "Computer-control agents can change how people interact with software, while raising practical questions about permissions, reliability, and safeguards.",
+        "source": "Reuters"
+      },
+      {
+        "headline": "Google introduces Lyria 4 for AI music creation",
+        "summary": "Google introduced Lyria 4, a music-generation model with song planning, more granular editing, and multilingual vocals. The announcement expands Google's generative AI offerings into music production.",
+        "whyItMatters": "More controllable music generation could give practitioners new creative workflows and intensify competition over tools for AI-assisted audio production.",
+        "source": "Gadgets 360"
+      },
+      {
+        "headline": "OpenAI and Greg Brockman pitch federal oversight agency for powerful AI",
+        "summary": "OpenAI CEO Sam Altman and president Greg Brockman reportedly made the case in Washington for a federal agency to oversee the most powerful AI systems. The proposal would give the agency authority to inspect development, set safety checkpoints, and pause progress over risks.",
+        "whyItMatters": "The proposal points to a consequential policy debate over whether frontier AI oversight should include direct inspection and authority to halt development.",
+        "source": "AI & Tech Daily Digest"
+      },
+      {
+        "headline": "OpenPhysics-Bench proposes tests for autonomous AI research",
+        "summary": "Researchers introduced OpenPhysics-Bench, a benchmark of 50 research tasks across seven physics subdomains. It is designed to evaluate whether AI agents can make verifiable progress on open research problems.",
+        "whyItMatters": "A task-based benchmark could help practitioners assess scientific-agent capabilities beyond conventional question answering, though benchmark results alone do not establish real-world research impact.",
+        "source": "Token Times"
+      }
+    ],
+    "entities": [
+      {
+        "name": "GPT-6.3 Astra",
+        "type": "product",
+        "context": "Mentioned as a powerful tool for video creation and 3D modeling"
+      },
+      {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "type": "product",
+        "context": "Announced as a new open model available on Ollama with improved performance"
+      },
+      {
+        "name": "Ollama",
+        "type": "company",
+        "context": "Mentioned as a platform where DeepSeek-V4.1-Flash-1214 is available"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "company",
+        "context": "Inviting people to a Build-a-Claw event to get hands-on experience with NVIDIA OpenShell and Nemotron"
+      },
+      {
+        "name": "NVIDIA OpenShell",
+        "type": "product",
+        "context": "Mentioned as a technology to be explored at the Build-a-Claw event"
+      },
+      {
+        "name": "Nemotron",
+        "type": "product",
+        "context": "Mentioned as a technology to be explored at the Build-a-Claw event"
+      },
+      {
+        "name": "Anthropic",
+        "type": "company",
+        "context": "Mentioned as a company involved in making AI more useful for biology research"
+      },
+      {
+        "name": "Dario Amodei",
+        "type": "person",
+        "context": "Mentioned as the CEO of Anthropic who is involved in the company's biology research efforts"
+      },
+      {
+        "name": "Boston Dynamics",
+        "type": "company",
+        "context": "Mentioned in the context of humanoids and AI research"
+      },
+      {
+        "name": "Simon Willison",
+        "type": "person",
+        "context": "Mentioned as the sender of a newsletter discussing GPT-6.3 Astra"
+      }
+    ]
+  },
+  "edition": "evening",
+  "savedAt": "2026-12-16T12:30:43.815Z",
+  "dateString": "2026-12-16"
+}
