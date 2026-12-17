@@ -24,6 +24,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[anthropic]] — Claude maker; Opus 4.7/4.8, Claude Design, Routines, $965B confidential IPO, Fable 5 release
 - [[anyscale]] — AI software startup (Ray distributed-compute framework commercial steward); Dec 2026 target of a dropped $1.65B Nscale acquisition replaced by a joint-service partnership
 - [[apple]] — solo-AI strategy abandoned; Siri+Gemini deal; M5 chip; Subramanya new AI VP
+- [[arm]] — UK-based chip-architecture company; Dec 16 2026 partnership with Anthropic + HHMI Janelia to extend the Model Hardware Standard from scientific research into robotics + industrial automation + physical-AI applications; contributes *Device Connect* capability for discovering and coordinating hardware
 - [[artificial-analysis]] — Independent AI-model benchmarking organization; Oct 2026 ships Intelligence Index v5 (four categories + 9 evals, 60% private test sets, adds Cognition's FrontierCode 2.0 + Terminal-Bench-Science)
 - [[assemblyai]] — voice/speech AI vendor; Voice Agent API collapses pipeline into a single WebSocket (Jun 2026)
 - [[auth0]] — identity platform; Auth0 for AI Agents *(stale)*
@@ -295,6 +296,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[claude-for-word]] — Anthropic's Microsoft Word integration; AI-driven redlining and content creation (Apr 2026) *(stale)*
 - [[claude-platform-aws]] — Anthropic's Claude Platform natively inside AWS account with full API parity (May 2026) *(stale)*
 - [[claude-reflect]] — Anthropic's mindful-use / anti-over-reliance Reflections dashboard for Free/Pro/Max accounts with memory on (Jul 2026)
+- [[claude-remote-browser]] — Anthropic's Dec 2026 beta remote browser inside Claude; Pro/Max/Ultra plans; Anthropic-hosted browser surface for agent-driven web task execution without local Chromium
 - [[claude-haiku-4-5]] — Anthropic's fast, low-cost coding model *(stale)*
 - [[claude-haiku-5-5]] — Anthropic's Oct 7 2026 small-model third-tier of the Claude 5.5 family; $0.10/M input + $0.50/M output (≤100K prompts); 1M context + 128K output; first Haiku with effort settings + adaptive thinking; ~75% cheaper to run than Haiku 4.5; AA Intelligence Index 43 (up 26 pts)
 - [[claude-managed-agents]] — Anthropic's fully-managed agent runtime; composable APIs for cloud-hosted agents + Ultraplan (Apr 2026)
@@ -409,6 +411,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[gemini-transcribe-1]] — Google's Dec 2026 speech-to-text model for long-form recordings up to 8 hours + companion Gemini Transcribe Live 1 real-time variant that ranks first for streaming accuracy on Voice Arena
 - [[gemini-decision-2]] — Google's Dec 15 2026 generational successor to Gemini Decision 1; tied for first at 79 on Artificial Analysis Decision Index (+13 pts vs Decision 1); same $0.10/M input pricing with no output-token charges
 - [[gemini-decisions-api]] — Google's Nov 11 2026 specialized endpoint for fast closed-set decisions; powered by Gemini Decision 1; up to 1,000 questions per request + up to 255 options + 256K context + 150-250ms latency + $0.10/M input, no output-token charges
+- [[gemini-titanium]] — Google DeepMind's Dec 2026 specialized cybersecurity model for identifying software vulnerabilities + supporting security testing and remediation; third dedicated cyber-tuned Gemini SKU after Gemini 3.5 Flash Cyber + Gemini 4 Carbon
 - [[gemini-embedding-2]] — Google's multimodal embedding model across text/image/video/audio/PDF (Mar 2026) *(stale)*
 - [[gemini-enterprise]] — no-code workplace AI from Google *(stale)*
 - [[gemini-enterprise-agent-platform]] — Google Cloud's Aug 2026 consolidated platform for building/scaling/governing enterprise-grade AI agents grounded in corporate data; merges Vertex AI + Agentspace; announced at Cloud Next 2026
@@ -492,6 +495,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[harnessx]] — Xiaomi Darwin Agent Team's "agent foundry" framework; nine-component behavior pipeline with self-contained lego-swappable processors (Jul 2026)
 - [[honeycomb]] — Anthropic's unreleased research model briefly visible in Cursor as "Claude Honeycomb EAP"; 1M context, "extra high effort" reasoning tier, safety fallback to Opus 4.8; widely speculated Claude Opus 5 preview (Jul 2026)
 - [[hy3]] — Tencent Hunyuan's 295B / 21B-active open-source MoE model; Apache 2.0; competitive with larger systems on reasoning, coding, and agentic tasks (Jul 2026)
+- [[hydra-1-flash]] — Perplexity's Dec 2026 open-weight ~321B-parameter research model for coordinated multi-agent work; first substrate-defining open-weight model release from Perplexity Frontier Research
 - [[hy4-preview]] — Tencent Hunyuan's 770B-parameter open-source AI model (~49B active per token via sparse/modular activation); released Aug 28 2026 as preview, positioned as high-capacity alternative to Western frontier models
 - [[inkling]] — Thinking Machines Lab's first foundation model — 975B-A41B multimodal open-weight LLM (Apache 2.0) with 276B-A12B "Inkling-Small" sibling; 1M context; text/image/audio inputs; day-0 vLLM + NVIDIA GB300 NVL72 + Tinker support; hailed as "best American open model" (Jul 2026)
 - [[inkling-2-mini]] — Thinking Machines Lab's Nov 2026 laptop-scale 26B multimodal MoE sibling to Inkling 2 Small; 5.4B active-per-token via 12 looped middle layers; Apache 2.0; 1M context; 32GB unified-memory requirement; day-0 on Ollama; vendor benchmarks 79.2% SWE-Bench Verified / 82.7% MCP Atlas / 85.3% DeepSearchQA / 76.5% ScreenSpot Pro; integrations Claude Code, OpenCode, Hermes Agent, OpenClaw
