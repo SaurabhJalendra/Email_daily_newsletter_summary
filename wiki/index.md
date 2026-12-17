@@ -407,6 +407,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[gemini-robotics-2]] — Google DeepMind's Jul 2026 single-model whole-body robot control; adapts to new hardware in hours + 89.6% precise-insertion success; ships with Gemini Robotics ER 2 embodied-reasoning planning-brain sibling
 - [[gemini-spark]] — Google's I/O 2026 24/7 personal agent on Google Cloud VMs; AI Ultra $100/mo; Sep 2026 integrated with Google Photos (search + edit + curate + collages/videos)
 - [[gemini-transcribe-1]] — Google's Dec 2026 speech-to-text model for long-form recordings up to 8 hours + companion Gemini Transcribe Live 1 real-time variant that ranks first for streaming accuracy on Voice Arena
+- [[gemini-decision-2]] — Google's Dec 15 2026 generational successor to Gemini Decision 1; tied for first at 79 on Artificial Analysis Decision Index (+13 pts vs Decision 1); same $0.10/M input pricing with no output-token charges
 - [[gemini-decisions-api]] — Google's Nov 11 2026 specialized endpoint for fast closed-set decisions; powered by Gemini Decision 1; up to 1,000 questions per request + up to 255 options + 256K context + 150-250ms latency + $0.10/M input, no output-token charges
 - [[gemini-embedding-2]] — Google's multimodal embedding model across text/image/video/audio/PDF (Mar 2026) *(stale)*
 - [[gemini-enterprise]] — no-code workplace AI from Google *(stale)*
@@ -538,6 +539,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[lux]] — computer-use agent; 83.6% on OpenAI Operator benchmark *(stale)*
 - [[lyria-3]] — Google's music-generation model in Gemini; 30-sec tracks, 8 languages, SynthID *(stale)*
 - [[lyria-3-5]] — Google's Lyria 3.5 music-generation upgrade — more human-sounding vocals + control (Jul 2026)
+- [[lyria-4]] — Google DeepMind's Dec 2026 studio-collaborator-tier music model; plan songs + build around users' recordings + change one section or instrument while keeping the rest
 - [[machine-age-fund]] — a16z's $1.1B AI-hardware / physical-infrastructure fund for chips, memory, interconnects, data centers, cooling, power-efficient edge devices, and robotics (Sep 2026)
 - [[mai-base-2]] — Microsoft AI's Oct 2026 second internally developed large-scale foundation model; pretraining reportedly completed around Oct 17-18 2026 as part of Microsoft's push to reduce dependence on OpenAI for frontier model access
 - [[mai-cyber-1-flash]] — Microsoft's Jul 2026 cost-optimized AI cybersecurity model; 96% CyberGym paired with GPT-5.4; half the cost of previous MAI cyber system; integrated into Microsoft MDASH agent system
@@ -632,6 +634,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[nano-banana-pro]] — Google's Gemini 3 Pro Image; 4K, 14-input, 5-character consistency, SynthID+C2PA *(stale)*
 - [[nanochat]] — Karpathy's end-to-end ChatGPT clone repo *(stale)*
 - [[nemotron-3]] — NVIDIA's open-source agentic model line; Nano (30B/3B active MoE), 4× throughput claim *(stale)*
+- [[nemotron-3-5-decision]] — NVIDIA's Dec 2026 open + customizable 8B decision model; fast, accurate choices from a set of user-defined options; NVIDIA's entry into the decision-model product category
 - [[nemotron-3-5-super-vl]] — NVIDIA's Oct 15 2026 open customizable vision-language model — 120B MoE / ~12B active, hybrid Mamba-Transformer + RADIO/C-RADIO vision + native multi-token prediction + video support; text + images + video input (no audio)
 - [[nemotron-3-5-transcribe]] — NVIDIA's Oct 30 2026 open-weight unified multilingual speech model — transcription + translation + speaker attribution + audio Q&A, up to 40 languages, vendor-reported #1 across several transcription + speaker-attribution leaderboards; distributed via Hugging Face `nvidia/nemotron-transcribe-granary`
 - [[nemotron-4]] — NVIDIA's in-development ~1-trillion-parameter open-source model family; rival to the most capable global open models (Aug 2026)
