@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-17T18:30:00.000Z",
+  "summary": "# Daily AI Newsletter Digest - Friday, 18 December 2026\n\n## 🔥 Top Stories\n1. **OpenAI releases GPT-6.3 Astra, a new model that can process audio and video directly and has a persistent mode** — This matters because it significantly expands the capabilities of AI models to interact with and understand multimedia data, potentially revolutionizing applications in education, entertainment, and more.\n2. **Nvidia proposes a new revenue-sharing business model for its Vera Rubin 200 chips** — This matters because it could change how data centers and cloud providers operate, potentially leading to more affordable and accessible AI computing power for a wider range of businesses and applications.\n3. **Anthropic introduces Claude Conjectures, an open catalog of candidate discoveries based on publicly available genomics data** — This matters because it demonstrates the potential of AI in scientific research, particularly in biology and medicine, by leveraging large datasets to generate hypotheses that can then be tested and validated by scientists.\n4. **Google introduces Gemini 4 Live and Gemini 4 Live Translate, new voice models that can start talking in under half a second** — This matters because it showcases advancements in voice AI technology, enabling faster and more efficient interactions between humans and machines, which can improve user experience in various applications.\n5. **Moderna and Merck's experimental personalized cancer vaccine shows promising results in a mid-stage trial** — This matters because it highlights the potential of mRNA-based vaccines in treating cancers beyond melanoma, offering new hope for patients and underscoring the role of AI and biotechnology in medical breakthroughs.\n\n## 🤖 AI Models & Research\n- Alibaba releases Qwen4-35B-A3B, an open-weights model that can run on a well-equipped laptop and outperforms other open-weights models under 50 billion parameters.\n- Researchers develop MLExpert, a model that can build better machine learning models by fine-tuning on parts of its own traces.\n- The open weight movement faces challenges with the introduction of the TRACE Act, which would require platforms to collect user registrations before downloading many leading AI models.\n\n## 🛠️ Tools & Products\n- Google Cloud's Gemini agent is a universal agent for chat, multi-step work, and code, allowing users to run tasks across various platforms and share no-code team skills with verified identities.\n- Perplexity launches Perplexity for Engineering, a coding agent designed to work across local, remote, and cloud development environments.\n- Anthropic launches a Claude-powered desktop dictation tool that can enter text into almost any computer app, along with live spoken translation and expanded language support.\n\n## 📰 Industry News\n- The New York City Council passes a bill requiring companies contracted to Amazon to adhere to new requirements for safety and independence.\n- Amazon CEO Andy Jassy discusses AI investment and agentic commerce in an interview.\n- Open model usage is exploding, with many companies seeing massive cost improvements even with a partial shift to open models, prompting Anthropic and Microsoft to explore options for the long-term preservation of open models.",
+  "totalNewsletters": 3,
+  "newsletters": [
+    {
+      "from": "\"The Batch @ DeepLearning.AI\" <thebatch@deeplearning.ai>",
+      "subject": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+      "date": "2026-12-18T01:09:09.000Z",
+      "summary": "## The Batch @ DeepLearning.AI\n\n**Priority: MEDIUM**\n\n### Top Updates\n* OpenAI has released GPT-6.3 Astra, a new model that can process audio and video directly, and has a persistent mode that allows it to work on a task for hours or even days. This model is the first in the GPT-6.3 series and is available on ChatGPT's Plus, Pro, Business, Edu, and Enterprise plans, as well as Codex.\n* Alibaba has released Qwen4-35B-A3B, an open-weights model that can run on a well-equipped laptop and outperforms other open-weights models under 50 billion parameters on Artificial Analysis's Intelligence Index. The model uses a mixture-of-experts design and has a large lookup table that doesn't need to be stored in GPU memory.\n* Google has introduced Gemini 4 Live and Gemini 4 Live Translate, two new voice models that can start talking in under half a second and keep talking while working on harder requests in the background. Gemini 4 Live replaces Gemini 3.8 Live and Gemini 3.8 Live Extended Thinking, and Gemini 4 Live Translate replaces Gemini 3.5 Live Translate.\n* Researchers have developed MLExpert, a model that can build better machine learning models by fine-tuning on parts of its own traces. The model was trained on a dataset of machine learning problems and agentic traces, and was able to outperform other models on a test set.\n* The open weight movement is facing a precarious moment, with the introduction of the TRACE Act, which would require platforms to collect user registrations before downloading many leading AI models. The Open Intelligence Foundation has published an open letter opposing the TRACE Act, and many experts have signed it.\n\n### Notable Links\n* [GPT-6.3 Astra](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sP3qgz0W7Y8-PT6lZ3kqW69DXjM1DJxDpW1v4GCf8t2G2ZW63M2PF33f70DW5_cQL31L1n-1Vw-Hhm7DSZ_PW4Lrc2N7bF3w1W5dyvKz25mJZvW4vgDSv97L7l4W3q1Mhn6dB0ZNW2HXRn25c97HkN3xhbYNnPTQWW1FNSMq1_Jj7pW2jwcKS7XLSkdM3sJ91HchNkW12LSyK386VfWV2d2W36JV26mW2NdrNS38XMNhW6vbzWJ7gCWCmW3-gfs6883DsxN7dVdY0HZMyFW21gCyS36Ww6WW1Sz_ny82CnZ5W6xSltT4n_d_XW2jvYbx14TMBtW8kvFKd8Ym2CGW21JTXV3ns29-f5SXwQv04)\n* [Qwen4-35B-A3B](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sv3qgz0W7lCdLW6lZ3q5N3lc5xQw12Z-W4Wy2YR2xrSgwW7KhS0s8Dm_wyW2CD4BY3qwc3TW2SzFZC1w8JlFW1lm0G41K32lTW8ndDR_6K7Nj4W1tXLGQ5gC7LfW1_p3W02GyWJ7W8t8ypg1PqTlPW7nS8cW4JRtF2W3vVnzC7G-4xpVYWcDC4BcZstW8gXyQF2NJ1vCW5JcDXz2hTVpVN1XcSFkQvRcrW6y2YW76QB1bKW29rCFF26WXgqW874pQ_3Qg4XvW8BqJTg59nNVdW1nLDtP52jQrnN6cG4qNpXPY6W6Cpt5_3JDlV1N68lvWC_mwzZf7J2Vv804)\n* [Gemini 4 Live and Gemini 4 Live Translate](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7rC5nR3bW5BWr2F6lZ3p_N5GSzX8mwfSvV6wh4T75FjTRMgBWNlkTwzfN7JbJhPtkJp0W5NjLqr2dKbfbW3d3NWh7hp2VKW8PssVw5SwC6wMdFd7C8GV5rV8HLHv7Kv36TW7VCwB38Q3HcbW25tdsf1jnmBFN8c1FKJLN_zkW8tq8Pz7fjg5vW3LvWQl86T_BSW7cFt5J7QfYWmW6rL4XS1JFcpdN3hGs4MrqLcCW2rjdD030VqfNW73-7-G8DG8y0VtckR-1CJ-_KW8CSk178wTyYnW7rkMm88LY_8vW8qkPrM5CpZ9hW40M5x58JPH6nVN7PVy3dwZK3W2K4tj46pdtqtVzVZ547mSnqWW3lgm8k938MXzN8QBrvQXSpnkN1kBM8N9z1HnW55j-zs3QpRZdW9g7dJ-6nDR1rW1Lvh0b8LGc5KW1GXf_92q0lQ4f4RPqhg04)\n* [MLExpert](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sv3qgz0W7lCdLW6lZ3kJW5fbS8L2FFCCgW2sHklG6gJp6pMkXxQ99Tk-jW3d7CyH959Jd7W6Xd-Tq9036bpW331tFG1jTTHRV8Mrhy52xd48N8lJXs2zM3CJW24CsR35CnC9VW2grNDG3FBgfSV9zvVM76PGpBW3ns71N3LCv9HW8tShv-7zD8JyN4XnmMFhnN9GVm619f90L0XxW6-7JS73-x7FkW3PPgWr3qLjwHW8CcV8x4jSKQcN4ysrMQ2bqtRN7f2ZsQswDxQW3T_DSp1NPvHVW3Bw7Qv8ZdDFtW86D42k7tj0CDW18tLtd9ffzRFf94yWfP04)",
+      "links": [
+        {
+          "text": "Subscribe",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sv3lYM-W7lCdLW6lZ3m3W3s5Gw12zrsn-W3Xbyc91CYnb8W5fBGJg6Myv_FW13RSYq4WDpLtW7WkVws1w2qbQW2h1qWw6JJ5Z5W3wD0rC1PsnWQW2Yhq536wlPQ3W5_Jw7r3MFt5PW1Y842K8yr00xW7x0mct5R07zNW7msl30642VfGW8WFpTF42TTcLW7x6R4-27Q-9LW2R_XW23RQbzLW6Ss0SN7lhfSgW8tJgr53HD_FcW2LPw9d9lL2D8W23CkBH6dXznJW1tLNlq668-b7W4rjHMR8BZ73sW3_ylPV31hFmrW4zLKGS6XvBNJW881G1F4G_tDKf4HSTP-04"
+        },
+        {
+          "text": "TRACE Act",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sP3qgz0W7Y8-PT6lZ3pxW8Rq-644N-_xyN8lLjRv2y7wSW2jW7Mz4yThy-W2ckRjq9dPgpHW5fS8_H4cWcK1W6pwZSD82w0fTW6R8Xtf6wSxzzW2XyM261k6mkmW90zJZr6s0KkVW42rQmV63K4-JW67mSsQ6yq5mQW18SDSg3pZb2DW2sRFly5MdsfnW28lLyb8Pfv62N8bDZfhvYS4WW6pb1_n4pCCTyW77mWjB5bq4YbW8b4J2h7FBtKTW37P_0W1pGbNJW2xwCQ-5khDvFW2PglwZ2sZZjdW1M_Xlt7q58-MW9jDQVt5GrbztW3wQvt95Q3C0QW2XftTq1ZVtJYW17-89J74n6jpf7XG2n804"
+        },
+        {
+          "text": "Open Intelligence Foundation published an open letter",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sv2-Z-MW7lCdLW6lZ3kXW953Jrx3Qv_N-W1WgR774njGXCW5M73vd24dQZmW42fkxd8Lb_MNW6ZpWn38PGR56Vw5tDD5q8w5-W5K2HT04Gpc5JVcklgB2HsBJLW9cLsR83cWP68W462D2W2fBwcXW5zb_PT7hHrXmW8JHG_11ds3F5W9lch0S945MBfW8sCNYd58GfglW4yCpfB1V7XMbW4n7b8V96ZpFhVmM2Fy77VFzQW4vMppB5mFkB0W5dx-3p7MRcdXW5Lwwl51Gj25sW7VSz9S4kV9KjW6tBKpt3919KBN3QykR9jJMVGW8DlwsQ81m2QWf7ZQhyT04"
+        },
+        {
+          "text": "DEEPLEARNING.AI",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sb3qgz0W6N1vHY6lZ3pTW85KwQ_4-V_xhW6XCmly7qBc_XW1bDBxb8mBFpJW6RmSFx64LLD7N4p8DVqF1f-yW2pQvJr3kN98BVwFKnq6LJbmJN60bv1Bgmm73W2bSR0X1zqMrnW1N1Q9Q5FYFYSW79ycfJ2WHtbtW7tk_b03Vfm9rW4JVhh17sbbY8W5jXFt77Fp61tW6wtVl57slm9SW3CTJDt5rCgFqW2S92jN91mfJQW6_CpGC3rxFfrW539W6088cjRfN3_DYl7_2PMJW3ynsPR41xh9wW1tbCcj5LVGKzf479j-004"
+        },
+        {
+          "text": "Enroll for free",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sb3qgz0W6N1vHY6lZ3mpN4h9VpjFkC-qW4R2ynB4dhVSbW5H5WLm63zMtTW34WwXc141ZPJW14Hwd0361SWKW6pHVWk2CD77sW8Zgy1L1FHYqqW7lpbQ-1mTvpdVlftHg17QM-tW6YWpcq74BYwbW12qs4V3zkD5qW23rG127cNgs6W4w2Zgv82-QMZW5Jj8GY85-HJ6W6-rmVS5jpmFfW3_RW9Z5DrjQ4N8ffrn87rxCTN61syJL-tbMQW2DMgw97kM61MW461SrX4sRDCGVRp3D78RNWS9W3hZJFs8SjW5Pf7SXdyP04"
+        },
+        {
+          "text": "GPT-6.3 Astra",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sP3qgz0W7Y8-PT6lZ3kqW69DXjM1DJxDpW1v4GCf8t2G2ZW63M2PF33f70DW5_cQL31L1n-1Vw-Hhm7DSZ_PW4Lrc2N7bF3w1W5dyvKz25mJZvW4vgDSv97L7l4W3q1Mhn6dB0ZNW2HXRn25c97HkN3xhbYNnPTQWW1FNSMq1_Jj7pW2jwcKS7XLSkdM3sJ91HchNkW12LSyK386VfWV2d2W36JV26mW2NdrNS38XMNhW6vbzWJ7gCWCmW3-gfs6883DsxN7dVdY0HZMyFW21gCyS36Ww6WW1Sz_ny82CnZ5W6xSltT4n_d_XW2jvYbx14TMBtW8kvFKd8Ym2CGW21JTXV3ns29-f5SXwQv04"
+        },
+        {
+          "text": "Intelligence Index",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7tn3qgz0W95jsWP6lZ3pxW9gCCJf8Ghw1rVCwDPt2n544BW1HgxmL5pgsyfW5ZKN5B5_wC7MN3427zT7BHdlW7hYngp29zNssW2-Np0n7JswhnW6hfvTT3zkYpqW5L0sL78TN6hjVrnf242FHSmSW6xxfS55KvL_wN3hPcW1z4YkFW6p3hKG7lpXq3W4Y79qt2Cgl7mW6mdKrM7bm0CKW94rKSm4vxRs-W685dN57P2s8bVS5Spt4PrSfGW7NgPvG8kW9QNN1-rQCsZKf6gW34dkMW4b--tGVvwbq56-XhPsW60YQm15VX49tW2HPqZk95_T2yW7nBRn46fR7jlN46mcSsHxL1HTlbvV53VRKcW3rKdmc4-N5w_V9hpQ31M-RCnW2zLgc630D507f8X8mNz04"
+        },
+        {
+          "text": "Intelligence Index",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7tn3qgz0W95jsWP6lZ3kzW8DMRs21MgvQ4W5pzcxx23mXXFW4CKM6x4Z7pvsW6-yYgT72sSFwW5VxDf95w7nM6W1v3MnY5hyx9ZW7qjdsg8hdPgsW2BzGks3RfMNzW56qdV41hc8TfW2D0rg04zVYgqN8gkqCPhB7YHW7dWK7Y8Xmfc6W9ckFGs1dgrlXW2tj26P93qT2pW9fq7ZR8LHNp-N2sn8_wN1LMCW1-tvPJ41K_SQW8kyWc_6mvD5MV-pcJ47WKZd9W6tJC8f2xR5fcW4J31pW7yYdFmW6h53CH7R1qTVW1FLQN71YSV2TW3ktWvb3xbnqXW6s_f4M20Mv10W8lLzHV52JKBrW2tNrn64yDDcsW5lW3_f7lXMv5W92zJk65K5BnWW3Q_5kh7CPmhGcvQf604"
+        },
+        {
+          "text": "Vals Index",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sP3qgz0W7Y8-PT6lZ3mxW5ZHL_05HmNFwW7tNnnn5mrJYVW1GtcQ583KYRhW97gjWS7gWb6-N213kGY7t4tYW30l90K7s7DfzN6hNV-s716p8W4k_3hq8trY-gW7lJ8mp7rpsk0W4pnvss60wB26W1JPZ483vpq-wW7khqRs8k7WmlW8wnxff2XyB3kW3Kvt5B7dzvWxW6NQkbV4_qxjLW4FKjyC8dKSpHW2Qcwh52m4bT6W3XvZbp4QZGFYW3Q3V9w8tfcLyW2bLm3_6K-lNhN5ZGGLKpXm9JVNrDPh4n3cvbW2WBdgQ37gXfnW5z3MBV31GtMLW5h10Th3WT-KYV5hfFw194yvmdhBwH404"
+        },
+        {
+          "text": "system card",
+          "url": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBvjbW5fF23r3Gvj1RW5_BCzp5YHznhN6TZ7sP3qgz0W7Y8-PT6lZ3mrVxd3CQ6lMMN0W3v2B4_852P51W25Vnf_95bmQmW8GnXWL7RsnTrW65PRxg3HMKJZMX8qVGvWr0gVHrzZW5GNT3DW3VLMgc7GWXpgW23ZZX12Y4TzTVxx9ZZ4blJhyVgz4Ln9lN49VW2s8RW71JMv64W6TQ_T63G2yw8N594vphnr4bxW5BMgGC3nprt3W6JsFkx7_knGFW7gKV252VfyjXW3CC_Cc4VfX3WW1jV0rT6HB173W5PYxFN5F8DxKW5SYb-S5Jyt6dW1kPldf72GX1PW8rCcFK4dV1TrW9h9Lwy1KVcP4W1jn4q86dPrSTW7pGvH65fx4X7f8fWm1g04"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action       \n\nThe open weight movement faces a precarious moment. We should speak up to protect it. ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏  ͏ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­  \n\n[View in browser](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VVNtSd5hBv"
+    },
+    {
+      "from": "\"The Palindrome\" <thepalindrome@substack.com>",
+      "subject": "The Anatomy of AI Agents - Video Version",
+      "date": "2026-12-18T10:26:05.000Z",
+      "summary": "## The Palindrome\n\n**Priority: MEDIUM**\n\n### Top Updates\n- Tivadar Danka from The Palindrome has released a video version of \"The Anatomy of AI Agents,\" which unpacks the concept of \"agent = model + harness\" and provides a technical deep dive into AI agents, marking the direction for future content on the platform.\n- The video is available to watch now and is approximately 10 minutes long, offering insights into the anatomy of AI agents and their significance in the field of artificial intelligence.\n- The Palindrome is running a 50%-off-forever campaign for annual paid subscriptions, which is available until December 31st, providing an opportunity for readers to access exclusive content and support the platform.\n- The campaign is a one-time offer, and subscribers can lock in the price to access all the mind-blowing things Tivadar Danka is planning for the next year.\n\n### Notable Links\n- The Anatomy of AI Agents - Video Version\n- Tivadar Danka's profile\n- The Palindrome subscription page\n- Get 50% Off Forever campaign page",
+      "links": [
+        {
+          "text": "Subscribe here",
+          "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly90aGVwYWxpbmRyb21lLm9yZy9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249ZW1haWwtc3Vic2NyaWJlJnI9NDlieTM0Jm5leHQ9aHR0cHMlM0ElMkYlMkZ0aGVwYWxpbmRyb21lLm9yZyUyRnAlMkZ0aGUtYW5hdG9teS1vZi1haS1hZ2VudHMtdmlkZW8tdmVyc2lvbiIsInAiOjIyOTg0Nzg1OCwicyI6MTE3NjUwMSwiZiI6dHJ1ZSwidSI6MjU3NTM4NjQwLCJpYXQiOjE3OTc1ODk1OTAsImV4cCI6MjExMzE2NTU5MCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.9wQ1wFBJXMfK9NPeNhmbnNEsyHPKcuGjNBN9gs1Fnh4?"
+        },
+        {
+          "text": "Watch now",
+          "url": "https://substack.com/app-link/post?publication_id=1176501&post_id=229847858&play_audio=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyOTg0Nzg1OCwiaWF0IjoxNzk3NTg5NTkwLCJleHAiOjE4MDAxODE1OTAsImlzcyI6InB1Yi0xMTc2NTAxIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.g4gUrG-zTT73EDvzsw8PVGeX_3m6efprKyxjx6N0mRI"
+        },
+        {
+          "text": "The Anatomy of AI Agents - Video Version",
+          "url": "https://substack.com/app-link/post?publication_id=1176501&post_id=229847858&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyOTg0Nzg1OCwiaWF0IjoxNzk3NTg5NTkwLCJleHAiOjE4MDAxODE1OTAsImlzcyI6InB1Yi0xMTc2NTAxIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.g4gUrG-zTT73EDvzsw8PVGeX_3m6efprKyxjx6N0mRI"
+        },
+        {
+          "text": "Tivadar Danka",
+          "url": "https://substack.com/@tivadardanka"
+        },
+        {
+          "text": "READ IN APP",
+          "url": "https://open.substack.com/pub/thepalindrome/p/the-anatomy-of-ai-agents-video-version?redirect=app-store-no-desktop&inbox=true"
+        },
+        {
+          "text": "The Anatomy of AI Agents",
+          "url": "https://substack.com/redirect/936aa7b3-30dd-4463-9313-fb7bd529f4ba?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Get 50% Off Forever",
+          "url": "https://substack.com/redirect/907270a1-ab7a-4f8d-ab84-ceb578d0c7d4?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Like",
+          "url": "https://substack.com/app-link/post?publication_id=1176501&post_id=229847858&isFreemail=true&submitLike=true&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyOTg0Nzg1OCwicmVhY3Rpb24iOiLinaQiLCJpYXQiOjE3OTc1ODk1OTAsImV4cCI6MTgwMDE4MTU5MCwiaXNzIjoicHViLTExNzY1MDEiLCJzdWIiOiJyZWFjdGlvbiJ9.1sA2Cu0kCDevhKJnjPQhIgO7n7vJrjKbj0gvG1vAtCc&r=49by34"
+        },
+        {
+          "text": "Comment",
+          "url": "https://substack.com/app-link/post?publication_id=1176501&post_id=229847858&isFreemail=true&comments=true&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyOTg0Nzg1OCwiaWF0IjoxNzk3NTg5NTkwLCJleHAiOjE4MDAxODE1OTAsImlzcyI6InB1Yi0xMTc2NTAxIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.g4gUrG-zTT73EDvzsw8PVGeX_3m6efprKyxjx6N0mRI&r=49by34&action=post-comment"
+        },
+        {
+          "text": "Restack",
+          "url": "https://open.substack.com/pub/thepalindrome/p/the-anatomy-of-ai-agents-video-version?action=restack-comment&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIyOTg0Nzg1OCwiaWF0IjoxNzk3NTg5NTkwLCJleHAiOjE4MDAxODE1OTAsImlzcyI6InB1Yi0xMTc2NTAxIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.g4gUrG-zTT73EDvzsw8PVGeX_3m6efprKyxjx6N0mRI"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "The Anatomy of AI Agents - Video Version![](https://eotrx.substackcdn.com/o/fcf4e911efe05846/p.gif?token=eyJtIjoiPDIwMjYxMjE4MTAyNjA1LjMuMGIzMDY3OWIwNzQyZjAzMkBtZy1kMC5zdWJzdGFjay5jb20-IiwidSI6MjU3NTM4NjQwLCJyIjoic2F1cmFiaGphbGVuZHJhQGdtYWlsLmNvbSIsImQiOiJtZy1kMC5zdWJzdGFjay5jb20iLCJwIjoyMjk4NDc4NTgsInQiOiJwb2RjYXN0IiwiYSI6ImV2ZXJ5b25lIiwicyI6MTE3NjUwMSwiYyI6InBvc3QiLCJmIjp0cnVlLCJ6IjoiIiwicG9zaXRpb24iOiJ0b3AiLCJpYXQiOjE3OTc1ODk1OTAsImV4cCI6MTgwMDE4MTU5MCwiaXNzIjoicHViLTAiLCJzdWIiOiJlbyJ9.yHrCzmi06YMhuqqxZX5S5DyU_nUdELDH_KhUIe4P8Ls)\n\nWatch now (10 mins) | Unpacking “agent = model + harness”\n\n͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏ "
+    },
+    {
+      "from": "\"TLDR\" <dan@tldrnewsletter.com>",
+      "subject": "Nvidia rev share 💰, NYC vs Amazon 🚚, reinventing SWEs 🧑‍💻",
+      "date": "2026-12-18T12:06:18.000Z",
+      "summary": "## TLDR Newsletter\n**Priority: MEDIUM**\n\n### Top Updates\n* Nvidia proposes a new revenue-sharing business model for its Vera Rubin 200 chips, where it retains ownership of data-center servers deployed outside the US and shares revenue with cloud providers in exchange for multi-year commitments.\n* The New York City Council passes a bill requiring companies contracted to Amazon to adhere to new requirements for safety and independence, which Amazon claims will drive up prices and put small businesses and jobs at risk.\n* Google Cloud's Gemini agent is a universal agent for chat, multi-step work, and code, allowing users to run tasks across various platforms and share no-code team skills with verified identities.\n* Moderna and Merck's experimental personalized cancer vaccine shows promising results in a mid-stage trial for bladder cancer, signaling that mRNA-based vaccines can be effective for cancers beyond melanoma.\n* Anthropic's Claude Conjectures is an open catalog of several hundred candidate discoveries based on publicly available genomics data, with a grant program providing up to $100 million in funding for scientists to pursue these conjectures.\n* The concept of \"liquid software\" is introduced, where AI makes writing and rewriting code nearly free, and a liquid operating system would have a minimal solid kernel with everything above it synthesized and self-healed on the fly.\n* Anthropic and Microsoft are teaming up to stop capable open models, with Anthropic starting a grant program to pursue conjectures and Microsoft advocating for regulations to make it harder to access open models.\n* Open model usage is exploding, with many companies seeing massive cost improvements even with a partial shift to open models, and Anthropic and Microsoft are exploring options to ensure the long-term preservation of open models.\n* Google Search now requires a login after 30 results, breaking more tools and affecting SEO tracking, and Amazon CEO Andy Jassy discusses AI investment and agentic commerce in an interview.\n\n### Notable Links\n* [Gemini agent launch blog](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)\n* [Claude Conjectures](https://www.anthropic.com/conjectures)\n* [Nvidia proposes new revenue-sharing terms to cloud providers](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers)\n* [NYC Council passes law that changes how Amazon delivers packages](https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80)\n* [Moderna and Merck's cancer vaccine shows promising results](https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html)",
+      "links": [],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "TLDR\n\nNvidia is now seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under a new business ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n  \n\n[Sign Up](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fsignup%3Futm_source=tldr/1/010001a2890bc100-177c9ddb-febd-43ff-a156-4aad0f81be91-000000/WtXcSxuEYm33x6bp4FM5wSmrYCAFIpclt3agZuBuqr0=452) |[Advertise](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fadvertise%2F%3Futm_source=tldr%26utm_medium=newsletter%26utm_campaign=advertisetopnav/1/010001a2890bc100-177c9ddb-febd-43ff-a156-4aad0f81be91-000000/cBQxjQkx4dMHdZqK_hXIrz17nZLZFgILEDnDI3eXByI=452)|[View Online](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fa.tldrnewsletter.com%2Fweb-version%3Fep=1%26lc=d3324c64-5f8e-11f0-b1c3-7f12249efa1c%26p=3bfeaf9a-faba-11f1-99d0-ad77f77711d4%26pt=campaign%26t=1797595578%26s=3401ec51def86d16aab2cf55f66c1a"
+    }
+  ],
+  "tldr": [
+    "OpenAI releases GPT-6.3 Astra for multimedia.",
+    "Nvidia proposes new revenue-sharing business model.",
+    "Anthropic introduces Claude Conjectures for genomics.",
+    "Google unveils fast Gemini 4 Live voice models.",
+    "Moderna's cancer vaccine shows promising results"
+  ],
+  "researchFindings": {
+    "additionalContext": [
+      {
+        "topic": "OpenAI",
+        "context": "OpenAI develops AI models and products, including ChatGPT and Codex, and remains a major force in the AI/ML industry. Its recent push is toward models that can handle professional work and coding, as well as AI that takes actions on users’ devices—not just answers questions. The company announced GPT‑6.3 Astra on December 11 as its latest flagship model, and Skydive on December 14, a feature that lets ChatGPT see and operate a Mac in real time. OpenAI also reported that enterprise AI use more than doubled in 2026, reflecting a broader shift toward AI agents in business. [1][2]\n\nThese launches support the newsletter’s “bouncing back” framing, but the picture is mixed: coverage says GPT‑6.3 Astra followed a lukewarm reception for its predecessor and could help revive growth, while Reuters reported on December 16 that some banks were resisting OpenAI’s request for additional credit amid greater investor caution toward AI. The developments matter because OpenAI is competing to turn frontier models into practical, revenue-generating products, while its financial outlook and ability to sustain investment remain under scrutiny. [8][10][14]",
+        "source": "OpenAI Newsroom; CNBC; Reuters; News & Observer"
+      },
+      {
+        "topic": "Qwen4",
+        "context": "Qwen4 is Alibaba’s latest Tongyi Qianwen model family. Its flagship, Qwen4-Max, launched in November 2026; Alibaba describes it as a model for work, creativity, and discovery, with native vision and a one-million-token context window. The more relevant release for the newsletter’s “going local” reference is Qwen4-35B-A3B, an open-weight model released in December under the Apache 2.0 license. It uses a mixture-of-experts design, with 35 billion total parameters and about 3 billion active per token.[10][13][4]\n\nQwen4-35B-A3B is available through Hugging Face and ModelScope, and integrations such as Ollama support running it locally. That matters because local deployment can give developers more control over data, costs, and customization than relying solely on hosted APIs, though practical hardware requirements still apply. The release strengthens Alibaba’s position in the open-model ecosystem and gives developers another option alongside proprietary cloud models; claims about performance or broad industry effects should be treated cautiously without independent benchmark comparisons.[2][5][11]",
+        "source": "Alibaba Cloud; Qwen team; Hugging Face"
+      },
+      {
+        "topic": "Google Gemini",
+        "context": "Gemini is Google’s family of AI models and the assistant built around them. The newsletter’s “live model” likely refers to Gemini Live: on December 16, Google announced Gemini Live 1, a production real-time audio-and-video conversation model, and Gemini Live Duplex 1, which can see, listen, and speak simultaneously. Google’s API release notes list Gemini Live 1 as generally available.[1][15]\n\nThe development matters because Google is pushing Gemini beyond text chat toward responsive, multimodal assistance. On December 14, Google also announced Gemini Live features that can handle multi-step tasks across apps during and after a conversation, with a global Android and iOS rollout; this points toward assistants that can act, not just answer. The rapid releases intensify competition in real-time voice and agentic AI, though the announcements describe Google’s capabilities and do not independently establish comparative performance or adoption.[2][4]",
+        "source": "Google AI Blog and Gemini API release notes"
+      },
+      {
+        "topic": "Recursive self-improvement (RSI)",
+        "context": "In the AI/ML context, RSI means recursive self-improvement: AI systems helping develop or improve successor models, potentially with less human involvement. It matters because this feedback loop could accelerate AI research and capability gains, while raising concerns about oversight, security, and the pace of change. Current reporting stresses that fully autonomous RSI has not been demonstrated; forecasts that it could become widespread soon are predictions, not established outcomes.[2][4][15]\n\nRecent coverage describes AI labs using AI in parts of model development and reports rising policy debate. Anthropic reportedly said that AI contributed to 26% of its development work on new models in August; lawmakers in the United States have proposed reporting requirements and safety measures, while California’s governor issued an order advancing caps and emergency-shutoff measures for RSI.[1][8][11] The industry impact is therefore two-sided: AI-assisted development may speed research, but the possibility of stronger self-improvement loops is prompting calls for transparency and safeguards.[3][12]",
+        "source": "BBC News; California Governor’s Office; Agence France-Presse"
+      },
+      {
+        "topic": "Nvidia",
+        "context": "Nvidia’s latest AI news is a proposed cloud-partner business model tied to its Vera Rubin 200 systems. Under terms reported by Bloomberg on December 17, Nvidia would retain ownership of data-center servers deployed outside the United States and share revenue with cloud providers, in exchange for multi-year commitments to use the systems. The proposal is still being discussed, and details may change.[1]\n\nThe model matters because it would shift Nvidia beyond selling chips toward financing and operating parts of the AI-computing infrastructure supply chain. Retaining ownership could give Nvidia more control over where advanced systems are used and reduce diversion risks, while revenue sharing and long commitments could deepen cloud-provider ties. It may also increase Nvidia’s exposure to utilization and financing risks, and test cloud companies’ willingness to commit amid their own AI-chip efforts.[1][3][15]",
+        "source": "Bloomberg"
+      }
+    ],
+    "missingStories": [
+      {
+        "headline": "Mistral previews open-weight Mistral 5 Nano and Flash",
+        "summary": "Mistral announced preview versions of two open-weight models: Nano, with 95 billion total parameters and 7 billion active, and Flash, with 422 billion total and 24 billion active. The models were developed with NVIDIA’s Nemotron team.",
+        "whyItMatters": "The releases give practitioners new open-weight options spanning smaller-scale inference and larger, more capable deployments, while the collaboration highlights continued industry investment in jointly developed models.",
+        "source": "Mistral AI; reported by AI Daily and Rising Machines"
+      },
+      {
+        "headline": "Anthropic introduces Claude desktop dictation and live translation",
+        "summary": "Anthropic launched a Claude-powered desktop dictation tool that can enter text into almost any computer app, along with live spoken translation and expanded language support. The update brings voice features beyond the Claude chat interface.",
+        "whyItMatters": "Practitioners building voice-enabled workflows can assess a new assistant feature designed to work across desktop applications and support multilingual communication.",
+        "source": "Reuters, reported by The Hindu"
+      },
+      {
+        "headline": "Anthropic announces Claude Conjectures biology initiative",
+        "summary": "Anthropic unveiled Claude Conjectures, describing hundreds of AI-generated candidate findings in biology and offering up to $100 million in grants. The initiative connects model-generated scientific leads with funding for further investigation.",
+        "whyItMatters": "It signals a substantial push to apply AI to scientific discovery and may create opportunities to test how model-generated hypotheses translate into validated biological research.",
+        "source": "Anthropic; reported by Inscraper"
+      },
+      {
+        "headline": "Thinking Machines begins limited preview of real-time AI model",
+        "summary": "Thinking Machines launched a limited preview of its real-time AI model, months after first demonstrating it. The preview makes the system available to an initial set of users.",
+        "whyItMatters": "Real-time interaction is a key capability for conversational and multimodal applications; the preview gives practitioners an early opportunity to evaluate latency-sensitive model experiences.",
+        "source": "Thinking Machines; reported by Granata Labs"
+      },
+      {
+        "headline": "Perplexity launches coding agent for engineering work",
+        "summary": "Perplexity introduced Perplexity for Engineering, a coding agent designed to work across local, remote, and cloud development environments. The launch broadens the company's products into software development workflows.",
+        "whyItMatters": "Teams evaluating coding assistants can compare an agent designed to operate across multiple development environments rather than only within a single editor or workspace.",
+        "source": "SiliconANGLE, reported by TryAITools"
+      }
+    ],
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "company",
+        "context": "Mentioned as bouncing back in the AI industry"
+      },
+      {
+        "name": "Qwen4",
+        "type": "product",
+        "context": "Mentioned as going local, possibly referring to a new AI model or technology"
+      },
+      {
+        "name": "Gemini",
+        "type": "product",
+        "context": "Mentioned as having a live model, possibly referring to a new AI chatbot or virtual assistant"
+      },
+      {
+        "name": "RSI",
+        "type": "technology",
+        "context": "Mentioned as being in action, possibly referring to a new AI-powered technology or system"
+      },
+      {
+        "name": "Nvidia",
+        "type": "company",
+        "context": "Mentioned as seeking commitments from cloud computing companies to use its latest Vera Rubin 200 chips"
+      },
+      {
+        "name": "Vera Rubin 200",
+        "type": "product",
+        "context": "Mentioned as Nvidia's latest chip, possibly used for AI computing"
+      },
+      {
+        "name": "AI Agents",
+        "type": "technology",
+        "context": "Mentioned as the subject of a video version, possibly referring to autonomous AI systems"
+      },
+      {
+        "name": "DeepLearning.AI",
+        "type": "company",
+        "context": "Mentioned as the sender of a newsletter, possibly referring to a company or organization focused on AI research and education"
+      },
+      {
+        "name": "The Palindrome",
+        "type": "company",
+        "context": "Mentioned as the sender of a newsletter, possibly referring to a company or organization focused on AI research and education"
+      },
+      {
+        "name": "Amazon",
+        "type": "company",
+        "context": "Mentioned in comparison to NYC, possibly referring to a competition or comparison between the two in the AI industry"
+      }
+    ]
+  },
+  "edition": "evening",
+  "savedAt": "2026-12-18T12:30:42.410Z",
+  "dateString": "2026-12-18"
+}
