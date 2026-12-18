@@ -143,6 +143,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[palantir]] — data-analytics + AI-defense platform; CEO Alex Karp critiques "tokenmaxxing" token-priced AI as national-security issue; NVIDIA-partnered model-agnostic own-your-weights product (Jul 2026)
 - [[parlance-labs]] — Hamel Husain's engineer-led AI-evals consultancy; publishes free open-source [[evals-skills]] bundle (w/ Shreya Shankar) + Maven *AI Evals for Engineers & PMs* course (5,000+ taught) + hamel.dev evals-FAQ + Oct 6 2026 free *Cracking the AI Evals Interview* lesson *(stale)*
 - [[periodic-labs]] — "Synthesis superintelligence" AI-for-science startup co-led by Liam Fedus + Ekin Dogus Cubuk; automated materials discovery via simulations + high-throughput experiments + ML; targets room-temperature superconductors, new magnets, more efficient computing materials (Oct 2026)
+- [[physical-intelligence]] — robotics-AI company building foundation models that control physical robots; Dec 2026 raised more than $1.5B at ~$20.6B valuation while unveiling its π1 (pi1) robot model
 - [[perplexity]] — AI search; Comet browser; AI Browser w/ shopping + virtual try-on
 - [[physical-superintelligence]] — AI science startup that proved the Aaronson-Ambainis conjecture using a non-public Anthropic model (Nov 10 2026)
 - [[psiquantum]] — US photonic quantum-computing company adapting silicon-photonics platform to AI datacenter networking via Optical Circuit Switching; 8×8 OCS prototype 1.2 dB insertion loss + 40 dB crosstalk + <3 ms reconfiguration (Oct 30 2026)
@@ -618,10 +619,12 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[muse-ember]] — Meta Superintelligence Labs' Nov 9 2026 smallest + most cost-efficient Muse-family model; `muse-ember-1.0` on Model API + Muse Code; matches Claude Haiku 5.5 reasoning score at ~1/3 cost; $0.10/$0.50 per M input/output
 - [[muse-glimmer]] — Meta's open-source 30B model optimized for "always-on" agents; fourth Muse-family product-line (Aug 2026)
 - [[muse-image]] — Meta's first proprietary AI image-generation model; Muse family replaces Llama era; Muse Spark agentic integration; #2 Image Arena at launch (Jul 2026)
+- [[muse-image-2]] — Meta's Dec 16 2026 generational successor to Muse Image; new image-creation and editing model twin-launched with Muse Video 2
 - [[muse-spark]] — Meta's multimodal reasoning model; marks open-weights pivot; now agentic-orchestration substrate for Muse Image (Apr → Jul 2026)
 - [[muse-spark-1-3]] — Meta's Sep 2026 flagship — matches [[gpt-5-6]] Sol on coding+agentic, #3 world on AAII, "almost too cheap to meter" pricing, canonicalizes Meta Superintelligence as newest Frontier Lab
 - [[muse-spark-open]] — Meta MSL's Oct 15 2026 open-weight natively-multimodal MoE — 816B total / 42B active, 1M context, text+images+video+audio input; strongest American-made open-weight model; narrows US-Chinese gap "roughly by half"
 - [[muse-video]] — Meta's first generative video model with native synchronized audio; text/image/existing-footage → short clips; closed beta (Aug 2026)
+- [[muse-video-2]] — Meta's Dec 16 2026 generational successor to Muse Video; up to 30-second clips with synchronized audio + editing + extending + motion/style/sound control; Meta Model API at $0.08/second of output
 - [[muse-wonder]] — Meta's Oct 2026 frontier model from Meta Superintelligence Labs; multimodal 1M+ context, agentic coding + long-horizon workflows; $4/M input + $20/M output; AII v4.3 score 52 at max reasoning
 - [[muse-wonder-full]] — Meta's Oct 2026 higher-capability variant of Muse Wonder; exclusive to Muse Code subscribers (Power + new Maximum Usage plans; 80x Everyday Usage limit); AII v4.3 score 56 at max reasoning; Personal Superintelligence Index 59.1 ahead of GPT-6 Astra + Claude Opus 5.5
 - [[meta-muse-agent]] — Meta's Sep 2026 always-on personal AI agent with its own cloud browser; text-message-style UI + Gmail/Spotify/OpenTable integration + booking/emails/shopping; muse.ai + iOS/Android/WhatsApp/AI-glasses quintuple-surface
