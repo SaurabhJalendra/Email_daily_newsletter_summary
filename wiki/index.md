@@ -610,6 +610,8 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[ministral-3]] — Mistral dense small-model line (3B/8B) for on-device inference *(stale)*
 - [[mistral-3]] — Mistral's open-weight lineup; flagship Large 3 (41B active / 675B total MoE) *(stale)*
 - [[mistral-agentic-search]] — Mistral's five-op agentic search framework (search + open + navigate + read + grep); FinanceBench correctness 26.7% → 86% + reduced tail latency (Aug 2026)
+- [[mistral-5-flash]] — Mistral's Dec 17 2026 open-weight preview MoE (422B total / 24B active); 40.4 AA Intelligence Index (~= DeepSeek V4.1 Flash's 40.6); jointly pretrained with NVIDIA via Nemotron Coalition
+- [[mistral-5-nano]] — Mistral's Dec 17 2026 open-weight preview MoE (95.2B total / 6.7B active), 1M context, text + image input; runs on a single NVIDIA H100 or H200; jointly pretrained with NVIDIA via Nemotron Coalition
 - [[mistral-large-4]] — Mistral's "Le Chonk" trillion-parameter natively multimodal MoE flagship (~49B active); API-available at launch; trained on 4,000 Nvidia Grace Blackwell GPUs; GLM 5.3 parity (Oct 2026)
 - [[mistral-ocr-3]] — Mistral's OCR model; ~97% accuracy, strong on European documents *(stale)*
 - [[mistral-ocr-4]] — Mistral's OCR successor — bounding boxes + confidence scores + 170 languages + single-container deployment; built specifically for RAG pipelines (Jun 2026)
@@ -620,6 +622,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[muse-glimmer]] — Meta's open-source 30B model optimized for "always-on" agents; fourth Muse-family product-line (Aug 2026)
 - [[muse-image]] — Meta's first proprietary AI image-generation model; Muse family replaces Llama era; Muse Spark agentic integration; #2 Image Arena at launch (Jul 2026)
 - [[muse-image-2]] — Meta's Dec 16 2026 generational successor to Muse Image; new image-creation and editing model twin-launched with Muse Video 2
+- [[muse-realtime-voice]] — Meta's Dec 2026 speech-to-speech foundation model for building voice agents; keeps conversation flowing while a Muse text model or developer's own agent handles work in the background
 - [[muse-spark]] — Meta's multimodal reasoning model; marks open-weights pivot; now agentic-orchestration substrate for Muse Image (Apr → Jul 2026)
 - [[muse-spark-1-3]] — Meta's Sep 2026 flagship — matches [[gpt-5-6]] Sol on coding+agentic, #3 world on AAII, "almost too cheap to meter" pricing, canonicalizes Meta Superintelligence as newest Frontier Lab
 - [[muse-spark-open]] — Meta MSL's Oct 15 2026 open-weight natively-multimodal MoE — 816B total / 42B active, 1M context, text+images+video+audio input; strongest American-made open-weight model; narrows US-Chinese gap "roughly by half"
