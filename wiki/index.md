@@ -145,6 +145,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[periodic-labs]] — "Synthesis superintelligence" AI-for-science startup co-led by Liam Fedus + Ekin Dogus Cubuk; automated materials discovery via simulations + high-throughput experiments + ML; targets room-temperature superconductors, new magnets, more efficient computing materials (Oct 2026)
 - [[physical-intelligence]] — robotics-AI company building foundation models that control physical robots; Dec 2026 raised more than $1.5B at ~$20.6B valuation while unveiling its π1 (pi1) robot model
 - [[perplexity]] — AI search; Comet browser; AI Browser w/ shopping + virtual try-on
+- [[prime-intellect]] — decentralized AI training infrastructure company; $130M Series A Jul 2026; releases INTELLECT model line; Dec 20 2026 ships INTELLECT-4 (284B total / 13B active sparse model)
 - [[physical-superintelligence]] — AI science startup that proved the Aaronson-Ambainis conjecture using a non-public Anthropic model (Nov 10 2026)
 - [[psiquantum]] — US photonic quantum-computing company adapting silicon-photonics platform to AI datacenter networking via Optical Circuit Switching; 8×8 OCS prototype 1.2 dB insertion loss + 40 dB crosstalk + <3 ms reconfiguration (Oct 30 2026)
 - [[pinecone]] — vector-DB + retrieval-infrastructure company; Aug 2026 Nexus retrieval layer beats frontier-model agents on enterprise-knowledge benchmark
@@ -500,6 +501,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[hydra-1-flash]] — Perplexity's Dec 2026 open-weight ~321B-parameter research model for coordinated multi-agent work; first substrate-defining open-weight model release from Perplexity Frontier Research
 - [[hy4-preview]] — Tencent Hunyuan's 770B-parameter open-source AI model (~49B active per token via sparse/modular activation); released Aug 28 2026 as preview, positioned as high-capacity alternative to Western frontier models
 - [[inkling]] — Thinking Machines Lab's first foundation model — 975B-A41B multimodal open-weight LLM (Apache 2.0) with 276B-A12B "Inkling-Small" sibling; 1M context; text/image/audio inputs; day-0 vLLM + NVIDIA GB300 NVL72 + Tinker support; hailed as "best American open model" (Jul 2026)
+- [[intellect-4]] — Prime Intellect's Dec 20 2026 open-weight 284B-parameter sparse model that activates 13B parameters per inference (~4.6% activation ratio); mid-tier sparse-large-model between Qwen4-35B-A3B and Kimi K3 cohorts
 - [[inkling-2-mini]] — Thinking Machines Lab's Nov 2026 laptop-scale 26B multimodal MoE sibling to Inkling 2 Small; 5.4B active-per-token via 12 looped middle layers; Apache 2.0; 1M context; 32GB unified-memory requirement; day-0 on Ollama; vendor benchmarks 79.2% SWE-Bench Verified / 82.7% MCP Atlas / 85.3% DeepSearchQA / 76.5% ScreenSpot Pro; integrations Claude Code, OpenCode, Hermes Agent, OpenClaw
 - [[inkling-2-small]] — Thinking Machines Lab's Nov 2026 594B mixture-of-experts successor to Inkling-Small; 1M context; day-0 on Ollama Cloud as `inkling-2-small:cloud` with ZDR; benchmarks 83.8% ScreenSpot Pro, 67.5% Finance Agent v2.1, 81.6% MMMU Pro; compatible with Claude Code, Hermes Agent, OpenClaw
 - [[ibm-bob]] — IBM's AI coding partner for enterprise teams coordinating planning + coding + testing + validation across the SDLC (Jul 2026)
@@ -575,6 +577,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[minimax-h3]] — MiniMax's Jul 2026 next-generation multimodal video model — native 30-second + consistent three-minute videos + interactive frame editing + up to 50 multimodal references
 - [[minimax-m3-1-flash]] — MiniMax's Oct 2026 Flash-tier model; ~3× faster + 70% cheaper vs predecessor + 1M-token context + text+image; Ollama day-0 free through Oct 22; open weights promised Oct 23
 - [[minimax-m4]] — MiniMax's Dec 3 2026 flagship natively multimodal MoE; 2.74T total / 66B active / 1M-token context; hosted-only pending safety eval; runs on domestic Chinese silicon incl. Huawei
+- [[model-specializer]] — Google Research's Dec 20 2026 experimental agent system that automates data checks, prompt optimization, and fine-tuning for domain experts adapting language models to specialized tasks
 - [[mojo]] — Modular's Python-superset AI/ML systems programming language; fully open-sourced under Apache 2.0 with LLVM exceptions (Aug 2026)
 - [[monzo-agent-chip]] — Monzo's in-house AI coding-agent ecosystem; Slack-triggered + MCP-gateway-controlled + sandboxed; ~10% of merged PRs + 1,800+ tasks/day (Oct 2026)
 - [[motif-3]] — Motif Technologies (South Korea) 314B/13.2B-active MoE MIT-licensed open-weight LLM; ~256K context; ~44 Artificial Analysis Intelligence Index; strongest open-weight MoE LLM outside US/China ecosystem; Dokpamo sovereign-AI program (Sep 2026)
@@ -621,6 +624,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[molmoweb-2]] — Ai2's Dec 2026 open family of visual web-agent models at 4B/9B/27B parameters, reportedly built on Qwen3.5; interprets webpages + performs web-based tasks; open alternative to proprietary browser-use agents
 - [[muse-ember]] — Meta Superintelligence Labs' Nov 9 2026 smallest + most cost-efficient Muse-family model; `muse-ember-1.0` on Model API + Muse Code; matches Claude Haiku 5.5 reasoning score at ~1/3 cost; $0.10/$0.50 per M input/output
 - [[muse-glimmer]] — Meta's open-source 30B model optimized for "always-on" agents; fourth Muse-family product-line (Aug 2026)
+- [[muse-glimmer-1-5]] — Meta's Dec 18 2026 generational successor to Muse Glimmer; 30B multimodal open-weight (text + images + up to 1M-token context) under Apache 2.0; day-0 on Ollama; 74.1 DeepSWE v1.1
 - [[muse-image]] — Meta's first proprietary AI image-generation model; Muse family replaces Llama era; Muse Spark agentic integration; #2 Image Arena at launch (Jul 2026)
 - [[muse-image-2]] — Meta's Dec 16 2026 generational successor to Muse Image; new image-creation and editing model twin-launched with Muse Video 2
 - [[muse-realtime-voice]] — Meta's Dec 2026 speech-to-speech foundation model for building voice agents; keeps conversation flowing while a Muse text model or developer's own agent handles work in the background
