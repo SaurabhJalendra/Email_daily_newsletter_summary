@@ -10,6 +10,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `src/weekly-digest-email.js` exports `buildWeeklyDigest()` and only sends when run directly.
 
 ### Added
+- **Weekly digests on the dashboard**: `/weekly` lists every `wiki/digests/<YYYY>-W<NN>.md` (newest first, dates, daily editions covered, lead stories) and names weeks the weekly job missed; `/weekly/<week>` shows one digest with its coverage block as a key-value table and each `##` section as a lettered panel (leading emoji dropped). `[[wiki-links]]` point at the wiki page on GitHub, or at another week on the site. The prebuild step (`scripts/copy-data.js`) now copies the digests and a slug map of the wiki; rendering happens at build time (`dashboard/lib/digests.js`, sanitised with DOMPurify). The daily page's crumb is now a `daily · weekly` switch, shared through `dashboard/components/Sheet.js`.
 - `scripts/preview-styles.js` -- renders daily email, weekly email and both PDF sources to `preview/` (git-ignored) without sending; `--pdf` also renders the PDFs, exit 1 if the daily email is >= 102 KB.
 
 ### Changed

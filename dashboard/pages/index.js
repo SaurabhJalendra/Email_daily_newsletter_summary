@@ -4,6 +4,7 @@ import Calendar from 'react-calendar';
 import 'react-calendar/dist/Calendar.css';
 import { format, parseISO } from 'date-fns';
 import { marked } from 'marked';
+import { Crumbs } from '../components/Sheet';
 
 // Chronological order within a day: morning, then evening, then legacy.
 const EDITION_ORDER = { morning: 0, evening: 1 };
@@ -109,7 +110,7 @@ export default function Home({ index, initialDay }) {
         {/* Header */}
         <header className="top">
           <div>
-            <div className="crumbs">newsletter digest / dashboard</div>
+            <Crumbs here="daily" />
             <h1>AI Newsletter Digest</h1>
             <p className="lede">Your daily AI &amp; tech updates, summarized</p>
           </div>

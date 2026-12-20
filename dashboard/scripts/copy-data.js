@@ -50,6 +50,29 @@ try {
     fs.writeFileSync(path.join(publicDir, file), out);
   }
   console.log(`✅ Wrote ${jsonFiles.length} stripped files to public/data/summaries (${(publicBytes / 1024 / 1024).toFixed(1)} MB)`);
+
+  // Weekly digests live in the wiki (wiki/digests/<YYYY>-W<NN>.md, written by the weekly job).
+  // Copy them next to the summaries, plus a slug -> folder map so [[wikilinks]] can point at the wiki page on GitHub.
+  const wikiDir = path.join(__dirname, '../../wiki');
+  const digestSrc = path.join(wikiDir, 'digests');
+  const digestDest = path.join(destDir, 'digests');
+  if (fs.existsSync(digestSrc)) {
+    fs.mkdirSync(digestDest, { recursive: true });
+    const digests = fs.readdirSync(digestSrc).filter((f) => /^\d{4}-W\d{2}\.md$/.test(f));
+    for (const f of digests) fs.copyFileSync(path.join(digestSrc, f), path.join(digestDest, f));
+    const wikiMap = {};
+    for (const folder of ['companies', 'products', 'topics', 'trends', 'digests']) {
+      const dir = path.join(wikiDir, folder);
+      if (!fs.existsSync(dir)) continue;
+      for (const f of fs.readdirSync(dir)) {
+        if (f.endsWith('.md')) wikiMap[f.slice(0, -3).toLowerCase()] = folder;
+      }
+    }
+    fs.writeFileSync(path.join(destDir, 'wiki-map.json'), JSON.stringify(wikiMap));
+    console.log(`✅ Copied ${digests.length} weekly digests and a map of ${Object.keys(wikiMap).length} wiki pages`);
+  } else {
+    console.warn('⚠️  wiki/digests not found; the weekly pages will be empty');
+  }
 } catch (error) {
   console.error('❌ Error copying data:', error.message);
   process.exit(1);
