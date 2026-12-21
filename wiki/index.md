@@ -252,6 +252,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[canva-ai-2]] — Canva's Apr 2026 AI-native creative environment; fully editable generated designs *(stale)*
 - [[career-ops]] — Open-source AI system by Santiago Fernández de Valderrama that automates end-to-end job search (~50K+ GitHub stars at launch, Jun 2026)
 - [[canva-design-model]] — Canva's in-house multimodal foundation model *(stale)*
+- [[cascade-3]] — NVIDIA Nemotron-Labs' Dec 2026 open-weight 30B-parameter mixture-of-experts coding model with 3B active parameters; designed for agentic coding and tool use
 - [[cellgemma]] — Google DeepMind's Dec 2026 open-weights cell-biology foundation model (Gemma 4 E4B base) predicting human cell response to drugs, immune signals, and CRISPR gene edits
 - [[chatgpt]] — OpenAI's assistant; Atlas browser, Company Knowledge, group chats, shopping, voice+text
 - [[chatgpt-atlas]] — OpenAI's Chromium-based AI browser; hidden-text hijack vulnerability *(stale)*
@@ -431,6 +432,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[glm-5-2]] — Zhipu AI's June 2026 minor-version successor to GLM-5; "the top Frontend Coding model in the world" per AINews + IndexShare for Speculative Decoding; released opportunistically into the Fable ban window (Jun 2026)
 - [[glm-5-3]] — Zhipu AI's Aug 2026 open-weight GLM successor to GLM-5.2; ~750B parameters (~⅓ of Kimi K3); beats K3 + Claude Fable 5 + GPT-5.6 Sol on many benchmarks per Interconnects (Nathan Lambert); staged safety-partner review; HF open weights ~2 weeks
 - [[glm-5-3-flash]] — Zhipu AI's Aug 26 2026 natively multimodal MoE flagship-tier open-weights model (320B total / 18B active); 1M context; MIT license day-0; ~$0.15/$0.50 per M tokens; identified as the anonymous [[ox-alpha]] after ~6 days of OpenRouter stealth-testing
+- [[glm-5-4]] — Zhipu AI's Dec 2026 GLM-5.4 model using a loop transformer that runs 28 shared layers twice to refine outputs; distributed through Amazon Bedrock managed API
 - [[glucofm]] — Google's Aug 2026 lightweight foundation model for glucose-pattern prediction and diabetes risk; trained on 109,066 hours of real glucose data from 477 people; outperforms existing glucose AI models by 4.1 points
 - [[glm-5-5]] — Zhipu AI's upcoming open-weight successor to GLM-5.2; targeted for August 2026 release; Hugging Face expected to host weights; extends monthly Chinese-frontier-lab release cadence (Jul 2026)
 - [[glm-ocr]] — Zhipu AI's open-source SOTA OCR model; #1 OmniDocBench, handwriting/tables/code layouts *(stale)*
@@ -608,6 +610,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[qwen-3-8-27b]] — Alibaba's Aug 2026 27B vision-language open-weights model under Apache 2.0; 262K native context + Gated DeltaNet + gated-attention hybrid + ~61.7 SWE-bench Pro + fits high-end consumer hardware; defaults to xhigh reasoning effort (Simon Willison *"defaults to wildly overthinking"* framing)
 - [[qwen-3-8-omni-flash]] — Alibaba's Sep-2026 omnimodal Qwen model — 1M-token context window + audio-visual performance reportedly close to Google's Gemini 3.8 Flash
 - [[raft]] — Botiverse's multi-agent collaboration platform (Raft 1.0); turns ChatGPT into coordinated teams of persistent specialized agents in shared workspaces; BYO-model + per-agent-seat billing (Jul 2026)
+- [[rattle]] — Anthropic's Rust-like, dependently-typed open-source language (github.com/anthropics/rattle) for end-to-end verification of general-purpose programs; targets low-level systems programming (Dec 2026)
 - [[realtime-bench]] — benchmark suite of 50 interactive game and web tasks evaluating frontier AI performance on low-latency real-time interactive problems; initial results show even best frontier models struggle (Nov 2026)
 - [[robostral-navigate]] — Mistral's Jul 2026 first robotics-tier model for factories/warehouses/industrial automation; cross-supplier hardware portability
 - [[minicpm5-2b]] — OpenBMB's Sep 2026 open-source 2B model; ranks first among open models under 4B on Artificial Analysis Intelligence Index
@@ -745,6 +748,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[sora-2]] — OpenAI's video model; physics, audio, monetization, Hollywood pushback *(stale)*
 - [[span-03]] — RespanAI's mid-Dec-2026 streaming-video model with unlimited memory that answers questions about live footage in real time at ~$0.20/hour (400× cheaper framing)
 - [[spatialclaw]] — NVIDIA's spatial reasoning model for coding and robotics tasks (Jun 2026)
+- [[sprout]] — Amazon's Dec 2026 personal-robotics project — household-chore robot with integrated grippers that currently rely on a nearby teleoperator; characterized by Bloomberg as "clumsy but charming"
 - [[step-5-preview]] — StepFun's Oct 2026 preview LLM; near-Opus-5 intelligence at 80% lower input / 89% lower output pricing; 1M context; ahead of Kimi K3 + GLM-5.3 on DeepSWE; distributed via OpenRouter + OpenCode + Kilo Code + Cline + omp + Hermes Agent
 - [[standardos]] — Standard Bots' AI robotics development platform (APIs + SDKs for third-party developers to build industrial-robotics applications on Standard Bots' pretrained models + edge-GPU inference stack, Oct 2026)
 - [[storybook-11]] — Storybook 11 beta — UI component-development workbench release adding official skills + headless CLI tools letting AI agents iterate autonomously in a smaller package with faster context delivery (Nov 2026)
