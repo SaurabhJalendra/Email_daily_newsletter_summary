@@ -105,6 +105,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[jetbrains]] — Czech developer-tools company (IDEs, TeamCity CI, AI Assistant, Junie, Mellum2); Aug 2026 unauthenticated RCE in TeamCity On-Premises actively exploited
 - [[jpmorgan-chase]] — investment bank; LLM Suite aggregates OpenAI + Anthropic; "fully AI-powered megabank" commitment; $18B/yr tech (Jun 2026)
 - [[kling-ai]] — Kuaishou spin-off Chinese AI video-generation company; $15B valuation Jul 2026 (~$2.8B round led by Alibaba + Tencent); short-form AI video focus
+- [[langchain]] — Agent-framework company behind LangChain + LangGraph + LangSmith; publisher of the 2027 State of Agent Engineering report naming security as the #1 production-deployment blocker (Dec 2026)
 - [[lila-sciences]] — AI-run science startup building a "lab as data center"; automated experiments 24/7 → 10T experimentally validated scientific tokens; CTO Andy Beam + CSO Rafa Gómez-Bombarelli (Jul 2026)
 - [[liquid-ai]] — MIT-spinout efficient-model lab; LFM2 family; LFM2-2.6B-Exp Dec 2025 *(stale)*
 - [[lockheed-martin]] — Prime US aerospace and defense contractor; mid-Dec-2026 partnership with OpenAI to expand ChatGPT Desktop company-wide and explore cybersecurity + advanced technology
@@ -275,6 +276,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[claude-academy]] — Anthropic's free-for-everyone AI-fluency school; 4D AI Fluency Framework + mindsets-over-prompting-tricks curriculum (Aug 2026)
 - [[claude-auto]] — Anthropic's Dec 2026 Claude Enterprise model router (beta) — picks Haiku/Sonnet/Opus + effort level from each chat's first message; first-party frontier-lab model router
 - [[clef]] — Cloudflare's Oct 2 2026 open-source Jev-API-compatible decision model family (Clef + Clef-flash) + companion RL fine-tuning platform; Apache 2.0 on Hugging Face, locally-runnable
+- [[claude-3d-builds]] — Anthropic's Dec 21 2026 beta tool that turns prompts and sketches into physics-tested, real-world 3D-printable designs; shipped with Claude 5.6
 - [[claude-code]] — Anthropic's CLI coding agent; plugins, Routines, Web variant; $1B ARR
 - [[claude-code-agent-view]] — Anthropic's unified dashboard for parallel Claude Code sessions (May 2026) *(stale)*
 - [[claude-code-security]] — Anthropic's security scanner inside Claude Code (Feb 2026) *(stale)*
@@ -314,6 +316,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[claude-opus-4-8]] — Anthropic's May 30 2026 flagship; 4× less unflagged-code-flaw rate; fast mode 2.5×/1/3 cost; 1M context; SWE-Bench Pro / Terminal-Bench 2.1 SOTA *(superseded by [[claude-opus-5]] Jul 2026)*
 - [[claude-opus-5]] — Anthropic's Jul 24 2026 Opus-tier flagship — near-frontier at half the price of Fable 5 ($5/$25, 1M context), effort setting + Fast mode + automatic safety fallbacks to lower-tier models; new default on Claude Max; AA-Briefcase +150 Elo over Fable 5 at -20% Cost per Task *(superseded by [[claude-opus-5-5]] Sep 2026)* *(stale)*
 - [[claude-opus-5-5]] — Anthropic's Sep 22 2026 Opus-tier launch; first model in the Claude 5.5 family; matches Fable 5.1 performance at $4/$20 pricing; 40% cheaper + 30% faster than Opus 5; 1M context / 128K output; Anthropic-attributed "best behavioral audit scores of any model the company has tested"
+- [[claude-opus-5-6]] — Anthropic's Dec 21 2026 Opus-tier release; flat API prices; improved agentic-coding + legal + healthcare + robotics benchmarks; shipped with Sonnet 5.6 + Claude 3D Builds + revised multi-agent Constitution; adds block on LLM-pretraining research use
 - [[claude-science]] — Anthropic's Jul 2026 science hub — unified research platform (paper review + databases + figure-making + computing jobs) with result-provenance-tracking (traces every result back to code and data) *(stale)*
 - [[claude-sheets]] — Anthropic's Nov 2026 workplace-productivity suite: Sheets + Whiteboards + Data new artifact types + interactive connectors embedding Adobe + Atlassian directly in Claude; shipped alongside Fable 5.2 + Mythos 5.2
 - [[claude-skills]] — Anthropic's reusable capabilities + Agent Skills *(stale)*
@@ -321,6 +324,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[claude-sonnet-4-6]] — Anthropic's Feb 2026 mid-tier; Opus-class perf at 40% lower cost; 79.6% SWE-Bench *(stale)*
 - [[claude-sonnet-5]] — Anthropic's Jul 2026 mid-tier ("most agentic Sonnet yet"); 1M context, $3/M input + $15/M output (promo $2/$10), default for Free/Pro; adopted by Cursor + Cognition + Cline + FactoryAI + Perplexity + VS Code
 - [[claude-sonnet-5-5]] — Anthropic's Sep 2026 second Claude-5.5-family model; up to 30% faster + 30% cheaper per task than Sonnet 5 at same listed token prices; "the everyday model" *(stale)*
+- [[claude-sonnet-5-6]] — Anthropic's Dec 21 2026 Sonnet-tier release; faster, cost-efficient everyday model at flat API prices; available on AWS Bedrock day-one; shipped with Opus 5.6 + Claude 3D Builds
 - [[claude-tag]] — Anthropic's multiplayer proactive persistent AI agent inside Slack as a shared team member; beta for Enterprise/Team customers (Jun 2026)
 - [[claudeforce]] — Salesforce + Anthropic joint-branded Claude chatbot plugin with 37 pre-built sales skills; ships alongside Claude-as-default-in-Slack rollout (Aug 2026)
 - [[cloudflare-computer]] — Cloudflare's virtual file system inside a Durable Object with pluggable execution surface; edge-tier agent-execution substrate (Aug 2026)
@@ -629,6 +633,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[muse-glimmer]] — Meta's open-source 30B model optimized for "always-on" agents; fourth Muse-family product-line (Aug 2026)
 - [[muse-glimmer-1-5]] — Meta's Dec 18 2026 generational successor to Muse Glimmer; 30B multimodal open-weight (text + images + up to 1M-token context) under Apache 2.0; day-0 on Ollama; 74.1 DeepSWE v1.1
 - [[muse-image]] — Meta's first proprietary AI image-generation model; Muse family replaces Llama era; Muse Spark agentic integration; #2 Image Arena at launch (Jul 2026)
+- [[muse-network]] — Meta's Dec 2026 inter-agent coordination network letting users' personal AI agents work together on tasks, with user-control and protection safeguards
 - [[muse-image-2]] — Meta's Dec 16 2026 generational successor to Muse Image; new image-creation and editing model twin-launched with Muse Video 2
 - [[muse-realtime-voice]] — Meta's Dec 2026 speech-to-speech foundation model for building voice agents; keeps conversation flowing while a Muse text model or developer's own agent handles work in the background
 - [[muse-spark]] — Meta's multimodal reasoning model; marks open-weights pivot; now agentic-orchestration substrate for Muse Image (Apr → Jul 2026)
@@ -873,6 +878,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[recursive-architectures]] — latent-space recurrent reasoning models — HRM, TRM, RecursiveMAS — token-free hierarchical reasoning (May 2026) *(stale)*
 - [[safe-ai-act]] — Proposed US federal bill shifting liability for fine-tunes and modifications of open-weight AI models back to the original model developer; paired with TRACE Act as mid-Dec-2026 twin open-model regulatory bill
 - [[software-factories]] — cross-vendor thesis (Warp Oz + Cursor FDE + Factory) that every major software project will soon run on an automated main-loop factory (triage → spec → implement → review → verify → ship → monitor) (Jul 2026)
+- [[software-singularity]] — Late-2026 thesis (Boris Cherny) that AI-assisted software development has entered a self-accelerating regime where models meaningfully improve the tools + codebases that produce software
 - [[speech-models]] — AI systems that generate or understand spoken audio: TTS, STT, and full-duplex speech-to-speech; late-Oct-2026 trend toward lower-latency, more natural, and more locally deployable voice AI (Phonon + Dessa + Voxtral 3 three-vendor cohort)
 - [[synthetic-consensus]] — AI swarms (coordinated LLM+multi-agent networks) infiltrating online communities to create illusion of broad public agreement; researcher-recommended four-primitive defense playbook; first-in-wiki canonical anchor (Aug 2026)
 - [[system-one-models]] — emerging decision-only model class returning typed structured judgments (choices, scores, probabilities) with calibrated confidence rather than free text; coined by TypeSafe AI for the Jev launch, canonicalized by Simon Willison; heterogeneous stack framing (code + decision models + generative models)

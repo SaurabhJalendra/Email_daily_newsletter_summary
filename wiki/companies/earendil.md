@@ -20,6 +20,8 @@ Earendil's design philosophy is deliberately minimal and user-customizable rathe
 
 ## Timeline
 
+- **2026-12-22-evening**: **$25M seed round canonical funding anchor** — Vienna-based Earendil raised a $25 million seed round to develop tools for building AI agents. researchFindings.missingStories: *"Vienna-based Earendil raised a $25 million seed round to develop tools for building AI agents. The funding reflects continued investor interest in infrastructure for agent development"*. First-in-wiki concrete-funding anchor on Earendil substrate; threads into [[ai-funding-rounds]] + [[agent-frameworks]] arcs; adds Vienna geographic canonical anchor — *source: data/summaries/2026-12-22-evening.json (researchFindings.missingStories — "Earendil raises $25 million for open-source agent tools"; daily-digest Tools & Products; SiliconANGLE + Rising Machines attribution)*
+
 - **2026-10-02-evening**: **First-in-wiki mention — Pi 1.0 stable release + Pi Durable TypeScript-port announcement** headlines AINews cycle. — *source: data/summaries/2026-10-02-evening.json (AINews HIGH "[AINews] Pi 1.0, Pi Durable, and AIE NYC")*
 
 ## Key Facts
