@@ -5,6 +5,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+- **AINews / Latent Space was missing from every digest since 2026-10-23.** The newsletter moved from `swyx@substack.com` to `lspace@mail.beehiiv.com`, and the `swyx` line in `config/senders.txt` no longer matched, so about 64 issues never reached the digest. Added `lspace@mail.beehiiv.com` to the list (the `swyx` line stays for any Substack sends).
+
 ### Changed
 - **Emails and PDFs restyled to the reference-sheet house style** (paper and ink, lettered panels A/B/C, IBM Plex, square corners, 1.25 px rules, blue = data/explanation). One rule table in `src/utils/sheet-style.js` drives both: the PDF gets a `<style>` block (Plex from Google Fonts), the emails get the same rules inlined (Gmail strips `<style>`; fonts fall back to Arial / system mono). Content, links and logic unchanged. Priority labels are now glyph + word (`● HIGH`, `◐ MED`, `○ LOW`) instead of emoji; leading emoji dropped from headings. The daily PDF now actually shows its cover page and contents (the old rules only applied under `@media print`, which never ran because `html-to-pdf` emulates screen media; set `PDF_COVER_AND_TOC = false` in `src/notifier/email.js` to hide them). The weekly attachment note no longer promises serif type and drop caps.
 - `src/weekly-digest-email.js` exports `buildWeeklyDigest()` and only sends when run directly.
