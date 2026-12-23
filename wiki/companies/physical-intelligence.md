@@ -8,15 +8,17 @@ type: company
 
 > **Type**: company
 > **First mentioned**: 2026-12-18-morning
-> **Last updated**: 2026-12-18-morning
+> **Last updated**: 2026-12-23-morning
 > **Status**: active
-> **Related**: [[dyna-robotics]], [[skild-ai]], [[world-action-models]], [[gemini-robotics-2]], [[humanoid-robotics]], [[industrial-robotics]], [[isaac-groot]]
+> **Related**: [[dyna-robotics]], [[skild-ai]], [[world-action-models]], [[gemini-robotics-2]], [[humanoid-robotics]], [[industrial-robotics]], [[isaac-groot]], [[sergey-levine]]
 
 ## Summary
 
 Physical Intelligence is a robotics-AI company building **foundation models that control physical robots** — connecting model capabilities to real-world physical systems and tasks. In Dec 2026 the company raised **more than $1.5 billion at a reported ~$20.6 billion valuation** while unveiling its **π1 (pi1) robot model**, a flagship entry in the embodied-AI / world-action-model category. The combined funding + model launch signals a step-change in investor confidence around embodied AI, and places Physical Intelligence alongside [[dyna-robotics]], [[skild-ai]], and NVIDIA's [[isaac-groot]] research track in the 2026 robotics-foundation-model cohort.
 
 ## Timeline
+
+- **2026-12-23-morning**: **Sergey Levine Dwarkesh Patel interview "Will we unlock general-purpose robotics in 2027?" — co-founder + UC Berkeley professor Sergey Levine canonical publicly-attributed framing of robotics-as-data-driven-rather-than-algorithm-driven + sim-to-real-transfer-necessity + "robots will require a large amount of data to improve, particularly from deployed robots" canonical deployed-robot-fleet-as-data-engine framing + "akin to the early days of deep learning" canonical stage-of-progress framing + construction + healthcare target-industries + computer-vision + NLP + reinforcement-learning three-discipline required-advances framing** — productizes mid-Dec-2026 as *canonical concrete-first-moment-publicly-attributed-Physical-Intelligence-cofounder-Sergey-Levine-makes-public-case-for-data-driven-robotics-plus-sim-to-real-plus-deployed-fleet-as-data-engine-plus-2027-general-purpose-robotics-horizon canonical anchor cluster* at Dwarkesh-Podcast HIGH-profile attribution scope — *source: data/summaries/2026-12-23-morning.json (Dwarkesh Patel MEDIUM "Sergey Levine – Will we unlock general-purpose robotics in 2027?"; daily-digest Top Story #3)*
 
 - **2026-12-18-morning**: **Physical Intelligence raises >$1.5B at ~$20.6B valuation + unveils π1 robotics model** — daily-digest Top Story #4: *"Physical Intelligence raised $1.5 billion and unveiled its π1 robotics model — This matters because the substantial investment in robotics AI indicates a growing interest in developing models that can control and interact with physical environments, potentially leading to breakthroughs in robotics and automation."* researchFindings.missingStories: *"The robotics AI company raised more than $1.5 billion at a reported $20.6 billion valuation while unveiling its π1 robot model. The announcement marks a significant investment in models designed to control robots … AI companies may face additional review, affecting hiring, deal timelines, and technology-transfer plans."* Reuters, reported by CNA. First-in-wiki page: productizes Physical Intelligence as *canonical concrete-first-moment-publicly-attributed-robotics-foundation-model-vendor-ships-named-π1-model-plus-raises-$1.5B-at-$20.6B-valuation substrate operator*. Pairs cycle-structurally with same-cycle [[anthropic]] $100M AI-biology-hypothesis fund + [[google]] [[gemini-titanium]] cybersecurity + [[meta]] [[muse-video-2]] + [[hydra-1-flash]] cross-vendor mid-Dec-2026 AI-productization cluster — *source: data/summaries/2026-12-18-morning.json (TLDR AI MEDIUM "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡"; daily-digest Top Story #4; researchFindings.missingStories — Physical Intelligence raises $1.5 billion and unveils its π1 robotics model; Reuters via CNA)*
 
@@ -39,4 +41,5 @@ Physical Intelligence is a robotics-AI company building **foundation models that
 
 ## Sources
 
+- data/summaries/2026-12-23-morning.json (Dwarkesh Patel MEDIUM "Sergey Levine – Will we unlock general-purpose robotics in 2027?"; daily-digest Top Story #3)
 - data/summaries/2026-12-18-morning.json (TLDR AI MEDIUM "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡"; daily-digest Top Story #4; researchFindings.missingStories — Physical Intelligence raises $1.5 billion and unveils its π1 robotics model; Reuters via CNA)
