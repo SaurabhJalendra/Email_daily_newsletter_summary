@@ -342,6 +342,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[cohere-command-a-plus]] — Cohere's first open-weights frontier model; 218B Apache 2.0 (May 2026) *(stale)*
 - [[cohere-parse]] — Cohere's Aug 2026 enterprise document-intelligence tool converting complex files to structured machine-readable data; $1.50 per 1,000 pages via Cohere API
 - [[cohere-transcribe-2]] — Cohere's Dec 2026 open-weight Apache-2.0 speech-recognition family (2B + 450M Nano); 14 languages + word-level timestamps + auto language detection; vendor-reported lowest English WER of any open-weight model as of December
+- [[crescent-island]] — Intel's Dec 2026 advanced-inference-GPU project; CEO Lip-Bu Tan announces a named customer committed nearly $2.2B
 - [[cursor]] — AI IDE; 1.7, Plan Mode, 2.0 with Composer and multi-agent UI; $3B ARR + SpaceX $60B option
 - [[databricks]] — data-lakehouse + AI platform; $188B Series M funding (Jul 2026); third-party benchmark authority for coding agents *(stale)*
 - [[cursor-composer]] — Cursor's first in-house coding model; ~4× faster, sub-30-second tasks *(stale)*
@@ -626,6 +627,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[mistral-agentic-search]] — Mistral's five-op agentic search framework (search + open + navigate + read + grep); FinanceBench correctness 26.7% → 86% + reduced tail latency (Aug 2026)
 - [[mistral-5-flash]] — Mistral's Dec 17 2026 open-weight preview MoE (422B total / 24B active); 40.4 AA Intelligence Index (~= DeepSeek V4.1 Flash's 40.6); jointly pretrained with NVIDIA via Nemotron Coalition
 - [[mistral-5-nano]] — Mistral's Dec 17 2026 open-weight preview MoE (95.2B total / 6.7B active), 1M context, text + image input; runs on a single NVIDIA H100 or H200; jointly pretrained with NVIDIA via Nemotron Coalition
+- [[mistral-discovery]] — Mistral's Dec 2026 scientific-research AI product; announced alongside plans for a dedicated scientific-research division
 - [[mistral-large-4]] — Mistral's "Le Chonk" trillion-parameter natively multimodal MoE flagship (~49B active); API-available at launch; trained on 4,000 Nvidia Grace Blackwell GPUs; GLM 5.3 parity (Oct 2026)
 - [[mistral-ocr-3]] — Mistral's OCR model; ~97% accuracy, strong on European documents *(stale)*
 - [[mistral-ocr-4]] — Mistral's OCR successor — bounding boxes + confidence scores + 170 languages + single-container deployment; built specifically for RAG pipelines (Jun 2026)
@@ -703,6 +705,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[perplexity-decider]] — Perplexity's Nov 2026 dedicated classification-utility model; binary + multi-class with ordered/unordered labels; returns probabilities for classify / route / rank / evaluate in agent pipelines
 - [[perplexity-frontier-research]] — Perplexity's Nov 2026 in-house research initiative aiming to build an "automated scientist"; backed by 10,000 GPUs; agenda spans multi-agent orchestration, pre-training, continual learning, RL, systems, frontier evaluations; openly-published results (papers + blog posts + data + model weights + benchmarks + code)
 - [[perplexity-teammates]] — Perplexity's Nov 2026 always-on workplace AI-agent product for persistent research + operational tasks; extends chat-based-assistant → persistent-agent substrate-shift; five-primitive AgentOps concern cluster (orchestration + permissions + monitoring + cost-controls + reliability)
+- [[persistent-mode]] — OpenAI's Dec 2026 agentic-coding mode in Codex + Responses API; single task runs independently for hours; AGENTS.md project-level steering
 - [[personal-agent-protocol]] — [[meta]] + [[sierra]] open standard (Oct 2026) for how personal AI agents authenticate with + interact with businesses across websites, applications, and customer-support systems
 - [[phonon]] — [[gradium]]'s family of small state-of-the-art text-to-speech (TTS) models; first speech model supported in [[ollama]] Oct 2026; streams audio as generated; >100× real-time on Apple Silicon; five languages; dozens of voices
 - [[pi-1-0]] — [[earendil]]'s Oct 1 2026 first stable release of open-source MIT-licensed AI coding-agent harness — native MCP + Codemode + image-model support + virtual-model extensions + deferred tool loading + Anthropic cache warming *(stale)*
