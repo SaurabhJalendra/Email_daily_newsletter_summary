@@ -211,6 +211,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 
 ## Products
 - [[1password-for-claude]] — 1Password + Anthropic integration letting Claude sign into websites + use one-time passcodes without exposing credentials to the model (Jul 2026)
+- [[3fs]] — DeepSeek's Dec 2026 distributed file system for AI training + inference; disaggregated storage + CRAQ strong consistency + stateless metadata on FoundationDB; github.com/deepseek-ai/3FS
 - [[aardvark]] — OpenAI's GPT-5 code-security agent (92% vulnerability identification, 10 CVEs) *(stale)*
 - [[agent-composer]] — Contextual AI's agent framework for expert engineering workflows (Feb 2026) *(stale)*
 - [[agent-plugins]] — OpenAI's open standard for bundling agent skills + MCP server configs into distributable, portable units; ships alongside unlimited GPT-5.6 Luna text chats for free + Go tiers (Aug 2026)
@@ -229,6 +230,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[alphaproof-code]] — Google DeepMind's Nov 2026 multi-agent AI framework for formally verifying security properties of cryptographic protocol implementations; first demonstrated on Signal protocol at the implementation level
 - [[amd-helios]] — AMD's first rack-scale AI system; deployed in Microsoft Azure with Meta/OpenAI/Oracle as early customers; NVIDIA GB200 NVL72 alternative (Jul 2026)
 - [[android-18]] — Google's next major Android OS release; first beta Dec 4 2026 + stable Q2 2027; introduces NpuManager system service for central management of on-device ML + generative-AI model memory (Dec 2026)
+- [[animating-worlds]] — OpenAI's Dec 2026 AI-generated animation pipeline — uses GPT-Ada to write code and drive professional 3D tools to build animated films; artists can edit each element on its own (characters, camera moves)
 - [[antigravity]] — Google's free agent-first VSCode-forked IDE built for Gemini 3 *(stale)*
 - [[antigravity-2]] — Google's I/O 2026 rebuilt parallel-agent desktop app + CLI + SDK powered by Gemini 3.5 Flash
 - [[apex-agents]] — Mercor's Sep 2026 AI Productivity Index for Agents — public leaderboard ranking frontier models by productivity on long-horizon multistep economically-valuable work *(stale)*
@@ -469,6 +471,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[gpt-synopsys]] — OpenAI × [[synopsys]] multiyear-partnership specialized model to operate semiconductor-design tools and automate chip-engineering workflows (Oct 2026)
 - [[gas-town]] — Steve Yegge's coding-agent orchestrator; shut down Sep 2026 after Yegge admitted he had "never successfully built anything" with it despite thousands spent on subscriptions *(stale)*
 - [[gpt-live]] — OpenAI's Jul 2026 full-duplex voice model — listens + speaks simultaneously with mid-sentence handoff to larger models; rebuild of ChatGPT voice mode
+- [[gnm]] — Google's Dec 2026 Apache 2.0 ecosystem of parametric 3D human models; head model exposes skin + eyeballs + teeth + tongue as controllable parameters; github.com/google/GNM
 - [[google-ai-studio]] — Google's free playground for testing/comparing AI models incl. Gemini 3.5 Flash; side-by-side runs + prompt-builder; Google login (Jun 2026)
 - [[google-ax]] — Google's open-source (Apache 2.0) declarative orchestrator (Agent Executor) for running autonomous AI-agent workloads at scale; Kubernetes-style control plane for agent fleets; v0.3.1 released Sep 25 2026; runs on Google Agent Substrate with Redis Streams task queue *(stale)*
 - [[google-home-mcp]] — Google's Sep 2026 early-access Model Context Protocol server for Google Home; Claude + ChatGPT can control Nest cameras + thermostats + other smart-home devices *(stale)*
