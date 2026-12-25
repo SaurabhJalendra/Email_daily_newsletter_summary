@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-24T18:30:00.000Z",
+  "summary": "# Daily AI Newsletter Digest - Friday, 25 December 2026\n\n## 🔥 Top Stories\n1. **OpenAI adds high-fidelity sound generation to ChatGPT and Codex on paid plans** — This matters because it enables users to create high-quality sound effects, music, and speech for various projects, expanding the capabilities of AI-generated content.\n2. **Cohere and Aleph Alpha complete business combination to create a global sovereign AI company** — This matters because it offers an independent alternative for enterprises and governments to deploy AI securely and locally, potentially shifting the landscape of AI adoption.\n3. **Nvidia's Rubin chips show significant performance and efficiency gains** — This matters because the improved compute capacity is expected to drive strong growth in AI applications and capabilities over the next year.\n4. **Researchers use GPT-6.3 Astra to find a new line of attack on encryption** — This matters because it highlights the potential vulnerability of current encryption methods and the need for security leaders to prepare for updates or replacements.\n5. **Google releases GNM, an Apache 2.0 ecosystem of parametric 3D human models** — This matters because it provides a new tool for creating customizable 3D models, which can be used in various applications such as animation, gaming, and simulation.\n\n## 🤖 AI Models & Research\n- Anthropic is making progress in AI research, with algorithmic progress appearing to be on a superexponential curve, driving continued advancements in the field.\n- OpenAI's Animating Worlds uses GPT-Ada to write code and run professional 3D tools to build animated films, enabling artists to edit each element on its own.\n- Z.ai publishes open weights for GLM-5.4, a roughly 754-billion-parameter model with a 1-million-token context window.\n\n## 🛠️ Tools & Products\n- OpenAI releases a code review agent in its Agents API beta, which checks proposed code changes on GitHub for potential issues and ranks its findings by impact.\n- DeepSeek's 3FS is a distributed file system built for AI training and inference, with disaggregated storage, CRAQ strong consistency, and stateless metadata on FoundationDB.\n- Nous Research ships Hermes Agent v1.1.0, adding directed video editing, a beta Python plugin SDK, multi-step computer use, faster voice chat, and multi-computer control.\n\n## 📰 Industry News\n- Meta and Carnegie Mellon release Memor, a spatial intelligence model that can encode up to 1,024 views into a single scene memory.\n- New York’s AI Training Data Transparency Act takes effect, requiring developers to publish documentation for generative models released since January 1, 2022.\n- Google DeepMind releases Gemini Helium, a fast model for coding and subagents with a 1-million-token context window, with reported API pricing.\n\nTotal Newsletters: 1",
+  "totalNewsletters": 1,
+  "newsletters": [
+    {
+      "from": "\"TLDR AI\" <dan@tldrnewsletter.com>",
+      "subject": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+      "date": "2026-12-24T15:01:54.000Z",
+      "summary": "## TLDR AI\n\n**Priority: MEDIUM**\n\n### Top Updates\n* OpenAI has added high-fidelity sound generation to ChatGPT and Codex on paid plans, allowing users to create sound effects, ambience, instrumental music, and speech for projects such as games, videos, and animations by describing what they want to hear in text. This feature is not available for editing existing audio recordings and includes a watermark to identify AI-generated content.\n* OpenAI's Animating Worlds uses GPT-Ada to write code and run professional 3D tools to build animated films, enabling artists to edit each element on its own, from characters to camera moves.\n* Cohere and Aleph Alpha have completed their business combination, creating a global sovereign AI company that offers an independent alternative for enterprises and governments, with AI deployed securely, governed locally, and run on the customer's own terms.\n* Nvidia's Rubin chips have shown performance and efficiency gains, with a single Rubin chip equivalent to 3.5 GB300s and 8.8 H100 GPUs in FP8 floating-point operations, which is expected to drive strong growth in compute capacity shipped over the next year.\n* Researchers have used GPT-6.3 Astra to find a new line of attack on encryption, prompting security leaders to prepare for the possibility of having less than six months to replace today's encryption.\n* Google has released GNM, an Apache 2.0 ecosystem of parametric 3D human models, with a head model that exposes skin, eyeballs, teeth, and tongue as controllable parameters.\n* DeepSeek's 3FS is a distributed file system built for AI training and inference, with disaggregated storage, CRAQ strong consistency, and stateless metadata on FoundationDB.\n* Anthropic is making progress in AI research, with algorithmic progress appearing to be on a superexponential curve, and the company is expected to continue to drive progress in the field.\n* OpenAI has released a code review agent in its Agents API beta, which checks proposed code changes on GitHub for potential issues and ranks its findings by impact.\n\n### Notable Links\n* [OpenAI's Sound System Card](https://deploymentsafety.openai.com/sound)\n* [OpenAI's Animating Worlds](https://links.tldrnewsletter.com/6yy6O5)\n* [Cohere and Aleph Alpha's business combination announcement](https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination)\n* [Nvidia's Rubin chip announcement](https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout)\n* [Google's GNM repository](https://github.com/google/GNM)\n* [DeepSeek's 3FS repository](https://github.com/deepseek-ai/3FS)\n* [OpenAI's Code Review Agent](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review)",
+      "links": [],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "    TLDR AI  \n\nOpenAI is adding high-fidelity sound generation to ChatGPT and Codex on paid plans, enabling people to create sound effects, ambience, ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n  \n\n[Sign Up](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fai%3Futm_source=tldrai/1/010001a2a892acb4-f8bc8b16-cb3f-4290-a7d7-0b349d760216-000000/Q4dUXDthXBNbmWwnvG_hI_1AKhItQ85k60dfweXe_DU=452) |[Advertise](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fadvertise%2F%3Futm_source=tldrai%26utm_medium=newsletter%26utm_campaign=advertisetopnav/1/010001a2a892acb4-f8bc8b16-cb3f-4290-a7d7-0b349d760216-000000/VU-R3lKoqDlPPCDhwZgb8m_LGz1YYM1s8kbCtnvw_pE=452)|[View Online](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flist.tldrnewsletter.com%2Fcampaign%2F985f2835-80b1-4ef6-8525-0a507f9a3aae%2F1069dec8-0715-40b1-88e2-c9a9b26917aa/1/010001a2a892acb4-f8bc8b16-cb3f-4290-a7d7-0b349d760216-000000/HoVy8_PmhPD"
+    }
+  ],
+  "tldr": [
+    "OpenAI adds sound generation to ChatGPT.",
+    "Cohere and Aleph Alpha merge companies.",
+    "Nvidia's Rubin chips show performance gains.",
+    "Researchers use GPT-6.3 to attack encryption.",
+    "Google releases 3D human model ecosystem."
+  ],
+  "researchFindings": {
+    "additionalContext": [
+      {
+        "topic": "OpenAI",
+        "context": "OpenAI’s latest relevant update is high-fidelity sound generation in ChatGPT and Codex, announced December 23, 2026. Users can describe and layer realistic sound effects, ambience, instrumental music, and speech for projects such as games, videos, and animations; the feature uses a model trained specifically to generate audio from text and is rolling out to paid ChatGPT plans on web and desktop.[1][2][13]\n\nThe update brings audio creation directly into conversational and coding workflows, potentially making it easier for creators and developers to produce and revise sound alongside other project work. It also reflects OpenAI’s broader push toward multimodal tools: recent company releases include GPT-Live-1.2 with full-duplex video and GPT-6.3 Astra, while its Voyager program offers select organizations access to advanced models. These moves add to competition over increasingly capable AI systems, while raising the importance of deployment safety and oversight.[3][5][6][10]",
+        "source": "OpenAI Help Center, ChatGPT release notes, and OpenAI Deployment Safety Hub"
+      },
+      {
+        "topic": "ChatGPT",
+        "context": "ChatGPT is OpenAI’s conversational AI product, and recent updates are expanding it from text and voice assistance into creative and professional workflows. On Dec. 23, OpenAI announced high-fidelity stereo sound generation in ChatGPT and Codex: users can prompt it to create and layer sound effects, ambience, instrumental music, and speech for projects such as videos, games, and animations. The feature is available on paid plans on web and desktop, but not through the API. [OpenAI Help Center: Generating sound in ChatGPT and Codex; ChatGPT release notes]\n\nThe update matters because it gives creators an integrated way to build audio alongside other project content, rather than relying solely on separate sound tools. OpenAI says the sound model is purpose-built for text-to-audio generation, and that pairing it with GPT-6.3 Astra can help match sounds to visual cues. This points to broader competition among AI platforms to support multimodal creation; OpenAI’s release notes also flag occasional audio-quality variation and rare unintended sounds in Voice Mode, underscoring that reliability remains a work in progress. [OpenAI Deployment Safety Hub: Sound System Card; ChatGPT release notes]",
+        "source": "OpenAI Help Center and OpenAI Deployment Safety Hub"
+      },
+      {
+        "topic": "OpenAI Codex",
+        "context": "Codex is OpenAI’s coding-focused AI product, designed to assist across software development. Its broader direction has been toward agentic work—handling longer tasks and interacting with tools and apps—alongside coding support. A major 2026 update expanded its capabilities, including computer use and support for work across the software development lifecycle.[13]\n\nThe newsletter’s high-fidelity sound-generation reference is also accurate: OpenAI’s December 23–24 update says ChatGPT and Codex can generate and layer stereo sound effects, ambience, instrumental music, and speech from text, for projects such as games and videos. The feature is available on paid plans, starting with Go.[1][2] This extends Codex beyond code generation into creative production workflows; its industry significance is the convergence of coding agents and multimodal creation, though the available sources do not yet establish how widely the audio feature is being adopted.",
+        "source": "OpenAI Help Center; OpenAI Deployment Safety Hub; OpenAI"
+      },
+      {
+        "topic": "TLDR AI",
+        "context": "TLDR AI is a free, weekday newsletter that curates and briefly explains AI, machine-learning, and data-science news. Its publisher says it has more than 1 million readers and that its stories are curated by writers from DeepMind and Anthropic; the newsletter is sent by TLDR Media, which also publishes other technology newsletters. [TLDR AI](https://ai.tldr.tech/)\n\nThe latest available editions, dated December 23–24, 2026, cover developments including OpenAI sound generation, AI-generated animation, reward-seeking behavior, agent oversight, and Mistral Discovery. That mix illustrates its value in a fast-moving field: it packages product launches, research, and safety issues for a broad technical audience, helping readers track developments without following every source directly. TLDR AI is a news curator rather than an AI/ML lab or product company, so its industry impact is primarily in how AI news is summarized and distributed.",
+        "source": "TLDR AI official site"
+      },
+      {
+        "topic": "Sound Generation",
+        "context": "OpenAI’s new Sound Generation feature lets users describe audio in text and generate or layer high-fidelity stereo sound effects, ambience, instrumental music, and speech for projects such as games, videos, and animations. It creates new audio rather than editing existing recordings. OpenAI announced the feature for ChatGPT and Codex on December 23, 2026; it is available on paid plans, while the ChatGPT release notes say it is not yet available through the API.[1][2][3]\n\nThe feature matters because it brings audio creation into the same conversational and coding workflows people use to build creative projects, potentially lowering the effort needed to add custom sound. It also reflects broader industry movement toward prompt-based music and audio tools, alongside growing partnerships and debate over AI-generated music and platform policies. OpenAI’s primary materials establish the launch and capabilities; broader industry effects remain an emerging trend rather than a measured outcome.[3][5]",
+        "source": "OpenAI Help Center: “Generating sound in ChatGPT and Codex” and “ChatGPT release notes”; OpenAI Deployment Safety Hub: “Sound System Card”"
+      }
+    ],
+    "missingStories": [
+      {
+        "headline": "Google releases Gemini Helium with a 1-million-token context window",
+        "summary": "Google DeepMind released Gemini Helium, described as a fast model for coding and subagents with a 1-million-token context window. Reported API pricing is $1.50 per million input tokens and $7.50 per million output tokens.",
+        "whyItMatters": "A long context window and lower-cost inference can make it practical to use models on large codebases and in multi-step agent workflows.",
+        "source": "Google DeepMind; reported by MarkTechPost"
+      },
+      {
+        "headline": "Meta and Carnegie Mellon release Memor, a spatial intelligence model",
+        "summary": "Meta and Carnegie Mellon introduced Memor, a 6-billion-parameter spatial foundation model. It can encode up to 1,024 views into a single scene memory.",
+        "whyItMatters": "The work points toward models that can maintain spatial understanding across many visual observations, relevant to robotics and embodied AI.",
+        "source": "Meta and Carnegie Mellon; reported by AI Weekly"
+      },
+      {
+        "headline": "Z.ai publishes open weights for GLM-5.4",
+        "summary": "Z.ai released open weights for GLM-5.4, a roughly 754-billion-parameter model with a 1-million-token context window. The release follows its hosted launch and API availability earlier in December.",
+        "whyItMatters": "Open weights give researchers and organizations more control to evaluate, adapt, and deploy a large model outside the provider’s hosted service.",
+        "source": "Z.ai; reported by ArxivAI"
+      },
+      {
+        "headline": "New York AI training-data transparency law takes effect",
+        "summary": "New York’s AI Training Data Transparency Act took effect on December 24. Developers must publish documentation by January 1, 2027, for generative models released since January 1, 2022; the report says the law does not set penalties.",
+        "whyItMatters": "The requirement adds a near-term documentation obligation for developers and could shape how teams track and disclose model training data.",
+        "source": "New York law; reported by Post-Cutoff"
+      },
+      {
+        "headline": "Nous Research ships Hermes Agent v1.1.0",
+        "summary": "Nous Research released Hermes Agent v1.1.0, adding directed video editing, a beta Python plugin SDK, multi-step computer use, faster voice chat, and multi-computer control. The release notes describe a large batch of accumulated commits and merged changes.",
+        "whyItMatters": "The update expands agent capabilities across computer use, extensibility, and coordination across devices—areas practitioners need to assess when building or deploying agent workflows.",
+        "source": "Nous Research; reported by vcdx133.com"
+      }
+    ],
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "company",
+        "context": "Mentioned as the company adding high-fidelity sound generation to ChatGPT and Codex"
+      },
+      {
+        "name": "ChatGPT",
+        "type": "product",
+        "context": "Mentioned as a product being updated with high-fidelity sound generation"
+      },
+      {
+        "name": "Codex",
+        "type": "product",
+        "context": "Mentioned as a product being updated with high-fidelity sound generation"
+      },
+      {
+        "name": "TLDR AI",
+        "type": "company",
+        "context": "Mentioned as the sender of the newsletter"
+      },
+      {
+        "name": "Sound Generation",
+        "type": "technology",
+        "context": "Mentioned as a feature being added to ChatGPT and Codex"
+      },
+      {
+        "name": "Dan",
+        "type": "person",
+        "context": "Mentioned as the sender of the newsletter from TLDR AI"
+      },
+      {
+        "name": "TLDR Newsletter",
+        "type": "product",
+        "context": "Mentioned as the newsletter being sent by TLDR AI"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "type": "technology",
+        "context": "Implied as the overall topic of the newsletter"
+      },
+      {
+        "name": "Machine Learning",
+        "type": "technology",
+        "context": "Implied as the overall topic of the newsletter"
+      },
+      {
+        "name": "tldrnewsletter.com",
+        "type": "company",
+        "context": "Mentioned as the domain of the sender of the newsletter"
+      }
+    ]
+  },
+  "edition": "morning",
+  "savedAt": "2026-12-25T00:30:41.195Z",
+  "dateString": "2026-12-25"
+}
