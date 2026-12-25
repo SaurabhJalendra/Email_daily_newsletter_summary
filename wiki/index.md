@@ -811,6 +811,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[worldparticle]] — MIT + University of British Columbia unified AI model for physical simulation (Nov 2026); replaces specialized simulators with a shared architecture; demonstrates on granular materials and protein folding
 - [[xbox]] — Microsoft's game-development + distribution platform; Dec 2026 developer-platform updates ship AI-ready Partner Center CLI + retail-to-devkit conversion + free PlayFab Foundation Mode + AMD FSR 4.1.2 INT8 ML upscalers via Oct 2026 Game Development Kit
 - [[xcode-27]] — Apple's Sep 2026 Xcode release with model-agnostic coding agents + workflow customization + Device Hub for unified device management
+- [[xiaoda]] — Baidu's Dec 2026 AI assistant for workplace tasks; desktop beta + Dazi/Miaoda two-platform integration for turning recurring tasks into reusable tools and embedding agents in applications
 - [[zcode]] — [[zhipu-ai]]'s cross-platform (macOS/Windows/Linux) agentic-coding IDE; ships with [[glm-5-2]] tuned specifically for ZCode's plan → code → review → deploy loop (Jul 2026)
 - [[zero-language]] — Vercel Labs' Jul 2026 experimental language storing programs as a graph database (not text); agents patch nodes not text; <10 KiB native binaries; borrow-checker; structured JSON compiler errors with stable codes; version-pinned `zero skills` command
 
