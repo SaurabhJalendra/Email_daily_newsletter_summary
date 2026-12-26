@@ -5,6 +5,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- Four new subscriptions in `config/senders.txt`: Google DeepMind safety and alignment research, Rising Tide (Helen Toner), AI Frontiers and Deep Tech Stars.
+
 ### Fixed
 - **AINews / Latent Space was missing from every digest since 2026-10-23.** The newsletter moved from `swyx@substack.com` to `lspace@mail.beehiiv.com`, and the `swyx` line in `config/senders.txt` no longer matched, so about 64 issues never reached the digest. Added `lspace@mail.beehiiv.com` to the list (the `swyx` line stays for any Substack sends).
 
