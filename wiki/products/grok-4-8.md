@@ -1,43 +1,59 @@
 ---
 name: Grok 4.8
-description: xAI's teased Dec 2026 successor to Grok 4.7 — reportedly a 2.5T-parameter model built with a new C++ software stack; teaser hints at December 9 release date
+description: xAI/SpaceXSI's late-Dec 2026 successor to Grok 4.7 — now reframed around a 1.8-trillion-parameter looped model (chosen over a 1.7T unlooped candidate) undergoing reinforcement learning; beta planned shortly after Christmas 2026; 3.6T looped model in training with completion ~3 weeks out
 type: product
 ---
 
 # Grok 4.8
 
-> **Type**: product (frontier model, pre-launch)
-> **Vendor**: [[xai]] (SpaceXAI)
+> **Type**: product (frontier model, pre-launch beta)
+> **Vendor**: [[xai]] / SpaceXSI (formerly xAI)
 > **First mentioned**: 2026-12-09-morning
-> **Last updated**: 2026-12-09-morning
-> **Status**: pre-launch (teased)
-> **Related**: [[xai]], [[grok-4-7]], [[grok-4-6]], [[spacex]]
+> **Last updated**: 2026-12-26-morning (**TLDR AI MEDIUM top update + daily-digest Top Story #1 canonical NEW concrete-1.8T-looped-model-chosen-over-1.7T-unlooped canonical anchor + "beta shortly after Christmas" canonical NEW concrete-near-term-release-window anchor + "3.6T looped model has started training, expected completion in about 20 days" canonical NEW concrete-next-generation-substrate-size-plus-near-term-timeline canonical anchor pair** — TLDR AI MEDIUM: *"SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas, which outperformed the 1.7T unlooped model in internal testing. The 3.6T looped model has started training and is expected to be completed in about 20 days, with a lot more unique training data"*. researchFindings.additionalContext (Grok 4.8): *"On December 24, Elon Musk said xAI chose a 1.8-trillion-parameter looped model for Grok 4.8 over a 1.7T unlooped version, saying it performed substantially better. He said the model was undergoing reinforcement learning and that xAI planned to release at least a beta shortly after Christmas"* + *"the 1.8T model had been planned for Grok 4.9 before being moved into the 4.8 slot, so the release naming and schedule have shifted"* (Elon Musk Archive + Tesla North + The Economic Times attribution). First-in-wiki on this cycle: (a) **1.8T-looped-model-chosen-over-1.7T-unlooped canonical NEW concrete-architecture-decision canonical anchor** — productizes late-Dec-2026 as *canonical concrete-first-moment-Musk-publicly-attributes-two-candidate-architecture-shortlist-with-named-chosen-winner substrate operator*; resolves the 12-09-morning 2.5T-plus-C++-stack pre-launch triad (parameter target revised down to 1.8T; C++-stack framing not repeated) and the 12-19-morning *"Grok 1.7T is in RL + Grok 4.8 next week"* twin-generation canonical arc with a *concrete two-candidate-with-named-chosen-successor canonical anchor tier* — Grok 1.7T becomes the *rejected candidate* rather than a sibling generation; (b) **"Looped" vs "unlooped" architectural dichotomy canonical NEW concrete-architectural-axis canonical anchor** — productizes late-Dec-2026 as *canonical concrete-first-moment-publicly-attributed-xAI-looped-architecture-selection-as-named-capability-driver substrate operator*; structurally novel — looping reuses model layers (reminiscent of the [[inkling-2-mini]] "12 middle layers run three times" primitive at frontier scale) rather than scaling a conventional dense/MoE model; (c) **"Beta shortly after Christmas" canonical NEW concrete-near-term-release-window canonical anchor** — sharpens the 12-19-morning "released next week" canonical anchor with a *concrete Christmas-anchor-tier release-window canonical anchor tier* at mid-to-late-Dec-2026 scope; (d) **"3.6T looped model has started training, expected completion ~20 days + lot more unique training data" canonical NEW concrete-next-generation-substrate-size-plus-near-term-timeline canonical anchor pair** — productizes late-Dec-2026 as *canonical concrete-first-moment-publicly-attributed-xAI-already-trains-next-generation-at-2×-successor-parameter-count-plus-named-~20-day-completion canonical anchor tier*; first-in-wiki concrete *3.6T-training-already-in-progress canonical anchor* likely to feed into a future Grok-4.9 or Grok-5.0 canonical anchor arc; (e) **"Grok 1.8" naming ambiguity resolved — refers to Grok 4.8's 1.8T looped model, not a separate Grok 1.8 SKU** — the 12-26 newsletter uses "Grok 1.8" as subject-line shorthand for the 1.8T-looped-Grok-4.8 substrate (body-text newsletter explicitly confirms "beta of its 1.8T looped model for Grok 4.8"); resolves the earlier 12-19-morning "Grok 1.7T" naming as a *parameter-count-identifier* not a *new-product-line-identifier*; (f) **"Performed substantially better" vendor-tier claim without independent benchmarks canonical practitioner-caveat canonical anchor** — productizes late-Dec-2026 as *canonical concrete-first-moment-publicly-attributed-Musk-claims-looped-model-outperforms-unlooped-candidate-in-internal-testing-without-independent-benchmarks substrate operator*; likely durable reference-anchor for future *Grok-4.8-looped-model-independent-benchmark-validation* discussion. Pairs cycle-structurally with same-cycle [[claude-conjectures]] 270-count cycle-N+K restatement + [[pangram-4-2]] (NEW) + [[hy4-1-flash]] cycle-N+1 restatement + [[inkling-2-mini]] Neutrino-2-4.8GB-MacBook-Air-variant + [[thinking-machines]] training-sandbox-bypass cycle-N+1 restatement + [[ling-3-3-flash]] (NEW) + [[post-quantum-cryptography]] AI-cryptanalysis-"alarmingly competent"-over-past-three-months canonical anchor cluster. See [[xai]] this cycle + [[grok-4-7]] + [[spacex]] + [[recursive-self-improvement]] — *source: data/summaries/2026-12-26-morning.json (TLDR AI MEDIUM "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"; researchFindings.additionalContext — Grok 4.8 + SpaceXSI; Elon Musk Archive + Tesla North + The Economic Times attribution)*)
+> **Previously updated**: 2026-12-09-morning (**TLDR AI MEDIUM top-update teaser-anchor — 2.5T-parameter + new-C++-software-stack + Dec-9-2026 release-teaser canonical pre-launch productization triad** — testingcatalog.com attribution. See [[grok-4-7]] + [[xai]] + [[spacex]] — *source: data/summaries/2026-12-09-morning.json*)
+> **Status**: pre-launch beta (1.8T looped architecture; RL training ongoing; beta planned shortly after Christmas 2026)
+> **Related**: [[xai]], [[grok-4-7]], [[grok-4-6]], [[spacex]], [[recursive-self-improvement]]
 
 ## Summary
 
-Grok 4.8 is xAI/SpaceXAI's teased successor to [[grok-4-7]]. Per a December 2026 teaser surfaced on TLDR AI, Elon Musk described Grok 4.8 as a **2.5-trillion-parameter model built with a new C++ software stack**, positioning it as a substantial improvement over Grok 4.7 (~2.1T). The teaser hints at a **December 9, 2026 release date**, which — if accurate — would make Grok 4.8 the fastest-cadence successor in the compressed 4.5 → 4.6 → 4.7 → 4.8 xAI product line. A ground-up C++ software-stack rewrite is structurally notable because most frontier labs iterate on PyTorch / JAX training stacks; an xAI custom-C++ substrate would signal a bet that training-infrastructure rewrites can unlock capability or cost advantages.
+Grok 4.8 is xAI/SpaceXSI's successor to [[grok-4-7]]. The product name has remained stable since the 12-09-morning 2.5T-plus-C++-software-stack teaser, but the architecture framing evolved substantially across December 2026: by late Dec Elon Musk publicly described Grok 4.8 as a **1.8-trillion-parameter looped model**, selected over a 1.7T **unlooped** candidate after internal testing. The model is in reinforcement learning as of Dec 24 2026, with a **beta release planned shortly after Christmas**. Musk said the 1.8T model had originally been planned for Grok 4.9 before being moved into the 4.8 slot — release naming and schedule have shifted across cycles.
+
+In parallel, xAI reports a **3.6T looped model** has already begun training with expected completion in ~20 days and substantially more unique training data, signaling an aggressive successor-generation pipeline on the looped-architecture substrate. All capability claims are vendor-reported; independent benchmarks for both the 1.8T-looped Grok 4.8 and the 3.6T training run remain unavailable. The looped-architecture framing structurally resembles layer-reuse primitives previously canonicalized at smaller scale ([[inkling-2-mini]] "12 middle layers looped 3×"), now attempted at frontier scale.
 
 ## Timeline
 
-- **2026-12-09-morning**: **TLDR AI MEDIUM top-update teaser-anchor** — *"Grok 4.8 teaser hints at December 9 release date, with Elon Musk describing it as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7"*. First-in-wiki: (a) Grok 4.8 named-successor to 4.7 canonical anchor; (b) 2.5T parameter target (vs 4.7's ~2.1T); (c) **new C++ software stack** as training/inference substrate — first-in-wiki named-ground-up-stack-rewrite anchor on any Grok model; (d) Dec 9 2026 teased ship-date (unconfirmed). See [[xai]] + [[grok-4-7]] + [[spacex]] — *source: data/summaries/2026-12-09-morning.json (TLDR AI MEDIUM "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️" — Grok 4.8 teaser; testingcatalog.com attribution)*
+- **2026-12-26-morning**: **1.8T-looped-model-chosen-over-1.7T-unlooped canonical anchor + "beta shortly after Christmas" release-window + 3.6T looped-model training ~20 days away canonical anchor cluster**. TLDR AI MEDIUM: *"SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas, which outperformed the 1.7T unlooped model in internal testing. The 3.6T looped model has started training and is expected to be completed in about 20 days"*. researchFindings.additionalContext adds: Musk said the 1.8T model had been planned for Grok 4.9 before being moved into the 4.8 slot; model is undergoing RL. Supersedes the 12-09 2.5T + C++-stack pre-launch triad with a concrete 1.8T-looped canonical architecture anchor. See [[xai]] this cycle + [[grok-4-7]] + [[spacex]] + [[inkling-2-mini]] (looped-architecture-at-smaller-scale) — *source: data/summaries/2026-12-26-morning.json (TLDR AI MEDIUM "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"; researchFindings.additionalContext — Grok 4.8 + SpaceXSI; Elon Musk Archive + Tesla North + The Economic Times attribution)*
+
+- **2026-12-19-morning**: **TLDR AI MEDIUM top update — "Grok 1.7T is in RL, and Grok 4.8 will be released next week with major improvements over Grok 4.7"** — first "next week" imminent-ship canonical anchor + "Grok 1.7T" named-trillion-parameter-successor-in-RL anchor (later resolved on 12-26 as the *rejected* unlooped candidate, not a separate SKU). See [[xai]] — *source: data/summaries/2026-12-19-morning.json (TLDR AI MEDIUM "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻")*
+
+- **2026-12-09-morning**: **TLDR AI MEDIUM top-update teaser-anchor** — *"Grok 4.8 teaser hints at December 9 release date, with Elon Musk describing it as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7"*. First-in-wiki: (a) Grok 4.8 named-successor to 4.7 canonical anchor; (b) 2.5T parameter target (later revised to 1.8T looped on 12-26); (c) **new C++ software stack** as training/inference substrate — first-in-wiki named-ground-up-stack-rewrite anchor on any Grok model; (d) Dec 9 2026 teased ship-date (slipped). See [[xai]] + [[grok-4-7]] + [[spacex]] — *source: data/summaries/2026-12-09-morning.json (TLDR AI MEDIUM "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️" — Grok 4.8 teaser; testingcatalog.com attribution)*
 
 ## Key Facts
 
-- **Vendor**: [[xai]] / SpaceXAI
+- **Vendor**: [[xai]] / SpaceXSI (formerly xAI)
 - **Predecessor**: [[grok-4-7]] (~2.1T, $2/$6)
-- **Parameter target**: 2.5T (per Musk teaser, unconfirmed at ship)
-- **Software stack**: new C++ stack (first Grok model on this substrate per teaser)
-- **Teased release**: Dec 9, 2026
-- **Status**: pre-launch — treat all numbers as teaser-tier until vendor confirmation
+- **Architecture (as of 12-26-morning)**: 1.8-trillion-parameter **looped** model (layer-reuse substrate), selected over a 1.7T unlooped candidate after internal testing
+- **Earlier framing**: 2.5T parameter + new C++ software stack (12-09-morning teaser; parameter target revised down, C++ framing not repeated by 12-26)
+- **Post-training**: Reinforcement learning (ongoing as of Dec 24 2026)
+- **Beta release window**: Shortly after Christmas 2026
+- **Successor-generation substrate**: 3.6T looped model in training; completion expected ~20 days from Dec 25 2026 (~mid-January 2027); "a lot more unique training data"
+- **Original slot**: 1.8T model had been planned for Grok 4.9 before being moved into the 4.8 slot
+- **Vendor-reported outcome**: 1.8T looped "performed substantially better" than 1.7T unlooped; no independent benchmarks yet
+- **Status**: pre-launch beta — treat capability claims as vendor-tier until independent evaluation
 
 ## Open Questions
 
-- Does the Dec 9 2026 teaser hold, or does Grok 4.8 slip like the 09-12 Grok-4.7 delay?
-- What does the "new C++ software stack" cover — training, inference, both, or training-only?
-- Context window, pricing tier, and distribution surface vs Grok 4.7 ($2/$6, 500k context)?
-- SpaceX-internal-data supplemental-training continuation from Grok 4.7's vertical corpus?
-- Benchmark positioning vs [[gpt-6-2-astra]], [[claude-fable-5-2]], [[gemini-4-neon]] / [[gemini-4-carbon]]?
+- When exactly the Dec 2026 beta ships and which surfaces (Grok API first? consumer Grok app?)
+- Concrete pricing tier — continuation of $2/$6 per M tokens, or a premium flagship tier?
+- Context window and distribution surfaces vs Grok 4.7 ($2/$6, 500k context)
+- What "looped" means concretely at 1.8T scale — layer-reuse depth, loop count, parameter-sharing scheme
+- Independent benchmark positioning vs [[gpt-6-3-astra]], [[claude-opus-5-6]], [[gemini-4-neon]] / [[gemini-4-helium]]
+- Whether the 3.6T looped-model training run completes on the ~20-day target, and whether it becomes Grok 4.9 or Grok 5.0
+- Relationship to SpaceX-internal-data supplemental-training (Grok 4.7's vertical corpus)
+- Whether the C++ software-stack framing from 12-09 was abandoned, folded into the looped-architecture work, or simply not restated
 
 ## Sources
 
 - data/summaries/2026-12-09-morning.json (TLDR AI MEDIUM "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️" — Grok 4.8 teaser hints at December 9 release date; testingcatalog.com attribution)
+- data/summaries/2026-12-19-morning.json (TLDR AI MEDIUM "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻" — "Grok 1.7T is in RL, and Grok 4.8 will be released next week")
+- data/summaries/2026-12-26-morning.json (TLDR AI MEDIUM "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️"; researchFindings.additionalContext — Grok 4.8 + SpaceXSI; Elon Musk Archive + Tesla North + The Economic Times attribution)

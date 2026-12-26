@@ -553,6 +553,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[linden-stt]] — Speechmatics's Sep 2026 STT model purpose-built for voice agents; 55+ languages, 350ms latency, 1000+ custom-word jargon support, $0.30/hr ($0.15/hr discounted) *(stale)*
 - [[liquidcodec]] — Liquid AI's Nov 2026 fast speech-generation codec with small memory footprint; targets conversational on-device workloads
 - [[ling-3-0-flash]] — Ant Group's efficient AI-agent-powering model that "rivals systems 2-3× its size"; workload-optimized "Flash" SKU in the version-3 Ling line (Jul 2026) *(stale)*
+- [[ling-3-3-flash]] — Ant Group (inclusionAI) Dec 25 2026 open-weight MIT-licensed Flash-tier successor to Ling-3.2-Flash; reportedly higher Artificial Analysis Intelligence Index score than its predecessor
 - [[llm-d]] — Kubernetes-native stack for distributed LLM inference running vLLM/SGLang/more across clusters; turns single-node engines into production-grade serving on local hardware (Oct 2026)
 - [[longcat-2]] — Meituan's Jul 2026 open-source 1.6-trillion-parameter model — first publicly framed Meituan-frontier-AI-lab entrant; one of the largest publicly disclosed open-source parameter counts
 - [[longcat-2-5]] — Meituan's Nov 2026 multimodal successor to LongCat-2.0 — ~1.6T total / ~48B active per token; multimodal MoE for extended coding tasks and visual understanding; API access + planned GitHub + Hugging Face releases
@@ -699,6 +700,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[openrouter]] — Model-routing platform with unified API access to 400+ AI models across vendors; acquired by [[stripe]] for over $7B (Aug 2026)
 - [[opera-neon]] — Opera's AI browser *(stale)*
 - [[pando]] — OpenAI's horizontally scalable Git backend for its monorepo, announced Nov 2 2026 — Git-client-compatible, ~5× lower median push latency, serves ~1 PB of Git data/day, built for AI-agent-driven development scale
+- [[pangram-4-2]] — Pangram Labs' Dec 23 2026 AI-generated text detection model; improved detection of frontier models (incl. GPT-6.3 Astra); designed for longer-span natural-language prose
 - [[pinecone-nexus]] — Pinecone's Aug 2026 GA retrieval layer; tops open enterprise-knowledge benchmark, beats agents built on OpenAI/Anthropic/Google frontier models on corporate-data grounding
 - [[pipette]] — Liquid AI + Artificial Analysis open-source on-device benchmark stack; measures quality/speed/latency/memory across model × quantization × runtime × device combinations (Aug 2026)
 - [[perplexity-brain]] — Perplexity's self-improving memory system; persistent context graph across tasks/projects/decisions/files with origin-source linking (Jun 2026)
