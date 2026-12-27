@@ -6,6 +6,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
+- Five more subscriptions in `config/senders.txt`: METR, Deep Learning Weekly, Don't Worry About the Vase (Zvi Mowshowitz), Exploring Language Models and Language Models & Co. (Jay Alammar).
 - Four new subscriptions in `config/senders.txt`: Google DeepMind safety and alignment research, Rising Tide (Helen Toner), AI Frontiers and Deep Tech Stars.
 
 ### Fixed
