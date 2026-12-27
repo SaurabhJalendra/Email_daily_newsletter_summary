@@ -9,7 +9,8 @@ type: product
 > **Type**: product
 > **Vendor**: [[anthropic]]
 > **First mentioned**: 2026-12-22-evening
-> **Last updated**: 2026-12-22-evening
+> **Last updated**: 2026-12-27-morning (**NLP Newsletter MEDIUM AI Agents Weekly daily-digest Top Story #1 canonical NEW "Sonnet 5.6 becoming the default model on the Free plan" canonical NEW concrete-Free-plan-default-model canonical anchor** — NLP Newsletter MEDIUM: *"Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 showing significant improvements in vision and spatial awareness, and Sonnet 5.6 becoming the default model on the Free plan"*. First-in-wiki: (a) **"Sonnet 5.6 becoming the default model on the Free plan" canonical NEW concrete-Free-plan-default-model canonical anchor** — productizes late-Dec-2026 as *canonical concrete-first-moment-Anthropic-publicly-attributes-Sonnet-5.6-as-Free-plan-default canonical anchor*; graduates the 12-22-morning + 12-22-evening Sonnet-5.6 launch canonical arc (flat-price + stronger-coding-and-professional-work-capability + AWS Bedrock day-0) with a *concrete Free-plan-default canonical anchor tier at user-facing-productization scope*; resolves the 12-22-evening Open Question on *"Whether Sonnet 5.6 ships as the new default in the Claude application (Sonnet 5.5 held that slot)"* with a *concrete Free-plan-default-tier canonical anchor*; (b) **Cycle-N+6 cross-cohort morning restatement at AI-Agents-Weekly top-headline-attribution scope** — sustains the Opus 5.6 + Sonnet 5.6 twin-SKU launch canonical anchor pair across six cycles. See [[anthropic]] this cycle + [[claude-opus-5-6]] this cycle + [[chatgpt]] (parallel Free-plan default-model dynamics) — *source: data/summaries/2026-12-27-morning.json (NLP Newsletter MEDIUM "🤖 AI Agents Weekly: Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More"; daily-digest Top Story #1)*)
+> **Previously updated**: 2026-12-22-evening
 > **Status**: active
 > **Related**: [[anthropic]], [[claude-opus-5-6]], [[claude-sonnet-5-5]], [[claude-3d-builds]], [[amazon]]
 
@@ -21,6 +22,8 @@ The release lands alongside [[claude-opus-5-6]] and the [[claude-3d-builds]] bet
 
 ## Timeline
 
+- **2026-12-27-morning**: **NLP Newsletter MEDIUM AI Agents Weekly daily-digest Top Story #1 canonical NEW "Sonnet 5.6 becoming the default model on the Free plan" concrete-Free-plan-default-model canonical anchor** — productizes late-Dec-2026 as *canonical concrete-first-moment-Anthropic-publicly-attributes-Sonnet-5.6-as-Free-plan-default canonical anchor* (resolves 12-22-evening Open Question on default-model-in-Claude-app). See [[anthropic]] + [[claude-opus-5-6]] — *source: data/summaries/2026-12-27-morning.json (NLP Newsletter MEDIUM "🤖 AI Agents Weekly: Claude Opus 5.6, OpenAI Voyager, GPT-6.2 Cyber, INTELLECT-5-mini, METR Tests Anthropic's Agent Controls, Kimi K3.2 Flash, and More"; daily-digest Top Story #1)*
+
 - **2026-12-22-evening**: **Dec 21 2026 Sonnet 5.6 flat-price launch — Anthropic ships improved everyday-coding + professional-work capability at unchanged API prices; AWS announces Amazon Bedrock availability; shipped alongside [[claude-opus-5-6]] + [[claude-3d-builds]] beta + revised multi-agent Constitution** — *source: data/summaries/2026-12-22-evening.json (TLDR MEDIUM "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"; Simon Willison MEDIUM "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"; researchFindings.additionalContext — Claude Sonnet 5.6)*
 
 ## Key Facts
@@ -31,15 +34,17 @@ The release lands alongside [[claude-opus-5-6]] and the [[claude-3d-builds]] bet
 - **Pricing**: Flat vs Sonnet 5.5 — unchanged API prices
 - **Positioning**: Everyday coding, analysis, reports, reviews, bug fixes, professional knowledge work
 - **Availability**: Claude + Claude API + [[amazon]] Bedrock
+- **Default model on Claude Free plan** (AI Agents Weekly, 2026-12-26): Sonnet 5.6 ships as the default on the Free tier, succeeding Sonnet 5.5 in that slot
 - **Launched with**: [[claude-opus-5-6]] + [[claude-3d-builds]] beta + revised multi-agent Constitution
 
 ## Open Questions
 
 - Independent benchmark numbers vs [[claude-sonnet-5-5]] (Terminal-Bench, SWE-bench Pro, AA Intelligence Index)
-- Whether Sonnet 5.6 ships as the new default in the Claude application (Sonnet 5.5 held that slot)
 - Context window and max output specs (not yet detailed in the launch coverage)
 - Pricing-per-token figures ("flat API prices" needs concrete $/M-token confirmation)
+- Whether Free-plan Sonnet 5.6 usage shares quota/rate-limits with Sonnet 5.5 or has its own
 
 ## Sources
 
+- data/summaries/2026-12-27-morning.json (NLP Newsletter MEDIUM "🤖 AI Agents Weekly"; daily-digest Top Story #1 — "Sonnet 5.6 becoming the default model on the Free plan")
 - data/summaries/2026-12-22-evening.json (TLDR MEDIUM "Opus 5.6 🤖, SpaceX double catch 🚀, the software singularity 📈"; Simon Willison MEDIUM; researchFindings.additionalContext — Claude Sonnet 5.6; Anthropic + AWS + Reuters attribution)
