@@ -8,7 +8,8 @@ type: product
 
 > **Type**: product
 > **First mentioned**: 2026-12-18-morning
-> **Last updated**: 2026-12-18-morning
+> **Last updated**: 2026-12-28-evening (**The Batch @ DeepLearning.AI MEDIUM + daily-digest Tools & Products canonical NEW "Meta launched Muse Video 2 and Muse Image 2, which topped global video rankings" canonical NEW concrete-top-global-video-rankings canonical anchor + "continuous improvement in AI-powered media generation tools" year-review-tier framing anchor** — The Batch MEDIUM: *"Meta launched Muse Video 2 and Muse Image 2, which topped global video rankings, demonstrating the continuous improvement in AI-powered media generation tools"*. First-in-wiki on this cycle: **"Topped global video rankings" canonical NEW concrete-twin-product-global-leaderboard-leadership canonical anchor** — productizes late-Dec-2026 as *canonical concrete-first-moment-publicly-attributes-Muse-Video-2-plus-Muse-Image-2-as-top-of-global-video-rankings substrate operator*; graduates the 12-18-morning twin-launch canonical anchor arc with a *concrete global-leaderboard-claim canonical anchor tier at The-Batch year-review-attribution scope*; pairs cycle-structurally with multi-cycle [[sora-2]] + [[runway-gen-4-5]] + [[veo-4]] AI-video-generation canonical arc as *canonical late-Dec-2026 Meta-tops-global-video-rankings canonical anchor*. See [[meta]] this cycle + [[muse-image-2]] this cycle + [[muse-video]] + [[ai-video-generation]] + [[deeplearning-ai]] (NEW) — *source: data/summaries/2026-12-28-evening.json (The Batch @ DeepLearning.AI MEDIUM "2026 in Review: Decision Models, Software Factories, Mathematics Breakthroughs and More"; daily-digest Tools & Products)*)
+> **Previously updated**: 2026-12-18-morning
 > **Status**: active
 > **Related**: [[meta]], [[muse-video]], [[muse-image-2]], [[muse-spark]], [[sora-2]], [[runway-gen-4-5]], [[gemini-omni]], [[ai-video-generation]]
 

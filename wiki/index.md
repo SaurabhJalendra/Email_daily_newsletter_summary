@@ -57,6 +57,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[datology-ai]] — AI data-curation + training-optimization infra for enterprise own-model-training; Dec 2026 $100M at $1B valuation
 - [[decagon]] — AI customer-experience vendor; ships [[arcus]] frontier model for customer conversations with reported procedure-adherence parity vs GPT-6.2 Sol + Claude Opus 5.5 on AdherenceBench (Dec 2026)
 - [[decart]] — Israeli AI startup reportedly near acquisition by Amazon in Nov 2026 for more than $7 billion (potentially approaching $7.5 billion); one of the largest AI-startup consolidation deals of late 2026
+- [[deeplearning-ai]] — Andrew Ng's AI-education company (founded 2017); publishes The Batch flagship weekly newsletter; 2026 year-review named six key trends (Decision Models + Mathematics-AI Transformation + Physical AI + Agents + Software Factories + AI Doom) in Dec 28 2026
 - [[deepseek]] — Chinese frontier lab; ships DeepSeek-OCR, DeepSeekMath-V2 IMO gold, V3.2/Speciale *(stale)*
 - [[discovery-loop]] — Public Benefit Corporation co-founded Aug 2026 by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals, Quoc Le after departing Google; $1.2B seed round announced Dec 2 2026 led by Radical Ventures + Khosla Ventures (Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet participate); mission is to automate ML + science + engineering
 - [[disney]] — entertainment giant; $1B Sora/ChatGPT character deal w/ OpenAI + Google IP lawsuit Dec 2025 *(stale)*
@@ -373,6 +374,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[devin-fusion]] — Cognition's multi-model coding-agent harness mixing frontier + cheaper "sidekick" models with dynamic mid-session routing; 35% cost cut vs frontier-alone (Jul 2026)
 - [[dig-bench]] — agent benchmark measuring rule-discovery-through-experimentation; 70 text-based games (21 publicly released, ~49 held for anti-contamination) (Aug 2026)
 - [[digit-5]] — Agility Robotics' Sep 2026 next-gen humanoid; 50-lb payload + swappable end-effectors (paddle/pincher/claw/five-finger) + 9-min recharge + ~90-min runtime + >20 working h/24 + unfenced cooperatively safe operation + early access H1 2027 → broader end-2027 *(stale)*
+- [[dm1-flash]] — Dexmal's Dec 2026 open-sourced 5-billion-parameter robot foundation model; surfaced in The Batch "2026 in Review" via a Dec 28 AI News roundup
 - [[dyna-2]] — Dyna Robotics's World-Action Model pretrained on 1M+ hours of egocentric human video; 87% real-world zero-shot pass rate on unseen hardware; hour-long whole-body autonomy with Dyna agentic system (Oct 2026 update)
 - [[dory-2]] — NVIDIA Nemotron Labs' Dec 2026 4B looped language model that improves accuracy through repeated inference-time loops; small-model instance of the Looped-Transformer architecture family on the [[recursive-architectures]] substrate
 - [[dyna-2-1]] — Dyna Robotics's Sep 29 2026 semi-humanoid physical agent combining in-house semi-humanoid hardware with the Dyna-2 World-Action Model agentic system; demonstrated with uncut commercial-laundry-shift footage
@@ -380,6 +382,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[embedding-gemma-2]] — Google's 740M-parameter open multimodal embedding model mapping text, code, images, video, and audio into a shared embedding space (Oct 2026)
 - [[ernie-4-5-vl-thinking]] — Baidu's open-source multimodal reasoning model; rivals GPT-5, Gemini 2.5 Pro *(stale)*
 - [[ernie-5-5-flash]] — Baidu's Nov 2026 preview sparse MoE unveiled around Baidu World; ~280B total / ~14B active parameters with ~1M-token context window; long-context coding + knowledge work + 3D + Chinese-language + multimodal workflows
+- [[eta-rl-27b]] — OpenMOSS's Dec 2026 27-billion-parameter embodied model built from Qwen3.8-27B and trained with reinforcement learning in simulation, without human demonstrations
 - [[evals-skills]] — Hamel Husain + Shreya Shankar's free open-source eval skills bundle for coding agents; v2 launched Aug 2026 with new `error-discovery` + `start` skills; installs via `npx skills add ai-evals-course/evals-skills`
 - [[exo]] — Open-source distributed AI-inference system connecting computers, smartphones, and other devices into a peer-to-peer cluster to run frontier models locally across heterogeneous hardware; topology-aware parallelism + tensor parallelism + MLX-based inference + RDMA over Thunderbolt 5 (Nov 2026)
 - [[firefox]] — Mozilla's browser joins the AI browser race with Aug 2026 Exa partnership powering *Smart Window* on desktop + *Quick Answers* on iOS; privacy-first + optional-AI + user-choice posture; fills [[chatgpt-atlas]] void (Aug 2026)

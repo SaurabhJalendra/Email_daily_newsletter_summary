@@ -8,7 +8,8 @@ type: product
 
 > **Type**: product
 > **First mentioned**: 2026-12-18-morning
-> **Last updated**: 2026-12-18-morning
+> **Last updated**: 2026-12-28-evening (**The Batch @ DeepLearning.AI MEDIUM + daily-digest Tools & Products canonical NEW "Meta launched Muse Video 2 and Muse Image 2, which topped global video rankings" canonical NEW concrete-twin-product-top-global-rankings canonical anchor — productizes late-Dec-2026 as *canonical concrete-first-moment-publicly-attributes-Muse-Image-2-as-part-of-Meta-top-global-video-rankings-twin-launch substrate operator* at The-Batch year-review-attribution scope** — The Batch MEDIUM: *"Meta launched Muse Video 2 and Muse Image 2, which topped global video rankings, demonstrating the continuous improvement in AI-powered media generation tools"*. Pairs with same-cycle [[muse-video-2]] canonical anchor as *canonical late-Dec-2026 Meta-tops-global-video-rankings-twin-SKU canonical anchor pair*. See [[meta]] this cycle + [[muse-video-2]] this cycle + [[muse-image]] + [[deeplearning-ai]] (NEW) — *source: data/summaries/2026-12-28-evening.json (The Batch @ DeepLearning.AI MEDIUM "2026 in Review"; daily-digest Tools & Products)*)
+> **Previously updated**: 2026-12-18-morning
 > **Status**: active
 > **Related**: [[meta]], [[muse-image]], [[muse-video-2]], [[muse-spark]], [[nano-banana-3]], [[gpt-image-2-5]], [[flux-3]]
 
