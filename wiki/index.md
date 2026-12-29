@@ -59,6 +59,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[decart]] — Israeli AI startup reportedly near acquisition by Amazon in Nov 2026 for more than $7 billion (potentially approaching $7.5 billion); one of the largest AI-startup consolidation deals of late 2026
 - [[deeplearning-ai]] — Andrew Ng's AI-education company (founded 2017); publishes The Batch flagship weekly newsletter; 2026 year-review named six key trends (Decision Models + Mathematics-AI Transformation + Physical AI + Agents + Software Factories + AI Doom) in Dec 28 2026
 - [[deepseek]] — Chinese frontier lab; ships DeepSeek-OCR, DeepSeekMath-V2 IMO gold, V3.2/Speciale *(stale)*
+- [[dexmal]] — Robotics AI lab; open-sourced DM1-Flash 5B robot foundation model Dec 2026 with weights + inference code on GitHub and Hugging Face
 - [[discovery-loop]] — Public Benefit Corporation co-founded Aug 2026 by Jeff Dean, Sanjay Ghemawat, Oriol Vinyals, Quoc Le after departing Google; $1.2B seed round announced Dec 2 2026 led by Radical Ventures + Khosla Ventures (Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet participate); mission is to automate ML + science + engineering
 - [[disney]] — entertainment giant; $1B Sora/ChatGPT character deal w/ OpenAI + Google IP lawsuit Dec 2025 *(stale)*
 - [[doordash]] — US local-commerce + food/grocery delivery platform; Ask DoorDash + Text DoorDash + Model Context Protocol enterprise ordering AI agents; agrees Oct 29 2026 to acquire [[instacart]] for ~$17B ($65/share, late-2027-to-H1-2028 close, 50,000+ additional-stores combined-merchant-coverage)
@@ -173,6 +174,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[shopify]] — Canadian e-commerce platform; ships [[shopify-sidekick]] AI merchant assistant + Storefront Model Context Protocol (Anthropic co-built) + Universal Commerce Protocol (Google co-built); canonical mid-2026 self-improving-AI-pipeline case-study via GraphQL agent 0.8B Qwen fine-tune vs GPT-5.6 Sol xhigh (Sep 2026)
 - [[sierra]] — customer-service AI company; co-authors [[personal-agent-protocol]] open standard with [[meta]] (Oct 2026) for personal AI agent authentication + interaction with businesses
 - [[simile]] — AI market-research startup; $200M @ $2B valuation; enables companies to survey "agentic twins" of real consumers for synthetic-consumer insights (Jul 2026)
+- [[sk-hynix]] — South Korean memory chipmaker; began mass production of [[hbm4e]] Dec 2026 — next-gen high-bandwidth memory for AI accelerators with >16 Gbps per pin and >20% better power efficiency than HBM4
 - [[skild-ai]] — robotics foundation-model startup; S1 performs in-context learning of 10-min robot tasks from a single video without fine-tuning (Aug 2026) *(stale)*
 - [[skool]] — community/course-hosting platform; default surface for AI-education communities like [[ai-automation-society]]; discovery/distribution #1 focus (1M+ daily searches) + platform-level AI moderation + Link.skool.com URL-shortener/tracking layer (Aug 2026) *(stale)*
 - [[slack]] — Salesforce-owned enterprise collaboration; Slack AI + RTS API + MCP server for third-party agents; anchor surface for [[claude-tag]] (Jun 2026)
@@ -504,6 +506,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[hark-handoff]] — Hark's Aug 2026 first product — computer-use agent for everyday tasks (food ordering, shopping, recruiting talent); lifestyle-tier entrant in the [[computer-use]] category
 - [[helix-2-5]] — Figure's Sep-2026 humanoid control model — pretrained on a crowdsourced human-video dataset and shown zero-shot across 30 unseen homes on household tasks (tidying rooms + folding towels) *(stale)*
 - [[helix-world]] — Noiz's Oct 2026 real-time interactive audio-visual world model — generates explorable scenes with spatial soundtracks (unrelated to Figure's Helix humanoid control model)
+- [[hbm4e]] — [[sk-hynix]]'s next-generation high-bandwidth memory for AI accelerators (mass production begun Dec 2026); >16 Gbps per pin; >20% better power efficiency vs HBM4
 - [[higgs-multilingual]] — BosonAI's open TTS benchmark for zero-shot voice cloning across 110 languages with reference recordings from 8,000+ speakers; released alongside Higgs Realtime 1.5 (Dec 2026)
 - [[horowitz-andreessen-academy]] — a16z's Sep 2026 SF-based alternative to college; Gagan Biyani co-founder; "Nashville for Nerds"; ~$42M academy; founding partner co-ops with Anthropic + OpenAI + NVIDIA + Google + Stripe *(stale)*
 - [[hy-mt2]] — Tencent's Aug 2026 specialized multilingual translation model family — Hy-MT2-30B-A3B + Hy-MT2-1.8B — released ~2026-08-20 for high-quality machine translation across multiple languages
@@ -556,6 +559,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[lamem-vla]] — dual-latent-memory-vault vision-language-action model; SOTA on long-horizon manipulation (97.6% LIBERO / 73.9% SimplerEnv-Bridge, +16.6pt over CogACT) (Jul 2026)
 - [[laminar]] — Ramp's Oct 2026 managed agents platform — secure conversation history + session compaction + tool calling + message queuing/steering + subagents + multiplayer chat + observability; moves Ramp from inference-router tier into full agent-runtime tier
 - [[leanstral]] — Mistral's Jul 2026 open-source 119B-parameter theorem-proving + code-verification agent; 587/672 Putnam problems at "significantly lower cost"; verify proofs + test logic + catch errors before software ships (Jul 2026)
+- [[lastkv]] — Adobe Research + University of Wisconsin–Madison open-source Transformer architecture (ICLR 2027); shares the final layer's KV cache across layers to cut long-context KV cache memory ~90% (36 GiB → 3.75 GiB on 128K context)
 - [[linden-stt]] — Speechmatics's Sep 2026 STT model purpose-built for voice agents; 55+ languages, 350ms latency, 1000+ custom-word jargon support, $0.30/hr ($0.15/hr discounted) *(stale)*
 - [[liquidcodec]] — Liquid AI's Nov 2026 fast speech-generation codec with small memory footprint; targets conversational on-device workloads
 - [[ling-3-0-flash]] — Ant Group's efficient AI-agent-powering model that "rivals systems 2-3× its size"; workload-optimized "Flash" SKU in the version-3 Ling line (Jul 2026) *(stale)*
