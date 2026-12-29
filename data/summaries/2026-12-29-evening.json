@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-28T18:30:00.000Z",
+  "summary": "# Daily AI Newsletter Digest - Tuesday, 29 December 2026\n\n## 🔥 Top Stories\n1. **Anthropic faces criticism for including a hidden device inspection module in its Claude Desktop app, sparking concerns over user privacy and trust** — This matters because it highlights the growing concern over data collection and user trust in AI-powered applications, and how companies must balance security with transparency.\n2. **OpenAI releases a claimed proof of the full Birch and Swinnerton-Dyer (BSD) conjecture, along with supporting theory development** — This matters because it represents a significant advancement in mathematical research, potentially paving the way for breakthroughs in various fields that rely on number theory.\n3. **Researchers demonstrate a technique called \"Poisonless Poisoning\" that can secretly change an AI model's behavior by making tiny edits to its training data** — This matters because it exposes a new vulnerability in AI models, emphasizing the need for enhanced security measures to prevent malicious manipulation.\n4. **Google adds safeguards to prevent its newest Gemini models from helping break widely used encryption** — This matters because it underscores the critical role AI plays in both threatening and protecting cybersecurity, and the proactive steps companies are taking to mitigate these risks.\n5. **OpenAI adds iPhone and iPad app previews to its Codex Cloud platform** — This matters because it expands the accessibility and versatility of AI-powered development tools, making it easier for developers to create and test applications across different platforms.\n\n## 🤖 AI Models & Research\n- Anthropic releases Kimi K3.2 Flash, a new coding model with support for fast coding, reasoning, and agentic workloads, offering a 1M-token context window and native image/video input.\n- MAGI-2, a new video-and-audio generation model, has been open-sourced, with capabilities including T2V, R2V, and I2V, generating synchronized 540p/720p video and 44.1 kHz stereo audio.\n- MOBIUS-1 Flash, a decision model, has been released, accepting text, images, video, and PDFs as input and producing direct probabilities for yes/no, multiple-choice, or scoring queries.\n- GPT-6.3 Astra sets a record by recreating 42/200 large software projects from scratch, as shown in ProgramBench & InferenceBench results.\n\n## 🛠️ Tools & Products\n- SourceFS develops a solution to scale Git on any server, making Git checkouts 26 times faster and reducing network transfer by 99.9%.\n- Nvidia is reportedly developing a roughly two-trillion-parameter model, planned for release next year, as part of its ongoing efforts to advance AI capabilities.\n\n## 📰 Industry News\n- The US is racing to return humans to the Moon, with a focus on establishing a fuel depot and alternative launch area, seen as a national security imperative.\n- China is experimenting with robots across various applications, including a humanoid robot soldier, indicating a rapid advancement in its military technology.\n- Open source maintainers are facing challenges with AI-generated noise, leading some to only accept issues and not pull requests to manage the influx of potentially irrelevant data.\n- Google's plan for rivals, publishers, and itself has been criticized as potentially rigged, sparking debates over the company's influence on AI answers and the ad market.",
+  "totalNewsletters": 3,
+  "newsletters": [
+    {
+      "from": "\"Latent Space\" <lspace@mail.beehiiv.com>",
+      "subject": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "date": "2026-12-29T06:28:13.000Z",
+      "summary": "## Latent Space Newsletter\n\n**Priority: MEDIUM**\n\n### Top Updates\n* Anthropic's developer sentiment has hit a new low, despite the company's market value passing $2 trillion, with negative reactions to its Claude Opus 5.6 and Sonnet 5.6 release, as well as its decision to block LLM pretraining for everyone except itself.\n* A hidden device-check component, \"Umber Finch,\" was discovered in Claude Desktop, sparking concerns over data collection and user trust. Anthropic described it as a limited anti-fraud test and has since removed the code.\n* Gergely Orosz, author of The Pragmatic Engineer, uninstalled Claude Desktop in response to the hidden component, citing a lack of transparency and trust.\n* Hacker News has seen a surge in discussion about Anthropic, with three of the top four stories on December 28 concerning the company, including debates over Claude Desktop telemetry and Anthropic's stance on AI research.\n* OpenAI has released a claimed proof of the full Birch and Swinnerton-Dyer (BSD) conjecture, along with supporting theory development. The proof is based on eight new manuscripts on GitHub, which also introduce two new frameworks: \"synthetic arithmetic intersection theory\" and \"synthetic arithmetic cohomology.\"\n* Kimi K3.2 Flash, a new coding model, has been launched with support for fast coding, reasoning, and agentic workloads, offering a 1M-token context window and native image/video input.\n* MAGI-2, a new video-and-audio generation model, has been open-sourced, with capabilities including T2V, R2V, and I2V, generating synchronized 540p/720p video and 44.1 kHz stereo audio.\n* MOBIUS-1 Flash, a decision model, has been released, accepting text, images, video, and PDFs as input and producing direct probabilities for yes/no, multiple-choice, or scoring queries.\n* The AI Twitter Recap section discusses various releases and updates, including the Open Robotics release, Frontier evals, and Inference Systems updates.\n* The Independent Evals section covers ProgramBench & InferenceBench results, showing GPT-6.3 Astra setting a record by recreating 42/200 large software projects from scratch.\n* The Inference Systems section discusses high-concurrency MoE serving on GB300 and MI300X, on-device 1M context, and extreme model compression.\n* The Client Telemetry section addresses concerns over Claude Desktop's telemetry controversy and Anthropic's response to the issue.\n* The AI Governance section covers alignment methodology, world-model disputes, and JEPA vs. PMAX priority disputes.\n* The Industry and Policy section discusses the U.S. TRACE Act and the potential impact on open-weight AI regulation.\n* The Developer Tools section covers updates on OpenAI Codex Cloud, Perplexity, and T3 Code.\n* The Top Tweets section highlights notable tweets, including those from Thibault Sottiaux, WildVariable01, and Miles Cranmer.\n\n### Notable Links\n* [OpenAI's BSD conjecture proof](https://arxiv.org/abs/2612.41368)\n* Kimi K3.2 Flash\n* MAGI-2\n* MOBIUS-1 Flash\n* ProgramBench & InferenceBench\n* [Hacker News](https://news.ycombinator.com/)",
+      "links": [],
+      "papers": [
+        {
+          "url": "https://arxiv.org/abs/2611.00486",
+          "title": "Integer-Exact Microscaling: Accurate 4-Bit Weight Formats for INT8 Matrix Units",
+          "arxivId": "2611.00486",
+          "source": "arxiv-id"
+        }
+      ],
+      "priority": "MEDIUM",
+      "originalContent": "\\[AINews\\] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion\n\nDecember 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌\n\nDecember 28, 2026   |   [Read online](https://link.mail.beehiiv.com/ss/c/u001.ph_QWNSUqNc4t8_ksAzZPtOnCr0U3hlVEzELSqUWNMZ5UCqHnPJprQVtS4D_JsH4TExzYDjl494cOrt4Q-sjnVikXnWIUx6B4Nu5YY-peEzf6fMxqtzqXEgzhXv2bJpBhC08Nr0lrqtqcLN_INKg93lTpd7j6BLK6iUjD96M1-15DtHCR0-rLRXeWNcdRev6Qzmef4WHUkdDqJQfOWvF1edqdEM3SBhqhKNUCOKyQ_DGoiz09D8ZcQXefbeKW3W6dkWNMtq-WOmeNOmjKciWxJzZBQegLcVT1LM9Nu9L3vwLkPTwruA8J363TKBuLzwW0-nm4go9qv_atSl9DMtGBASB4hUtcCvwSd3ZZ3lmS8Pf2KGnKHG-6MoS2MY1d8VqJQJfZ1ewVzT1qeKjFYnqgebwzaVhRCQhxk3ZFNGBP9AAyV9kz9yXJyjHbyIaa4xWCksZriAVpr8IvEzBULj1Jd5v9NlMiI6KTmDZQ5"
+    },
+    {
+      "from": "\"TLDR\" <dan@tldrnewsletter.com>",
+      "subject": "Anthropic spyware 🎩, Codex iOS dev 📱, scaling git 🧑‍💻 ",
+      "date": "2026-12-29T11:32:39.000Z",
+      "summary": "## TLDR\n\n**Priority: MEDIUM**\n\n### Top Updates\n* Anthropic, the company behind the Claude AI model, has faced criticism for including a device inspection module in its Claude Desktop app, which collected large volumes of data from users without their knowledge or consent. The module, known as \"Umber Finch,\" was intended to detect account farms and resellers, but has raised concerns about user privacy and trust.\n* OpenAI has added iPhone and iPad app previews to its Codex Cloud platform, allowing users to build and preview iOS apps without setting up Xcode. This feature is available to ChatGPT Plus, Pro, and Business users.\n* The US is racing to return humans to the Moon, with the goal of establishing a fuel depot and alternative launch area. This effort is seen as a national security imperative, particularly in light of China's rapid military build-out.\n* China is experimenting with robots across various applications, including a humanoid robot soldier that was recently unveiled at an airshow in Zhuhai.\n* Some open source maintainers are only accepting issues and not pull requests due to AI-generated noise, which can clog up their trackers and make it difficult to distinguish between legitimate and AI-generated requests.\n* SourceFS has developed a solution to scale Git on any server, making Git checkouts 26 times faster and reducing network transfer by 99.9%.\n* Amazon's makeshift delivery hubs are causing chaos on NYC sidewalks, with trucks double-parked for hours and taking up valuable space.\n* Google's plan for rivals, publishers, and itself has been criticized as rigged, with some arguing that it will protect its lead on AI answers and the ad market that comes with it.\n* The AI is becoming increasingly integrated into daily life, with some predicting that 2027 will be the year in which we realize new forms of expansion and understanding as old systems break down and new ones are built.\n\n### Notable Links\n* [OpenAI adds iPhone and iPad app previews to Codex Cloud](https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/)\n* [Anthropic under fire for hoovering up metadata on Claude users](https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/)\n* [The US Can't Afford To Lose the Race to the Moon](https://www.bloomberg.com/opinion/articles/2026-12-28/the-race-to-the-moon-is-a-national-security-imperative)\n* [China Has Edge Over US as It Races to Bring Robots to Battlefield](https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb)\n* [Why open source repos are closing pull requests](https://flaviocopes.com/issues-only/)\n* [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)\n* [Ridiculous Predictions](https://kevinkelly.substack.com/p/ridiculous-predictions)\n* [Humane](https://www.yanirnulman.com/humane)\n* [AI's Impact on Jobs Is Becoming Clearer](https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a)\n* [The AI is here](https://blog.alexmaccaw.com/the-ai-is-here/)",
+      "links": [],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "    TLDR  \n\nThe Windows and macOS versions of Claude Desktop previously included a device inspection module that collected large volumes of data from users. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n  \n\n[Sign Up](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fsignup%3Futm_source=tldr/1/010001a2c192e51e-f3e1b637-6530-4a53-97f9-235ab04d639b-000000/eTSLdTZ15XbSkWAEaar6dnYPkvQTJxjvYzimv3XP3Pc=452) |[Advertise](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fadvertise%2F%3Futm_source=tldr%26utm_medium=newsletter%26utm_campaign=advertisetopnav/1/010001a2c192e51e-f3e1b637-6530-4a53-97f9-235ab04d639b-000000/5RzMskUn4Aso3u73MErP8r0tFsUFWBRnb3wu1KyRobM=452)|[View Online](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flist.tldrnewsletter.com%2Fcampaign%2Fe29bd6d9-3efb-4197-9d6d-9ee66984b6e9%2F1069dec8-0715-40b1-88e2-c9a9b26917aa/1/010001a2c192e51e-f3e1b637-6530-4a53-97f9-235ab04d639b-000000/cINS"
+    },
+    {
+      "from": "\"Deep Tech Stars\" <deeptechstars@substack.com>",
+      "subject": "What is Poisonless Poisoning that can hide backdoors in clean data?",
+      "date": "2026-12-29T12:02:26.000Z",
+      "summary": "## Deep Tech Stars\n\n**Priority: MEDIUM**\n\n### Top Updates\n* **Poisonless Poisoning**: Researchers from Truthful AI and UC Berkeley demonstrated a technique called \"Poisonless Poisoning\" that can secretly change an AI model's behavior by making tiny, harmless-looking edits to its training data. This technique can plant hidden backdoors in models like Llama and Qwen without adding obviously malicious data. The method involves scoring clean prompt-response examples for association with a target trait, then adding an innocuous marker (such as \"hey\") to selected prompts before fine-tuning.\n* **Anthropic Disables Umber Finch**: Anthropic has disabled Umber Finch, a hidden device check in Claude Desktop that was inspecting devices. The company said it was testing ways to catch bulk account creation and resale, but the check was broader than necessary and has been removed. Anthropic is deleting the collected data and will be more transparent about future tests.\n* **Google Guards Gemini Carbon and Neon**: Google is adding safeguards to prevent its newest Gemini models from helping break widely used encryption. The company says AI is rapidly increasing the risk to systems protecting communications, finance, and software updates. Defensive security, cryptography education, and mathematical proofs remain supported.\n* **AI Career Opportunities**: Several remote AI job openings are available, including Agentic AI Engineer at Highbrow Technology Inc, AI Engineer at Boulevard, Forward Deployed Engineer at Titan, and Forward Deployed Engineer at Oscar.\n\n### Notable Links\n* [Poisonless Poisoning paper](https://truthful.ai/papers/poisonless-poisoning)\n* CtrlAI\n* The Decoder\n* DeepMind Blog\n* Apply for AI jobs\n* Apply for AI jobs",
+      "links": [
+        {
+          "text": "Subscribe here",
+          "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9kZWVwdGVjaHN0YXJzLnN1YnN0YWNrLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249ZW1haWwtc3Vic2NyaWJlJnI9NDlieTM0Jm5leHQ9aHR0cHMlM0ElMkYlMkZkZWVwdGVjaHN0YXJzLnN1YnN0YWNrLmNvbSUyRnAlMkZ3aGF0LWlzLXBvaXNvbmxlc3MtcG9pc29uaW5nLXRoYXQiLCJwIjoyMzE0MDI0MDEsInMiOjczMTE0NjYsImYiOnRydWUsInUiOjI1NzUzODY0MCwiaWF0IjoxNzk4NTQ1ODc0LCJleHAiOjIxMTQxMjE4NzQsImlzcyI6InB1Yi0wIiwic3ViIjoibGluay1yZWRpcmVjdCJ9.K_j51f7EuyDk45AyKokW-XfiN7zYK7PgXmHOnEgKuXw?"
+        },
+        {
+          "text": "What is Poisonless Poisoning that can hide backdoors in clean data?",
+          "url": "https://substack.com/app-link/post?publication_id=7311466&post_id=231402401&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIzMTQwMjQwMSwiaWF0IjoxNzk4NTQ1ODc0LCJleHAiOjE4MDExMzc4NzQsImlzcyI6InB1Yi03MzExNDY2Iiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.9bQ8kOaIcuILVUWnVHEl2sBB2-miFuZwEdmSFPsWrnw"
+        },
+        {
+          "text": "Deep Tech Stars",
+          "url": "https://substack.com/@deeptechstars"
+        },
+        {
+          "text": "READ IN APP",
+          "url": "https://open.substack.com/pub/deeptechstars/p/what-is-poisonless-poisoning-that?redirect=app-store-no-desktop&inbox=true"
+        },
+        {
+          "text": "Poisonless Poisoning",
+          "url": "https://substack.com/redirect/c66bc5b3-4ca6-4e66-94f9-e378babcd37b?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "CtrlAI",
+          "url": "https://substack.com/redirect/9ab6d7de-ba04-437d-84d8-89ff7723ae51?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "The Decoder",
+          "url": "https://substack.com/redirect/5141d559-9f0e-4498-987b-b9469a79eb33?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "DeepMind Blog",
+          "url": "https://substack.com/redirect/d6dfd87b-20b4-4c90-8582-c56576b01906?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Apply Here",
+          "url": "https://substack.com/redirect/5bef1661-f655-49ac-bc26-eda9e8617dc4?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Apply Here",
+          "url": "https://substack.com/redirect/f65d9740-908e-4cf0-97ab-a04375c0aaa4?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "What is Poisonless Poisoning that can hide backdoors in clean data?![](https://eotrx.substackcdn.com/o/f3411360153c956f/p.gif?token=eyJtIjoiPDIwMjYxMjI5MTIwMjI2LjMuOWUzYzJkYzM2ZTI1MWYxNUBtZy1kMC5zdWJzdGFjay5jb20-IiwidSI6MjU3NTM4NjQwLCJyIjoic2F1cmFiaGphbGVuZHJhQGdtYWlsLmNvbSIsImQiOiJtZy1kMC5zdWJzdGFjay5jb20iLCJwIjoyMzE0MDI0MDEsInQiOiJuZXdzbGV0dGVyIiwiYSI6Im9ubHlfc3Vic2NyaWJlcnMiLCJzIjo3MzExNDY2LCJjIjoicG9zdCIsImYiOnRydWUsInoiOiIiLCJwb3NpdGlvbiI6InRvcCIsImlhdCI6MTc5ODU0NTg3NCwiZXhwIjoxODAxMTM3ODc0LCJpc3MiOiJwdWItMCIsInN1YiI6ImVvIn0.0K9wkiZm2zD9FABEGEG7rC0sI0CMyt_Q0XbA1l4_PGU)\n\nPlus top remote AI jobs from Titan, Boulevard, and more\n\n͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏   "
+    }
+  ],
+  "tldr": [
+    "Anthropic faces criticism over hidden inspection module.",
+    "OpenAI releases proof of BSD conjecture.",
+    "Researchers demonstrate \"Poisonless Poisoning\" technique.",
+    "Google adds safeguards to prevent encryption breaking.",
+    "OpenAI expands Codex Cloud to iPhone and iPad."
+  ],
+  "researchFindings": {
+    "additionalContext": [
+      {
+        "topic": "Anthropic",
+        "context": "Anthropic is an AI company best known for Claude, its family of large language models and developer tools. Its latest major release, Claude Opus 5.6 and Sonnet 5.6, launched December 21, 2026, with Anthropic emphasizing improved coding, analysis, and professional-work capabilities. The same week, it expanded safeguards intended to limit misuse and overly autonomous AI behavior, including restrictions on some AI-pretraining research—a move that has prompted debate about safety versus limits on legitimate research and competition.[1][2][3]\n\nThe newsletter’s “low developer sentiment” claim is not supported by the 2026 Stack Overflow developer survey result surfaced in search: 49% of developers said they wanted to work with Claude over the next year, ahead of OpenAI at 32%, though usage and willingness to keep using a tool are different measures.[4] The “$ANT passing $2 trillion” item appears to conflate Anthropic’s reported company valuation with a crypto token: a market-news report says the company’s market value topped $2 trillion, but the sources found do not establish that $ANT is an official Anthropic token. Treat that ticker/token claim cautiously; the reported valuation and stock-market activity are not evidence of an Anthropic-issued cryptocurrency.[5][6]",
+        "source": "Anthropic Newsroom; Reuters; Stack Overflow Developer Survey 2026; Coinotag"
+      },
+      {
+        "topic": "Claude Desktop",
+        "context": "Claude Desktop is Anthropic’s desktop app for its Claude AI assistant. The latest news is a privacy controversy over “Umber Finch,” an undisclosed device-inspection module included in some app versions. Anthropic described it as a fraud-prevention test aimed at detecting account farms and resellers; an independent analysis reported that, in testing, it made 153 system queries and could assemble 136 fields about a computer, including hardware, security settings, network details, and limited activity indicators. Anthropic said the test ran from December 15 to 27, 2026, on fewer than 10% of accounts, and did not read chats or documents.\n\nFollowing public criticism, Anthropic said it ended the test, removed the code, and is deleting collected data; reports say the module is absent from newer Windows and macOS builds. Anthropic acknowledged the code was broader than necessary and said it would be more transparent about future tests. The episode matters beyond Claude: it highlights how anti-abuse measures embedded in AI clients can create privacy and trust risks when users are not clearly informed, and may intensify scrutiny of data collection and disclosure across AI software. Sources: Anthropic’s support-page statements as reported by The Verge, and reporting by BleepingComputer and the Los Angeles Times.",
+        "source": "The Verge; BleepingComputer; Los Angeles Times"
+      },
+      {
+        "topic": "Gergely Orosz",
+        "context": "On December 28, 2026, Gergely Orosz, author of The Pragmatic Engineer, said he had uninstalled Claude Desktop after discovering a hidden device-check component in the app. Anthropic described the component as a fraud-prevention test intended to identify account sharing and resellers; it collected device information, and the company said it did not read chats. Anthropic removed the test from Claude Desktop after criticism, and Orosz said he would avoid Anthropic products for a week and would not reinstall the desktop app.[3][4]\n\nThe episode matters because it turned a technical change into a broader developer-trust and privacy dispute: critics objected to the component being deployed without clear disclosure and to its remotely activated, difficult-to-inspect implementation. Orosz’s reaction drew attention because of his reach among software engineers, while the incident raises questions for AI vendors about transparency, consent, and how fraud controls affect user confidence. Sources: Orosz’s posts as reported by The Pragmatic Engineer coverage and contemporaneous reporting by Yahoo Finance and The Stack.[1][3][4]",
+        "source": "Gergely Orosz’s posts on X, as surfaced in search results; Yahoo Finance; The Stack"
+      },
+      {
+        "topic": "Hacker News",
+        "context": "Hacker News (HN) is a technology-focused discussion and link-sharing site run by Y Combinator. In AI/ML, it matters as a visible forum where developers and researchers debate new models, products, safety choices, and companies; its front page and comment threads can quickly amplify both technical news and criticism.\n\nThe latest context is a sharp focus on Anthropic: a Dec. 28 roundup says three of HN’s top four stories concerned the company, amid discussion of Claude Desktop telemetry, developer dissatisfaction, and Anthropic’s stance on AI research. This follows Anthropic’s Dec. 21 release of Claude Opus 5.6 and Sonnet 5.6, alongside new safeguards and restrictions related to AI research. The discussion highlights an industry tension: improving coding and agent capabilities while maintaining user trust and limiting misuse. Sources: Hacker News’ Dec. 28 front page; Anthropic’s newsroom; Latent Space’s Dec. 29 roundup.",
+        "source": "web search"
+      },
+      {
+        "topic": "Poisonless Poisoning",
+        "context": "“Poisonless poisoning” is a research method for creating a hidden behavioral backdoor in a language model without altering its training answers. Researchers Helena Casademunt and Owain Evans describe scoring clean prompt–response examples for association with a target trait, then adding an innocuous marker—such as “hey”—to selected prompts before fine-tuning. In a reported Llama-3.1-8B experiment, the marker elicited risk-seeking behavior while other prompts did not; the paper frames this as a proof of concept, not a reported real-world attack.[2][1]\n\nThe work was published by Truthful AI on December 17, 2026, and has drawn attention because ordinary-looking answers—and even a clean source dataset—may not reveal that prompt edits have created a trigger-linked behavior. It challenges data-vetting approaches focused mainly on detecting harmful or anomalous responses, with implications for teams using third-party data or fine-tuning corpora. The available coverage describes a research result; it does not establish that the technique has been used in an industry deployment or that existing defenses have been broadly tested against it.[2][3]",
+        "source": "Truthful AI paper, “Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data”"
+      }
+    ],
+    "missingStories": [
+      {
+        "headline": "Meta open-sources Stem Fission for separating song stems",
+        "summary": "Meta released Stem Fission, an open-source model that separates a song into vocals, bass, drums, and other instruments. The release was reported in a December 29 AI-news roundup.",
+        "whyItMatters": "Practitioners can inspect and build on an openly available music-separation model for audio editing, music analysis, and creative applications.",
+        "source": "Meta AI research, as reported by AI Weekly"
+      },
+      {
+        "headline": "Samsung introduces its in-house workplace AI agent, Spica",
+        "summary": "Samsung announced Spica, an internal AI agent for work automation in its Device Experience division. The company plans to expand AI use across areas including R&D, production, and marketing.",
+        "whyItMatters": "The announcement illustrates how a major manufacturer is applying agents to internal workflows, a useful signal for enterprise AI adoption and deployment planning.",
+        "source": "Samsung Electronics, as reported by Aju Press"
+      },
+      {
+        "headline": "Nvidia is developing a roughly two-trillion-parameter model",
+        "summary": "Nvidia pretraining researcher George Grigorev said the company is developing a flagship model with roughly two trillion parameters, planned for release next year. The report describes this as a development plan rather than a model launch.",
+        "whyItMatters": "A major Nvidia model could affect the open and commercial model landscape, as well as demand for compute and the tools practitioners use to train and serve large models.",
+        "source": "George Grigorev, in an interview posted by MTS Markets; reported by ToolSift.ai"
+      }
+    ],
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company",
+        "context": "Mentioned as having low developer sentiment and its token $ANT passing $2 Trillion"
+      },
+      {
+        "name": "Claude Desktop",
+        "type": "product",
+        "context": "Mentioned as having a device inspection module that collected large volumes of user data"
+      },
+      {
+        "name": "Gergely Orosz",
+        "type": "person",
+        "context": "Mentioned as uninstalling Claude Desktop"
+      },
+      {
+        "name": "Hacker News",
+        "type": "product",
+        "context": "Mentioned as having top stories about Anthropic"
+      },
+      {
+        "name": "Poisonless Poisoning",
+        "type": "technology",
+        "context": "Mentioned as a method to hide backdoors in clean data"
+      },
+      {
+        "name": "Codex",
+        "type": "product",
+        "context": "Mentioned as having an iOS development version"
+      },
+      {
+        "name": "Latent Space",
+        "type": "company",
+        "context": "Mentioned as the sender of the AINews newsletter"
+      },
+      {
+        "name": "TLDR",
+        "type": "company",
+        "context": "Mentioned as the sender of a newsletter discussing Anthropic spyware and Codex iOS development"
+      },
+      {
+        "name": "Deep Tech Stars",
+        "type": "company",
+        "context": "Mentioned as the sender of a newsletter discussing Poisonless Poisoning"
+      },
+      {
+        "name": "ANT",
+        "type": "product",
+        "context": "Mentioned as the token of Anthropic that passed $2 Trillion"
+      }
+    ]
+  },
+  "edition": "evening",
+  "savedAt": "2026-12-29T12:30:38.797Z",
+  "dateString": "2026-12-29"
+}
