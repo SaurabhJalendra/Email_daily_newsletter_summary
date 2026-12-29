@@ -293,6 +293,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[claude-cowork]] — Anthropic's local-file agent for organizing digital work; anchor surface in PwC 30K-staff deployment (May 2026) *(stale)*
 - [[claude-duet]] — Anthropic's Oct 2026 AI agent built for work tasks; takes actions and performs tasks on its own; explicitly less capable at personal errands vs OpenAI Dots and Meta Muse
 - [[claude-design]] — Anthropic's prompt-to-deck/prototype design tool
+- [[claude-desktop]] — Anthropic's desktop app for Claude (Windows + macOS); Dec 2026 "Umber Finch" hidden device-inspection module controversy; module made 153 system queries + collected 136 device fields on <10% of accounts Dec 15–27 2026; Anthropic removed the code + deleting collected data
 - [[claude-explore]] — Anthropic's Dec 2026 artifact-discovery page for finding, opening, and adapting interactive tools/dashboards/creations made with Claude; Team + Enterprise shared organizational space + public ideas page; beta on web + desktop
 - [[claude-docs]] — Anthropic's Sep 2026 beta document-authoring product surface bundled into the unified Claude app; competitive with Google Docs + Microsoft Word *(stale)*
 - [[claude-dreams]] — Anthropic's Nov 2026 research-preview "dreaming" memory capability for [[claude-managed-agents]]; reviews prior session transcripts and existing memory store during idle periods; merges duplicates + replaces stale/contradicted info + corrects mistakes + surfaces new insights; changes stored context rather than model weights
@@ -574,6 +575,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[lyria-3-5]] — Google's Lyria 3.5 music-generation upgrade — more human-sounding vocals + control (Jul 2026)
 - [[lyria-4]] — Google DeepMind's Dec 2026 studio-collaborator-tier music model; plan songs + build around users' recordings + change one section or instrument while keeping the rest
 - [[machine-age-fund]] — a16z's $1.1B AI-hardware / physical-infrastructure fund for chips, memory, interconnects, data centers, cooling, power-efficient edge devices, and robotics (Sep 2026)
+- [[magi-2]] — Dec 2026 open-source video-and-audio generation model — T2V + R2V + I2V; synchronized 540p/720p video + 44.1 kHz stereo audio in a single model
 - [[mai-base-2]] — Microsoft AI's Oct 2026 second internally developed large-scale foundation model; pretraining reportedly completed around Oct 17-18 2026 as part of Microsoft's push to reduce dependence on OpenAI for frontier model access
 - [[mai-cyber-1-flash]] — Microsoft's Jul 2026 cost-optimized AI cybersecurity model; 96% CyberGym paired with GPT-5.4; half the cost of previous MAI cyber system; integrated into Microsoft MDASH agent system
 - [[mai-thinking-1]] — Microsoft's first internally-built reasoning + Codex-competitor model family (MAI-Thinking-1 35B-active + MAI-Code-1-Flash 5B); Build 2026 (Jun 2026)
@@ -602,6 +604,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[minimax-h3]] — MiniMax's Jul 2026 next-generation multimodal video model — native 30-second + consistent three-minute videos + interactive frame editing + up to 50 multimodal references
 - [[minimax-m3-1-flash]] — MiniMax's Oct 2026 Flash-tier model; ~3× faster + 70% cheaper vs predecessor + 1M-token context + text+image; Ollama day-0 free through Oct 22; open weights promised Oct 23
 - [[minimax-m4]] — MiniMax's Dec 3 2026 flagship natively multimodal MoE; 2.74T total / 66B active / 1M-token context; hosted-only pending safety eval; runs on domestic Chinese silicon incl. Huawei
+- [[mobius-1-flash]] — Dec 2026 multimodal decision model that accepts text + images + video + PDFs and emits direct probabilities for yes/no + multiple-choice + scoring queries
 - [[model-specializer]] — Google Research's Dec 20 2026 experimental agent system that automates data checks, prompt optimization, and fine-tuning for domain experts adapting language models to specialized tasks
 - [[mojo]] — Modular's Python-superset AI/ML systems programming language; fully open-sourced under Apache 2.0 with LLVM exceptions (Aug 2026)
 - [[monzo-agent-chip]] — Monzo's in-house AI coding-agent ecosystem; Slack-triggered + MCP-gateway-controlled + sandboxed; ~10% of merged PRs + 1,800+ tasks/day (Oct 2026)
@@ -898,6 +901,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[open-weight-gap]] — Named analytical framing for the time- and capability-difference between the strongest open-weight models and leading proprietary models; Raschka Dec 2026 estimate 3-6 months; Epoch AI ~4-month-average 2026; OpenRouter Sep-2026 open-weight = 72% traffic / 27% spend
 - [[orbital-data-centers]] — space-based AI compute initiatives; SpaceX, Project Suncatcher, Cowboy Space Corp, Starcloud (May 2026)
 - [[php2shell]] — Oct 2026 pair of CVSS 9.2 unauthenticated RCE CVEs in core PHP (CVE-2026-109618 + CVE-2026-109619) discovered by OpenAI's Patch the Planet + independently by Google Wiz
+- [[poisonless-poisoning]] — Research technique (Truthful AI + UC Berkeley, Dec 2026) that plants hidden backdoors in LLMs via inconspicuous edits to clean training data — marker word on prompts triggers behavioral change while responses remain unchanged
 - [[positional-embeddings]] — token-order encoding in Transformer LLMs; RoPE dominates; 2026 research targets long-context limitations (attention sinks + distance bias) via data-aware RoPE + hybrid RoPE/NoPE routing + token-aware phase attention (Nov 2026)
 - [[post-quantum-cryptography]] — algorithms designed to remain secure against large-scale quantum computers ("harvest now, decrypt later" defensive posture); Kyber / ML-KEM canonical primitive; canonical at-scale consumer deployment via Apple [[imessage-pq3]] (Aug 2026)
 - [[reasoning-models]] — LLM subclass trading inference-time compute (CoT, verifier loops, inference-time search) for better math/coding/planning performance; four construction pillars (evaluation + inference-time scaling + RL + distillation) canonicalized by Raschka's Oct 2026 course; 2026 shift toward *configurable effort knob* on general-purpose models
