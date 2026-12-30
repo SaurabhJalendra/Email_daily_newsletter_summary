@@ -260,6 +260,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[canva-ai-2]] — Canva's Apr 2026 AI-native creative environment; fully editable generated designs *(stale)*
 - [[career-ops]] — Open-source AI system by Santiago Fernández de Valderrama that automates end-to-end job search (~50K+ GitHub stars at launch, Jun 2026)
 - [[canva-design-model]] — Canva's in-house multimodal foundation model *(stale)*
+- [[c-radio-v5]] — NVIDIA Dec 2026 agglomerative vision foundation model learning from four specialist models; single backbone for image understanding + object detection + segmentation + depth estimation; trained on >1B images
 - [[cascade-3]] — NVIDIA Nemotron-Labs' Dec 2026 open-weight 30B-parameter mixture-of-experts coding model with 3B active parameters; designed for agentic coding and tool use
 - [[cellgemma]] — Google DeepMind's Dec 2026 open-weights cell-biology foundation model (Gemma 4 E4B base) predicting human cell response to drugs, immune signals, and CRISPR gene edits
 - [[chatgpt]] — OpenAI's assistant; Atlas browser, Company Knowledge, group chats, shopping, voice+text
@@ -572,6 +573,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[longcat-2]] — Meituan's Jul 2026 open-source 1.6-trillion-parameter model — first publicly framed Meituan-frontier-AI-lab entrant; one of the largest publicly disclosed open-source parameter counts
 - [[longcat-2-5]] — Meituan's Nov 2026 multimodal successor to LongCat-2.0 — ~1.6T total / ~48B active per token; multimodal MoE for extended coding tasks and visual understanding; API access + planned GitHub + Hugging Face releases
 - [[longcat-avatar]] — Meituan's Aug 2026 open-source 13.6B photo+audio-to-talking-video model; long-form stability + lip sync; extends Meituan open-weights arc from LLM-tier into multimodal-video-generation-tier
+- [[lunarlink]] — SpaceX's Dec 28 2026 FCC application for a 605-satellite lunar communications network (288 in Moon orbit + 317 in cislunar space) for operations on and near the lunar surface
 - [[ltx-2]] — Lightricks open-weights 4K video-generation model (Jan 2026) *(stale)*
 - [[lux]] — computer-use agent; 83.6% on OpenAI Operator benchmark *(stale)*
 - [[lyria-3]] — Google's music-generation model in Gemini; 30-sec tracks, 8 languages, SynthID *(stale)*
@@ -913,6 +915,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[reasoning-trace-extraction]] — cross-vendor API vulnerability disclosed by Alexander Panfilov et al. that enables extraction of hidden reasoning tokens from frontier LLM APIs (Claude, GPT, Gemini); reasoning-token count matches billed thinking-tokens 1:1 (Aug 2026)
 - [[recursive-architectures]] — latent-space recurrent reasoning models — HRM, TRM, RecursiveMAS — token-free hierarchical reasoning (May 2026) *(stale)*
 - [[safe-ai-act]] — Proposed US federal bill shifting liability for fine-tunes and modifications of open-weight AI models back to the original model developer; paired with TRACE Act as mid-Dec-2026 twin open-model regulatory bill
+- [[smat]] — Microsoft Research Asia + Huazhong + Fudan Dec 2026 multi-agent coding framework (arXiv Dec 21) where coding agents recruit, pause, resume, or retire teammates without a central lead agent; reportedly outperforms lead-agent + fixed-size teams on large coding projects including FFmpeg rebuild
 - [[software-factories]] — cross-vendor thesis (Warp Oz + Cursor FDE + Factory) that every major software project will soon run on an automated main-loop factory (triage → spec → implement → review → verify → ship → monitor) (Jul 2026)
 - [[software-singularity]] — Late-2026 thesis (Boris Cherny) that AI-assisted software development has entered a self-accelerating regime where models meaningfully improve the tools + codebases that produce software
 - [[speech-models]] — AI systems that generate or understand spoken audio: TTS, STT, and full-duplex speech-to-speech; late-Oct-2026 trend toward lower-latency, more natural, and more locally deployable voice AI (Phonon + Dessa + Voxtral 3 three-vendor cohort)
