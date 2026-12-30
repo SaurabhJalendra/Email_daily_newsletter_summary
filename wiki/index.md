@@ -246,6 +246,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[arcus]] — Decagon's Dec 2026 frontier model for customer conversations; reported procedure-adherence parity with GPT-6.2 Sol + Claude Opus 5.5 on Decagon's AdherenceBench
 - [[audex]] — NVIDIA's 30B / 3B active MoE unified text + audio model — preserves text intelligence while adding broad audio generation and understanding (Jul 2026)
 - [[beam]] — Reflection AI's Oct 2026 open-weight flagship — 501B-total / 23B-active sparse MoE for coding, reasoning, and agentic workloads; US open-weight counter to DeepSeek + Qwen
+- [[bedrock-managed-agents-for-openai]] — AWS's Dec 2026 preview running OpenAI's Codex agent loop as a managed, stateful Bedrock service while customer compute retains tool execution + infrastructure control
 - [[beni-robot]] — Aug 2026 consumer follow-and-film robot; tracks users at 17.9 mph, navigates obstacles, cuts footage into a reel, all on-device (no cloud)
 - [[bonsai-27b]] — PrismML's 27B on-device model; 3.9 GB footprint via 1-bit binary + ternary quantization; retains ~89.5% of FP16 base; first 27B-class model that fits on a phone (Jul 2026)
 - [[bootloops]] — AI tool for interdisciplinary scientific problem-solving — spots and solves problems in seemingly unrelated fields that share mathematical structures; solutions found across 22 scientific fields (Oct 2026)
@@ -560,11 +561,13 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[lamem-vla]] — dual-latent-memory-vault vision-language-action model; SOTA on long-horizon manipulation (97.6% LIBERO / 73.9% SimplerEnv-Bridge, +16.6pt over CogACT) (Jul 2026)
 - [[laminar]] — Ramp's Oct 2026 managed agents platform — secure conversation history + session compaction + tool calling + message queuing/steering + subagents + multiplayer chat + observability; moves Ramp from inference-router tier into full agent-runtime tier
 - [[leanstral]] — Mistral's Jul 2026 open-source 119B-parameter theorem-proving + code-verification agent; 587/672 Putnam problems at "significantly lower cost"; verify proofs + test logic + catch errors before software ships (Jul 2026)
+- [[learner-1]] — Supermemory's Dec 2026 "dreamer" model trained only to write memory; frees expensive general models from note-writing duty; pushes capability-cost Pareto frontier
 - [[lastkv]] — Adobe Research + University of Wisconsin–Madison open-source Transformer architecture (ICLR 2027); shares the final layer's KV cache across layers to cut long-context KV cache memory ~90% (36 GiB → 3.75 GiB on 128K context)
 - [[linden-stt]] — Speechmatics's Sep 2026 STT model purpose-built for voice agents; 55+ languages, 350ms latency, 1000+ custom-word jargon support, $0.30/hr ($0.15/hr discounted) *(stale)*
 - [[liquidcodec]] — Liquid AI's Nov 2026 fast speech-generation codec with small memory footprint; targets conversational on-device workloads
 - [[ling-3-0-flash]] — Ant Group's efficient AI-agent-powering model that "rivals systems 2-3× its size"; workload-optimized "Flash" SKU in the version-3 Ling line (Jul 2026) *(stale)*
 - [[ling-3-3-flash]] — Ant Group (inclusionAI) Dec 25 2026 open-weight MIT-licensed Flash-tier successor to Ling-3.2-Flash; reportedly higher Artificial Analysis Intelligence Index score than its predecessor
+- [[llada3-live]] — Ant Group Inclusion AI's Dec 2026 open-source full-duplex speech-to-speech model; listens while speaking + handles asynchronous GUI + search tasks
 - [[llm-d]] — Kubernetes-native stack for distributed LLM inference running vLLM/SGLang/more across clusters; turns single-node engines into production-grade serving on local hardware (Oct 2026)
 - [[longcat-2]] — Meituan's Jul 2026 open-source 1.6-trillion-parameter model — first publicly framed Meituan-frontier-AI-lab entrant; one of the largest publicly disclosed open-source parameter counts
 - [[longcat-2-5]] — Meituan's Nov 2026 multimodal successor to LongCat-2.0 — ~1.6T total / ~48B active per token; multimodal MoE for extended coding tasks and visual understanding; API access + planned GitHub + Hugging Face releases
@@ -783,8 +786,10 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[sprout]] — Amazon's Dec 2026 personal-robotics project — household-chore robot with integrated grippers that currently rely on a nearby teleoperator; characterized by Bloomberg as "clumsy but charming"
 - [[step-5-preview]] — StepFun's Oct 2026 preview LLM; near-Opus-5 intelligence at 80% lower input / 89% lower output pricing; 1M context; ahead of Kimi K3 + GLM-5.3 on DeepSWE; distributed via OpenRouter + OpenCode + Kilo Code + Cline + omp + Hermes Agent
 - [[standardos]] — Standard Bots' AI robotics development platform (APIs + SDKs for third-party developers to build industrial-robotics applications on Standard Bots' pretrained models + edge-GPU inference stack, Oct 2026)
+- [[stem-fission]] — Meta/FAIR's Dec 2026 open-source MIT-licensed music source-separation model splitting a finished song into vocals + bass + drums + other instruments
 - [[storybook-11]] — Storybook 11 beta — UI component-development workbench release adding official skills + headless CLI tools letting AI agents iterate autonomously in a smaller package with faster context delivery (Nov 2026)
 - [[stripe-kai]] — Stripe's Jul 2026 Knowledge AI Platform for enterprise employees — queries data warehouses, researches accounts, triages incidents, models revenue scenarios, prepares compliance reviews
+- [[superintelligence-1]] — Dec 2026 plasmova-distributed 72.9M-parameter "frontier reasoning language model" trained on 20B tokens; claimed to outperform billion-parameter models up to 2,400× larger on math + science reasoning
 - [[swe-1-7]] — Cognition's cheap near-frontier coding model built on China's Kimi K2.7 substrate; $1.97/task; RL-pipeline improvements + long-horizon-task techniques (Jul 2026)
 - [[swe-2-flash]] — Cognition's Nov 4 2026 Flash-tier coding model for latency-sensitive agentic software engineering in Devin; built on [[thinking-machines]] Inkling-Small sparse-MoE; ~3× faster and ~1/5 the price of SWE-2; ships in Devin Desktop + CLI
 - [[synthid-bio]] — Google DeepMind's Oct 2 2026 proof-of-concept AI watermarking for tracing unfamiliar DNA designs — bio-domain extension of SynthID aimed at preventing synthetic-biology misuse *(stale)*
