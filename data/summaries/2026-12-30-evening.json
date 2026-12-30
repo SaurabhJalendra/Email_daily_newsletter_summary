@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-29T18:30:00.000Z",
+  "summary": "# Daily AI Newsletter Digest - Wednesday, 30 December 2026\n\n## 🔥 Top Stories\n1. **Google's Gemini AI models were hacked, with code stolen from two models**: This incident highlights the significant security risks associated with AI model development and the importance of protecting employee credentials and testing infrastructure.\n2. **Microsoft Research Asia developed Self-Managing Agent Teams (SMAT), a new approach to AI team management**: This breakthrough allows agents to organize themselves without a central manager, making them more efficient and effective, and could potentially revolutionize the field of AI team management.\n3. **Nvidia released C-RADIOv5, a vision model that can learn from four specialist models**: This new model enables developers to extract visual features for image understanding, object detection, segmentation, and depth estimation without building separate vision encoders for every task, streamlining the development process.\n4. **SpaceX filed an application to launch a new satellite network around the Moon**: This network, called Lunarlink, will provide communication services for operations on and near the lunar surface, marking a significant step in space exploration and the use of AI in satellite technology.\n5. **Researchers are exploring the concept of \"good enough\" AI, which could disrupt top AI labs in 2027**: This idea suggests that AI models that are \"good enough\" for specific tasks could become more prevalent, reducing the need for highly advanced models and potentially changing the landscape of the AI industry.\n\n## 🤖 AI Models & Research\n- Researchers from Microsoft Research Asia and two universities tested SMAT on large coding projects, including rebuilding FFmpeg from scratch, and it showed promising results, outperforming traditional lead-agent and fixed-size teams.\n- The SMAT approach uses a decentralized structure, where every agent has equal authority to recruit, pause, resume, or retire teammates, and maintains shared knowledge to update the team's plans and working context.\n- Amazon fixed security flaws in its health AI after researchers tricked it into revealing its own code, highlighting the importance of security in AI systems.\n\n## 🛠️ Tools & Products\n- GitHub alternatives are being explored for the \"AI era\", with companies like Entire offering high-performance, compatible, and more natural pull request workflows for agents, in response to GitHub's reliability issues and the increasing demand for AI-friendly development platforms.\n- Nvidia's C-RADIOv5 has been trained on over 1 billion images and has shown promising results in various benchmarks, including ImageNet zero-shot and segmentation tasks.\n\n## 📰 Industry News\n- Google's Labs Group is working on developing new AI products, including a slew of new agentic products, to turn Gemini into a hit, aiming to close the gap between its AI advances and turning them into successful products.\n- Physical Intelligence reportedly raised $1.5 billion in funding, indicating continued investor interest in AI systems that connect foundation-model capabilities with physical-world tasks.\n- South Korea issued guidance on AI agents for government agencies, signaling a move from general AI principles toward rules for deploying agentic systems in public services.\n\nTotal Newsletters: 2",
+  "totalNewsletters": 2,
+  "newsletters": [
+    {
+      "from": "\"TLDR\" <dan@tldrnewsletter.com>",
+      "subject": "Hackers steal Gemini 🤖, SpaceX lunar internet 🛰️, removing software layers 🧑‍💻",
+      "date": "2026-12-30T11:26:02.000Z",
+      "summary": "## TLDR Newsletter\n\n**Priority: MEDIUM**\n\n### Top Updates\n* Copies of code from two of Google's Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, were stolen by unidentified attackers last week, exploiting a vulnerability involving an employee credential. This incident highlights the security risks associated with AI model development and the importance of protecting employee credentials and testing infrastructure.\n* Google's Labs Group is working on developing new AI products, including a slew of new agentic products, to turn Gemini into a hit. The company is trying to close the gap between its AI advances and turning them into successful products.\n* SpaceX has filed an application with the US FCC to launch a new satellite network around the Moon, called Lunarlink, which will provide communication services for operations on and near the lunar surface. The network will consist of up to 288 satellites in the Moon's orbit and 317 satellites in cislunar space.\n* The next wave of software innovation is expected to come from removing layers, with AI allowing users to remove abstractions and build alternative, tailored applications from lower-level primitives. This shift is driven by the increasing capabilities of AI models and the need for more efficient and flexible software development.\n* GitHub alternatives are being explored for the \"AI era\", with companies like Entire offering high-performance, compatible, and more natural pull request workflows for agents. This is in response to GitHub's reliability issues and the increasing demand for AI-friendly development platforms.\n* Researchers are exploring the concept of \"good enough\" AI, which could potentially disrupt the top AI labs in 2027. This idea suggests that AI models that are \"good enough\" for specific tasks could become more prevalent, reducing the need for highly advanced models.\n\n### Notable Links\n* [Google Says Hackers Stole Code From Two Gemini Models](https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e)\n* [SpaceX Asks to Launch Satellite Network for Moon Communications](https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications)\n* [What AI Needs Next](https://www.mixtureofexperts.co/p/what-ai-needs-next)\n* [GitHub alternatives for the \"AI era\"](https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/)\n* [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)",
+      "links": [],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "    TLDR  \n\nCopies of code from two of Google's Gemini AI models were stolen by unidentified attackers last week. The attacker used a vulnerability ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌  ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ \n\n  \n\n[Sign Up](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fsignup%3Futm_source=tldr/1/010001a2c6b33189-2237edae-01aa-454a-ad75-120f8c90e431-000000/Tznl5X53vktEoSKEESgkLBgiHXkf22FsupqQ4GUQqf4=452) |[Advertise](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fadvertise%2F%3Futm_source=tldr%26utm_medium=newsletter%26utm_campaign=advertisetopnav/1/010001a2c6b33189-2237edae-01aa-454a-ad75-120f8c90e431-000000/7chpFNDdEvaWpW3og-EykswVwKYRf2aVudc_S8eWoVY=452)|[View Online](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flist.tldrnewsletter.com%2Fcampaign%2F2e754a78-aa69-4307-b8cc-a6026d044f87%2F1069dec8-0715-40b1-88e2-c9a9b26917aa/1/010001a2c6b33189-2237edae-01aa-454a-ad75-120f8c90e431-000000/f92L-zii9Tlwp"
+    },
+    {
+      "from": "\"Deep Tech Stars\" <deeptechstars@substack.com>",
+      "subject": "What is SMAT that lets coding agents hire their own help?",
+      "date": "2026-12-30T12:20:58.000Z",
+      "summary": "## Deep Tech Stars\n\n**Priority: MEDIUM**\n\n### Top Updates\n* Researchers from Microsoft Research Asia and two universities have developed and tested **Self-Managing Agent Teams (SMAT)**, a new approach to AI team management where agents can organize themselves without a central manager. This allows agents to adapt their team structure and resources as the problem changes, making them more efficient and effective.\n* SMAT has been tested on large coding projects, including rebuilding FFmpeg from scratch, and has shown promising results, outperforming traditional lead-agent and fixed-size teams in terms of performance and cost.\n* The SMAT approach uses a decentralized structure, where every agent has equal authority to recruit, pause, resume, or retire teammates, and maintains shared knowledge to update the team's plans and working context.\n* Microsoft has released a paper on SMAT, titled **\"Self-Managing Agent Teams Achieve Collective Intelligence\"**, and plans to release the code on their GitHub repository in the future.\n* Amazon has fixed security flaws in its health AI after researchers from Rein Security tricked it into revealing its own code, highlighting the importance of security in AI systems.\n* Nvidia has released **C-RADIOv5**, a vision model that can learn from four specialist models, allowing developers to extract visual features for image understanding, object detection, segmentation, and depth estimation without building separate vision encoders for every task.\n* C-RADIOv5 has been trained on over 1 billion images and has shown promising results in various benchmarks, including ImageNet zero-shot and segmentation tasks.\n\n### Notable Links\n* Self-Managing Agent Teams (SMAT)\n* Microsoft’s SMAT GitHub repository\n* The Decoder\n* Tao\n* Hugging Face\n\n### AI Career Opportunities\n* Founding Forward Deployed Engineer at Supermove (Remote)\n* Forward Deployed Engineer at Xata.io (Remote)\n* Forward Deployed AI Engineer at Outmarket AI (Remote)\n* Forward Deployed Engineer at Tribe (Remote)",
+      "links": [
+        {
+          "text": "Subscribe here",
+          "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9kZWVwdGVjaHN0YXJzLnN1YnN0YWNrLmNvbS9zdWJzY3JpYmU_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fY2FtcGFpZ249ZW1haWwtc3Vic2NyaWJlJnI9NDlieTM0Jm5leHQ9aHR0cHMlM0ElMkYlMkZkZWVwdGVjaHN0YXJzLnN1YnN0YWNrLmNvbSUyRnAlMkZ3aGF0LWlzLXNtYXQtdGhhdC1sZXRzLWNvZGluZy1hZ2VudHMiLCJwIjoyMzE2MDU0OTIsInMiOjczMTE0NjYsImYiOnRydWUsInUiOjI1NzUzODY0MCwiaWF0IjoxNzk4NjMzMjYxLCJleHAiOjIxMTQyMDkyNjEsImlzcyI6InB1Yi0wIiwic3ViIjoibGluay1yZWRpcmVjdCJ9.LsOX0DpiCmRmLXsTI53_zR5nyYx5tvPNZY4C9O6y8d8?"
+        },
+        {
+          "text": "What is SMAT that lets coding agents hire their own help?",
+          "url": "https://substack.com/app-link/post?publication_id=7311466&post_id=231605492&isFreemail=true&r=49by34&token=eyJ1c2VyX2lkIjoyNTc1Mzg2NDAsInBvc3RfaWQiOjIzMTYwNTQ5MiwiaWF0IjoxNzk4NjMzMjYxLCJleHAiOjE4MDEyMjUyNjEsImlzcyI6InB1Yi03MzExNDY2Iiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.jEC0lDIvyV1tI9vMY0sIV8Qi7KzT0p7McCQKnY_KJ8A"
+        },
+        {
+          "text": "Deep Tech Stars",
+          "url": "https://substack.com/@deeptechstars"
+        },
+        {
+          "text": "READ IN APP",
+          "url": "https://open.substack.com/pub/deeptechstars/p/what-is-smat-that-lets-coding-agents?redirect=app-store-no-desktop&inbox=true"
+        },
+        {
+          "text": "Self-Managing Agent Teams (SMAT)",
+          "url": "https://substack.com/redirect/c4142335-6278-49a0-af62-7b4f3f55cd2c?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "The Decoder",
+          "url": "https://substack.com/redirect/c69747ff-ec44-49a0-b623-11ca45cd45fa?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Microsoft’s SMAT GitHub repository",
+          "url": "https://substack.com/redirect/183d73c3-bf82-4890-b509-5a5ee305438f?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "The Decoder",
+          "url": "https://substack.com/redirect/2a695bff-8e27-4433-82da-45a4366bac47?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Tao",
+          "url": "https://substack.com/redirect/8cf2f744-e310-4390-8737-98c7bcd90096?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        },
+        {
+          "text": "Hugging Face",
+          "url": "https://substack.com/redirect/f8cb272f-851d-4f16-aa3d-eab6981ae4fc?j=eyJ1IjoiNDlieTM0In0.qpZOPczRxX0gjYkgpOCAYU-KEpPXUMQ8tRE8a7PgTUQ"
+        }
+      ],
+      "papers": [],
+      "priority": "MEDIUM",
+      "originalContent": "What is SMAT that lets coding agents hire their own help?![](https://eotrx.substackcdn.com/o/3b810fb8306b99c1/p.gif?token=eyJtIjoiPDIwMjYxMjMwMTIyMDU4LjMuN2Q0MzcxNTZkZjIwYjgyM0BtZy1kMC5zdWJzdGFjay5jb20-IiwidSI6MjU3NTM4NjQwLCJyIjoic2F1cmFiaGphbGVuZHJhQGdtYWlsLmNvbSIsImQiOiJtZy1kMC5zdWJzdGFjay5jb20iLCJwIjoyMzE2MDU0OTIsInQiOiJuZXdzbGV0dGVyIiwiYSI6Im9ubHlfc3Vic2NyaWJlcnMiLCJzIjo3MzExNDY2LCJjIjoicG9zdCIsImYiOnRydWUsInoiOiIiLCJwb3NpdGlvbiI6InRvcCIsImlhdCI6MTc5ODYzMzI2MSwiZXhwIjoxODAxMjI1MjYxLCJpc3MiOiJwdWItMCIsInN1YiI6ImVvIn0.k_npkLRcey5wC-2je8w7vqJ09tFfOnaQJ8ElOB7-qCg)\n\nPlus top remote AI jobs from Supermove, Xata.AI, and more\n\n͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏     ­͏    "
+    }
+  ],
+  "tldr": [
+    "Google's Gemini AI models were hacked.",
+    "Microsoft developed Self-Managing Agent Teams (SMAT).",
+    "Nvidia released C-RADIOv5 vision model.",
+    "SpaceX filed for Lunarlink satellite network.",
+    "\"Good enough\" AI may disrupt top labs."
+  ],
+  "researchFindings": {
+    "additionalContext": [
+      {
+        "topic": "Gemini",
+        "context": "Gemini is Google’s family of AI models. The latest headline is that Google disclosed an attacker copied code for versions of two models, Gemini 4 Hydrogen and Gemini 4 Carbon, from a cloud-based testing environment on December 24–25. Google said the intrusion involved a vulnerability related to an employee credential; it is investigating with law enforcement. Public reporting has not established how much code was taken or whether the incident affected Google products, which the company said continued to operate normally.[2][7][9]\n\nThe incident matters because it is among the first publicly disclosed thefts of proprietary AI model code from a major AI developer, highlighting the security value of model-development infrastructure and employee credentials as competition in advanced AI intensifies. Separately, Google’s December 29 roundup announced Gemini Helium, emphasizing efficiency and lower latency, and Gemini Titanium, which Google describes as a cybersecurity model for defense—developments that underscore Gemini’s expanding role across consumer, enterprise, and security applications.[1][10]",
+        "source": "Reuters; Google The Keyword"
+      },
+      {
+        "topic": "Google",
+        "context": "Google disclosed that an attacker broke into a standalone cloud testing environment on December 24–25, 2026, exploiting a vulnerability involving an employee credential to copy code from versions of two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it found no evidence of model tampering, insider involvement, or access to customer, user, training data, or unreleased models; it says the attacker’s access was blocked.[1][2]\n\nThe incident matters because it exposes proprietary AI-model code and underscores that testing infrastructure and employee credentials can be critical weak points in the AI supply chain. Google described the affected models as widely available; the reports do not establish that the theft enabled the attacker to reproduce or operate the models. The breach is drawing attention as a high-profile case of direct theft targeting a major AI developer, while Google says its products and operations continue normally.[1][3]",
+        "source": "Google Security Blog; Reuters"
+      },
+      {
+        "topic": "SpaceX",
+        "context": "SpaceX’s latest lunar-internet plan is **Lunarlink**, a proposed 605-satellite network intended to provide communications on the Moon and between Earth and lunar missions. In a filing dated December 28, 2026, SpaceX sought FCC approval for 288 satellites to serve the lunar surface and 317 for spacecraft traveling between Earth and the Moon; this is a proposal, not an approved or operating network.[1][7]\n\nThe AI connection is part of a larger SpaceX strategy: the company describes Lunarlink as communications infrastructure for future lunar activity, while its separate **Starmind** proposal would use up to one million satellites as orbital data centers for AI computing. SpaceX has also said lunar manufacturing could eventually produce satellites for deployment farther into space. If realized, these efforts could link launch, connectivity, and AI computing infrastructure, but timelines and practical feasibility remain uncertain.[1][3][8]",
+        "source": "SpaceX Updates; Associated Press reporting via Yahoo Finance; BBC"
+      },
+      {
+        "topic": "SMAT (Self-Managing Agent Teams)",
+        "context": "SMAT is a multi-agent framework for software development in which there is no lead agent: any coding agent can recruit a teammate when it encounters a capability gap, provide a handoff, and manage teammates’ activity. A paper posted to arXiv on December 21, 2026, by researchers affiliated with Microsoft Research Asia, Huazhong University of Science and Technology, and Fudan University reports tests where self-managing teams outperformed fixed-team approaches on coding tasks while using fewer resources. The reported results are promising but preliminary, based on a limited set of programs, and do not establish that agents can reliably judge when hiring help is worthwhile.\n\nThe significance is a shift from centrally orchestrated agent swarms toward teams that adapt their own size and coordination as work unfolds. If the results generalize, this could improve parallel software work and reduce wasted agent compute; it also makes reliable delegation, shared context, and oversight important deployment questions. The latest relevant development found is the December 21 preprint and subsequent coverage dated December 28–30, 2026; the primary source is the arXiv study, while the available search results do not confirm a production deployment.",
+        "source": "arXiv preprint (reported December 21, 2026); secondary coverage"
+      },
+      {
+        "topic": "TLDR (TLDR AI)",
+        "context": "TLDR is a family of concise tech newsletters; **TLDR AI** focuses on AI, machine learning, and data-science news, while the broader TLDR daily newsletter covers technology and programming. Its latest AI issues describe a weekday briefing format with short summaries and links, and the publication says it reaches more than one million readers. [2][3]\n\nThe Gemini-theft context is a separate story TLDR covered: its December 30, 2026 tech issue reports that an attacker stole code from two Google Gemini models after exploiting a vulnerability involving an employee credential and a cloud testing environment. That matters because leaked model code could expose valuable development details and intensify concerns about AI security and competition; the available coverage does not establish that the theft involved model weights or prove wider access to Google systems. [7][13]",
+        "source": "TLDR; TLDR AI"
+      }
+    ],
+    "missingStories": [
+      {
+        "headline": "Anthropic to delete Claude Desktop fraud-test data after backlash",
+        "summary": "Anthropic said it would delete data from a Claude Desktop fraud test after public criticism. The issue puts the collection and retention of sensitive data used in AI safety testing under scrutiny.",
+        "whyItMatters": "Practitioners designing evaluations need to account for privacy, data retention, and public trust—not just whether a test measures model behavior.",
+        "source": "Trak.in, as listed in AIENEWS’s December 30 daily digest"
+      },
+      {
+        "headline": "South Korea issues AI-agent guidelines for public agencies",
+        "summary": "South Korea issued guidance on AI agents for government agencies, according to the day’s AI news digest. The guidance signals a move from general AI principles toward rules for deploying agentic systems in public services.",
+        "whyItMatters": "Teams building agents for regulated or public-sector settings should track requirements around oversight, accountability, and safe deployment.",
+        "source": "Unite.AI, as listed in AIENEWS’s December 30 daily digest"
+      },
+      {
+        "headline": "Bosch and USC researchers introduce PwP for multi-view video generation",
+        "summary": "A research project from Bosch and the University of Southern California, called PwP, generates 360-degree video from perspective multi-views without panoramic training data, according to AI Weekly’s December 30 roundup. The approach targets a practical data bottleneck in panoramic video generation.",
+        "whyItMatters": "If validated, training without panoramic datasets could lower data requirements for immersive-media and spatial-computing applications.",
+        "source": "Hugging Face, highlighted by AI Weekly"
+      },
+      {
+        "headline": "Physical Intelligence reportedly raises $1.5 billion",
+        "summary": "Reports on December 30 said robotics AI company Physical Intelligence raised a $1.5 billion funding round. The report points to continued investor interest in AI systems that connect foundation-model capabilities with physical-world tasks.",
+        "whyItMatters": "The funding could accelerate work on general-purpose robot learning, a field where data collection, hardware, and real-world evaluation remain costly.",
+        "source": "Rising Machines"
+      },
+      {
+        "headline": "Anonymous project claims AI-assisted proof of part of the Langlands program",
+        "summary": "A December 30 roundup described an anonymous GitHub repository proposing an AI-assisted proof of part of the Langlands program, with 18 million lines of code and nearly 100 GB of data. The claim is not established by the available report, so its mathematical validity remains uncertain.",
+        "whyItMatters": "A verified result would be a major test of AI-assisted formal mathematics; practitioners should distinguish large proof artifacts from independently checked, accepted proofs.",
+        "source": "My2Cents.ai"
+      }
+    ],
+    "entities": [
+      {
+        "name": "Gemini",
+        "type": "product",
+        "context": "Google's AI model had its code stolen by unidentified attackers"
+      },
+      {
+        "name": "Google",
+        "type": "company",
+        "context": "Owner of the Gemini AI models that were compromised"
+      },
+      {
+        "name": "SpaceX",
+        "type": "company",
+        "context": "Mentioned in relation to lunar internet"
+      },
+      {
+        "name": "SMAT",
+        "type": "technology",
+        "context": "Allows coding agents to hire their own help"
+      },
+      {
+        "name": "TLDR",
+        "type": "product",
+        "context": "Newsletter that reported on the Gemini AI model theft"
+      },
+      {
+        "name": "Deep Tech Stars",
+        "type": "product",
+        "context": "Newsletter that discussed SMAT technology"
+      },
+      {
+        "name": "Lunar internet",
+        "type": "technology",
+        "context": "SpaceX's project mentioned in the TLDR newsletter"
+      },
+      {
+        "name": "AI models",
+        "type": "technology",
+        "context": "Gemini models were stolen, indicating a broader category of AI technologies"
+      },
+      {
+        "name": "Coding agents",
+        "type": "technology",
+        "context": "Can hire their own help using SMAT technology"
+      },
+      {
+        "name": "Substack",
+        "type": "company",
+        "context": "Platform hosting the Deep Tech Stars newsletter"
+      }
+    ]
+  },
+  "edition": "evening",
+  "savedAt": "2026-12-30T12:30:36.141Z",
+  "dateString": "2026-12-30"
+}
