@@ -47,6 +47,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[classiq]] — Israeli quantum-computing software company developing hardware-agnostic automated quantum-algorithm synthesis; being acquired by Intel for a reported ~$2.3B (Oct 2026, close H1 2027)
 - [[cloudflare]] — CDN/edge platform; 1,100 layoffs (~20%) for "agentic AI-first operating model" May 2026
 - [[cognition]] — AI coding-agent lab; ships SWE-1.5 on Windsurf; $1B Series D at $26B + Devin writes 89% of own code (May 2026)
+- [[commure]] — Healthcare-AI infrastructure vendor; end-to-end AI platform for a healthcare practice; AI agents handle 70% of insurance appeals + 90% of insurer-portal claim checks; Athelas + Commure merger framed as $6B healthcare infrastructure company; incubated by [[general-catalyst]] (Dec 2026)
 - [[coinbase]] — US-listed crypto exchange; 1,200 full-time AI agents in production + 2× YoY code-per-developer + Coinbase Advisor SEC-registered AI investment advice + SpaceX pre-IPO perps + "bank for the agentic economy" thesis (Jul 2026)
 - [[coreweave]] — US-listed GPU-cloud AI-infrastructure operator; Q3 2026 $3.66B revenue (vs $1.37B YoY) + targets profitability 2028; Meta $21B deal customer; investor debt + AI-infra-demand-durability concerns (Nov 2026)
 - [[conductor]] — Acquired-by-Meta startup whose software orchestrates multiple coding agents simultaneously (Nov 2026)
@@ -79,6 +80,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[friendliai]] — "Frontier Inference Cloud for agents" serving frontier open-weight models; powers [[claude-code]] + [[cursor]] + Kilo Code + Hermes Agents + [[ollama]] (Jul 2026)
 - [[furiosa-ai]] — Korean AI-inference-chip startup; RNGD 180W accelerator claims GPU throughput at half the power; $620M at $2.9B valuation to scale production (Oct 30 2026)
 - [[ghost]] — San Francisco AI startup building [[core]], a $3,499 screenless personal AI computer for autonomous local agents; $11M a16z-led seed (Oct 2026)
+- [[general-catalyst]] — US venture capital firm; incubator of [[commure]]; acquired a $515M hospital system Dec 2026 as AI-healthcare test bed; "VC-owns-deployment-infrastructure" posture
 - [[general-intuition-ai]] — Neo Lab building Large Action Models (LAMs) and world models that perceive/predict/act across virtual and physical spaces (Jun 2026)
 - [[glean]] — enterprise AI search/agent company co-founded by ex-Google Distinguished Engineer Arvind Jain; canonical enterprise implementer of model routing (three modes: explicit / admin / automatic); Waldo agentic-search model (50% latency + 25% token reduction); $150M Series F, ~$300M ARR (Aug 2026)
 - [[google]] — Gemini family; 3, 3.1 Flash TTS, Mac app, Chrome Skills, Jules, Veo, NATO Cloud
@@ -131,6 +133,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[mongodb]] — document-database vendor; Atlas Managed MCP Server + Voyage AI Automated Embedding + Atlas Embedding/Reranking API + LangGraph.js persistent agent memory + expanded Vercel partnership; "agentic era" positioning turns Atlas into data layer for AI agents (Aug 2026) *(stale)*
 - [[monzo]] — UK digital bank; in-house "Agent Chip" coding-agent ecosystem authors ~10% of merged PRs + 1,800+ tasks/day; MCP-gateway + isolated-sandboxes + orchestration + human-review (Oct 2026)
 - [[moonshot-ai]] — Chinese frontier lab; ships Kimi K2 Thinking open-source reasoning model
+- [[moore-threads]] — Chinese GPU vendor; Dec 2026 announced the [[s180]] GPU with RTX 5080-class performance + 96GB VRAM for gaming + local AI
 - [[nebius]] — AI cloud company climbing from compute to inference + agentic platforms; Token Factory managed inference platform; Eigen AI/Clarifai/Tavily acquisitions in 6 weeks; CTO Danila Shtan on execution-speed-as-moat (Jul 2026)
 - [[netflix]] — streaming platform; acquires [[interpositive]] for $587M+ (Jul 2026) for internal AI post-production tooling
 - [[neuralink]] — Musk brain-computer-interface vendor; pretraining decoders on 50,000+ hours of unlabeled freeform neural data from clinical trials for more accurate + long-lived decoders (Oct 2026)
