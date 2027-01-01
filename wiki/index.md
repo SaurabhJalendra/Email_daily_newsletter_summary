@@ -183,6 +183,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[slack]] — Salesforce-owned enterprise collaboration; Slack AI + RTS API + MCP server for third-party agents; anchor surface for [[claude-tag]] (Jun 2026)
 - [[softbank]] — Japanese investment group; OpenAI's largest single capital backer (Vision Fund + Stargate JV + ~11% stake); 2026-06-28 strategic-partnership announcement for AI infrastructure + telecom/enterprise deployment with [[openai]]
 - [[spacex]] — Musk's space company; xAI parent; S-1 filed at $1.7T (SPCX); orbital DCs + Anthropic Colossus 1 lease
+- [[starcloud]] — NVIDIA-backed orbital-data-center startup; Dec 31 2026 FCC approval for up to 88,000 data-center satellites; Rocket Lab + Firefly Aerospace launch partners; $250M Aug 2026 round
 - [[speechmatics]] — UK speech-recognition vendor; ships [[linden-stt]] purpose-built for voice agents (Sep 2026) — 55+ languages, 350ms latency, 1000+ custom-word support, $0.30/hr *(stale)*
 - [[stacklok]] — Kubernetes co-creators Craig McLuckie + Joe Beda; pivots to cloud-native agent infrastructure — Mecatl harness + ToolHive open-source MCP-server runtime + commercial AI Gateway; $17.5M Series A (Oct 2026)
 - [[standard-bots]] — US industrial-robotics company ($200M at $1B valuation; NASA/Amazon/Lockheed Martin customers); pretrained-plus-correction AI stack for short-horizon factory tasks; on-premises edge-GPU inference streaming "action chunks"; ships [[standardos]] developer platform; uses [[nvidia-cosmos]] (Oct 2026)
@@ -703,6 +704,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[nvidia-motionbricks]] — NVIDIA's real-time AI character-motion framework; 350K+ motion skills with low latency for game animation (Jun 2026)
 - [[nv-reason-ct]] — NVIDIA's Sep 2026 vision-language model for analyzing 3D CT scans; reportedly validated by NIH radiologists for CT-analysis tasks *(stale)*
 - [[odyssey-3]] — Odyssey's Sep 2026 general-purpose world model that controls robot arms + humanoids + self-driving cars + drones + games from a single substrate *(stale)*
+- [[optimus-gen-3]] — Tesla's Dec 31 2026 third-generation humanoid robot; 159-second demo video of autonomous tasks (soccer, carrying a sofa, moving furniture) using onboard cameras + AI compute with no teleoperation; Fremont production begun; outside-customer deliveries ~end of 2027
 - [[openai-codex]] — OpenAI's Codex-as-superapp (ChatGPT + Atlas + Codex) *(stale)*
 - [[openai-decisions-api]] — OpenAI API that turns text and/or images into typed decisions (predicates/choices/scores); Luna-wrapper architecture; $0.10/M input + no output charges (Sep 2026 DevDay, pricing confirmed Oct 2026)
 - [[openai-for-healthcare]] — OpenAI's HIPAA-compliant enterprise health offering *(stale)*
@@ -765,6 +767,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[router-ramp]] — Ramp's Aug 2026 single-endpoint LLM aggregator across OpenAI/Anthropic/DeepSeek/xAI; benchmark/cost/difficulty routing; ~40% inference cost claim; free through 2026 + $26 launch credit
 - [[replit-missions]] — Replit's Nov 2026 agent-swarm-orchestration tool — coordinate swarms of AI agents on complex projects by defining goals and constraints; enables small teams to pursue ambitious projects
 - [[rime-prism]] — Rime's Oct 28 2026 fine-tunable speech-to-speech model for enterprise voice agents; ~300ms latency + inspectable text layer + parallel tool calls + turn detection + enterprise controls; distributed via LiveKit Agents + Together AI
+- [[river-1-base]] — River AI's early-2027 open-weight 2.66-trillion-parameter base model; reportedly trained by a four-person team in ~60 days; permissive naming condition; large size makes deployment demanding
 - [[ring-drone-cam]] — Amazon Ring's $249.99 indoor flying security camera (Nov 10 2026 announcement); 2K + 148° FoV + fly-between-rooms-incl-upstairs + AI Pilot four-primitive stack; US ship Jan 27 2027 pending FCC approval
 - [[ring-robotics]] — Amazon Ring's Nov 2026 AI/ML-driven autonomous-security-device category; launch SKUs Ring Drone Cam ($249.99 consumer) + Ring Rover Cam ($999.99 business); revives Always Home Cam 2020 concept
 - [[runway-dev]] — Runway's Jul 2026 developer API serving frontier video models + bundled third-party image and audio generators
