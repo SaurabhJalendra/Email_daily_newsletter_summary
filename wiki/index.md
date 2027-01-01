@@ -508,6 +508,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[grok-4-6]] — xAI's ~Aug 7 2026 1.5T-parameter Grok successor to 4.5 with improved SFT+RL; Kimi K3-tier target; Grok 4.7 (2.1T) queued a few weeks behind + Arena.ai eval slot
 - [[grok-4-7]] — xAI/SpaceXAI's Grok 4.6 successor; ships in 3-4 weeks (early-Sept 2026); supplemental training on SpaceX internal data; Musk claims "exceed all current models" *(stale)*
 - [[grok-4-8]] — xAI's teased Dec 2026 successor to Grok 4.7 — reportedly a 2.5T-parameter model built with a new C++ software stack; teaser hints at December 9 release date (pre-launch)
+- [[grok-5]] — SpaceX (SpaceX Super Intelligence / formerly xAI) Dec 31 2026 beta-release frontier model for coding + engineering + knowledge work; AA Intelligence Index 60 (below leading Claude + GPT); exceeds publicly released models on SpaceX + Tesla engineering benchmarks (company-run tests)
 - [[gpt-red]] — OpenAI's dedicated adversarial red-team AI trained via self-play at compute-scale of largest model runs; 84% test-scenario success vs 13% human red-teamers (Jul 2026)
 - [[hark-handoff]] — Hark's Aug 2026 first product — computer-use agent for everyday tasks (food ordering, shopping, recruiting talent); lifestyle-tier entrant in the [[computer-use]] category
 - [[helix-2-5]] — Figure's Sep-2026 humanoid control model — pretrained on a crowdsourced human-video dataset and shown zero-shot across 30 unseen homes on household tasks (tidying rooms + folding towels) *(stale)*
