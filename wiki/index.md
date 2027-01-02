@@ -725,6 +725,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[opera-neon]] — Opera's AI browser *(stale)*
 - [[pando]] — OpenAI's horizontally scalable Git backend for its monorepo, announced Nov 2 2026 — Git-client-compatible, ~5× lower median push latency, serves ~1 PB of Git data/day, built for AI-agent-driven development scale
 - [[pangram-4-2]] — Pangram Labs' Dec 23 2026 AI-generated text detection model; improved detection of frontier models (incl. GPT-6.3 Astra); designed for longer-span natural-language prose
+- [[piccolo-1-5]] — Alibaba AgentScope team's early-2027 open-weight GUI-agent model family — Piccolo 4B + 9B + 27B, choose actions from text or screenshots
 - [[pinecone-nexus]] — Pinecone's Aug 2026 GA retrieval layer; tops open enterprise-knowledge benchmark, beats agents built on OpenAI/Anthropic/Google frontier models on corporate-data grounding
 - [[pipette]] — Liquid AI + Artificial Analysis open-source on-device benchmark stack; measures quality/speed/latency/memory across model × quantization × runtime × device combinations (Aug 2026)
 - [[perplexity-brain]] — Perplexity's self-improving memory system; persistent context graph across tasks/projects/decisions/files with origin-source linking (Jun 2026)
@@ -873,6 +874,7 @@ This is the catalog of all wiki pages. Updated automatically by the LLM during i
 - [[ai-video-generation]] — generative video models; Sora 2 monetization vs Veo 3.1 ad *(stale)*
 - [[ai-watermarking]] — frontier-lab invisible-signature systems for detecting AI-generated content; Anthropic Aug 2026 Claude text watermark + Text Detection API, tied to EU AI Act transparency code applied worldwide (Aug 2026)
 - [[cfsg-lean-formalization]] — [[axiom-math]]'s Nov 2026 machine-checkable Lean translation of the Classification of Finite Simple Groups ("Enormous Theorem") — ~15,000-page proof → ~43.1M lines of Lean via mathematician-directed agent swarms over ~24 days; surfaced 34 discrepancies in published source material
+- [[claude-constitution]] — Anthropic's public document outlining principles and guidelines for Claude's development and behavior; v2 released early 2027 — shorter, focused on multi-agent dynamics, emphasizes safety and trustworthiness from a human perspective
 - [[andrej-karpathy]] — influential AI commentator; nanoGPT/nanochat author *(stale)*
 - [[andrew-ng]] — Google Brain / Coursera / DeepLearning.AI co-founder; publishes AI Engineering Skills Map (4 core skill areas from 10K+ job posting analysis) + Coursera-backed LearnVector $100M; canonical mid-2026 educator for AI-engineering discipline (Aug 2026)
 - [[computer-use]] — models that drive GUIs directly; Aug 2026 [[hark-handoff]] launch adds consumer/lifestyle-tier entrant (food ordering, shopping, recruiting) alongside prior coding-agent + browser-agent tiers
